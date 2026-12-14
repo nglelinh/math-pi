@@ -85,7 +85,7 @@ $$M_{77232917} = 2^{77232917} - 1$$
 
 có đến **23.249.425 chữ số** (xem *Tạp chí Pi*, tập 2, số 2.2018, trang 42). Con số này dài hơn khoảng một triệu chữ số so với số nguyên tố lớn nhất thế giới trước đó từng được phát hiện. Theo *ScienceAlert*, với hơn 23 triệu chữ số, $$M_{77232917}$$ sẽ trải dài 118 km nếu viết hai chữ số trên một centimet hoặc mất khoảng 9.000 trang giấy để viết hoặc in ra. Nếu in mỗi chữ số của con số này trên một milimet thì chiều dài của số nguyên tố lớn nhất thế giới tương đương 1.500 chiếc xe buýt hai tầng của thành phố London nối liền nhau.
 
-Mục tiêu tiếp theo của chương trình GIMPS là tìm được số nguyên tố có hơn 100 triệu chữ số, và ai tìm thấy nó sẽ có phần thưởng khoảng \$150.000 USD do Electronic Frontier Foundation tài trợ.
+Mục tiêu tiếp theo của chương trình GIMPS là tìm được số nguyên tố có hơn 100 triệu chữ số, và ai tìm thấy nó sẽ có phần thưởng khoảng \\$150.000 USD do Electronic Frontier Foundation tài trợ.
 
 ---
 

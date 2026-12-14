@@ -44,7 +44,7 @@ Trong cuộc điện thoại, Xuân Phong **chưa hề nói địa điểm** tì
 ### Lời giải Các bài toán cho học sinh nhỏ tuổi (Số tháng 8/2019)
 
 1. **Tiền tiêu vặt của Anna và James:**
-   - Anna làm 5 ngày: ngày đầu \$14, bốn ngày sau mỗi ngày \$4, tổng cộng $$14 + 4 \times 4 = 30$$ (đô la). *(Lưu ý: theo đáp án số tiền ngày đầu của Anna là \$14 để tổng là \$30).*
+   - Anna làm 5 ngày: ngày đầu \\$14, bốn ngày sau mỗi ngày \\$4, tổng cộng $$14 + 4 \times 4 = 30$$ (đô la). *(Lưu ý: theo đáp án số tiền ngày đầu của Anna là \\$14 để tổng là \\$30).*
    - James kiếm được $$1 + 2 + 4 + 8 + 16 = 31$$ (đô la).
    - Vậy James kiếm được nhiều tiền tiêu vặt hơn Anna.
 

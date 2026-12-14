@@ -37,7 +37,7 @@ Với tỉ lệ lạm phát $$r\%/\text{năm}$$, giá của một vật có giá
 
 $$x_n = (1 + r\%)^n x_0.$$
 
-Chẳng hạn, với $$r = 3\%$$, một vật giá \$1000 sau $$20$$ năm có giá $$(1{,}03)^{20} \times 1000 \approx \$1806{,}11$$. Để giá trị đồng tiền giảm còn một nửa ($$x_n = 2x_0$$), cần $$n = \frac{\ln 2}{\ln 1{,}03} \approx 23{,}44$$ (khoảng $$24$$ năm).
+Chẳng hạn, với $$r = 3\%$$, một vật giá \\$1000 sau $$20$$ năm có giá $$(1{,}03)^{20} \times 1000 \approx \$1806{,}11$$. Để giá trị đồng tiền giảm còn một nửa ($$x_n = 2x_0$$), cần $$n = \frac{\ln 2}{\ln 1{,}03} \approx 23{,}44$$ (khoảng $$24$$ năm).
 
 ### 1.3. Phân rã chất phóng xạ
 Nếu tỉ lệ phân rã mỗi năm là $$r$$ ($$0 < r < 1$$) và chu kì bán rã là $$H$$, ta có:
