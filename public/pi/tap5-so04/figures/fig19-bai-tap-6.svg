@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="320" height="220" fill="#ffffff"/>
+  
+  <!-- Outer ellipse rx=115, ry=80 at (160,110) -->
+  <ellipse cx="160" cy="110" rx="115" ry="80" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Inner circle r=55 -->
+  <circle cx="160" cy="110" r="55" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="35" y1="110" x2="285" y2="110" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="160" y1="20" x2="160" y2="200" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Angle phi = 120 deg: A=(-115*0.5? Wait: a=115, b=55 -> x=160-115*0.5=102.5, y=110-115*sin=110-99.6? Wait: AB=a=115, BC=b=55 -->
+  <!-- Let theta=125 deg: A=(160+115*cos(125), 110-115*sin(125))=(94, 15.8), wait stay inside! Let a=80, b=50, ellipse rx=80, ry=50? Wait: on page 33, outer ellipse has semi-axes a=AB, b=BC? No, if angle ABN=phi, x = a cos phi, y = b sin phi. Let a=105, b=65, phi=125 deg -> A=(160-60.2, 110-86)=(99.8, 24), C=(160+37.3, 110+53.2)=(197.3, 163.2), P=(99.8, 163.2) -->
+  <!-- Wait: if A is on circle radius a=105, C on circle radius b=65, then P=(x_A, y_C) = (160+a cos phi, 110+b sin phi) -> (99.8, 163.2) which is on ellipse rx=105, ry=65! -->
+  <line x1="99.8" y1="24" x2="197.3" y2="163.2" stroke="#0f766e" stroke-width="2"/>
+  <line x1="99.8" y1="24" x2="99.8" y2="163.2" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="99.8" y1="163.2" x2="197.3" y2="163.2" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="160" cy="110" r="3" fill="#1e293b"/>
+  <circle cx="99.8" cy="24" r="3.5" fill="#1e293b"/>
+  <circle cx="197.3" cy="163.2" r="3.5" fill="#1e293b"/>
+  <circle cx="99.8" cy="163.2" r="4" fill="#dc2626"/>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#0f172a">
+    <text x="90" y="20">A</text>
+    <text x="165" y="105">B</text>
+    <text x="200" y="176">C</text>
+    <text x="86" y="174">P</text>
+    <text x="86" y="124">N</text>
+    <text x="164" y="42">E</text>
+    <text x="164" y="198">E'</text>
+    <text x="36" y="105">D</text>
+    <text x="278" y="105">D'</text>
+  </g>
+
+</svg>

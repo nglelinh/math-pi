@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120">
+  <defs>
+    <style>
+      text { font-family: "Times New Roman", serif; font-size: 14px; fill: #1e293b; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .sm { font-size: 12px; }
+      .xs { font-size: 10px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    
+  </defs>
+  <rect width="300" height="120" fill="#ffffff"/>
+<circle cx="25" cy="25" r="3" fill="#1e293b"/><circle cx="55" cy="25" r="3" fill="#1e293b"/><circle cx="85" cy="25" r="3" fill="#1e293b"/><circle cx="25" cy="55" r="3" fill="#1e293b"/><circle cx="55" cy="55" r="3" fill="#1e293b"/><circle cx="85" cy="55" r="3" fill="#1e293b"/><line x1="25" y1="25" x2="55" y2="25" stroke="#1e293b" stroke-width="2"/><text x="55" y="82" text-anchor="middle" class="sm sans">Bảng 3×2</text><circle cx="165" cy="20" r="3" fill="#1e293b"/><circle cx="187" cy="20" r="3" fill="#1e293b"/><circle cx="209" cy="20" r="3" fill="#1e293b"/><circle cx="231" cy="20" r="3" fill="#1e293b"/><circle cx="165" cy="42" r="3" fill="#1e293b"/><circle cx="187" cy="42" r="3" fill="#1e293b"/><circle cx="209" cy="42" r="3" fill="#1e293b"/><circle cx="231" cy="42" r="3" fill="#1e293b"/><circle cx="165" cy="64" r="3" fill="#1e293b"/><circle cx="187" cy="64" r="3" fill="#1e293b"/><circle cx="209" cy="64" r="3" fill="#1e293b"/><circle cx="231" cy="64" r="3" fill="#1e293b"/><circle cx="165" cy="86" r="3" fill="#1e293b"/><circle cx="187" cy="86" r="3" fill="#1e293b"/><circle cx="209" cy="86" r="3" fill="#1e293b"/><circle cx="231" cy="86" r="3" fill="#1e293b"/><line x1="165" y1="86" x2="231" y2="20" stroke="#2563eb" stroke-width="2"/><line x1="165" y1="42" x2="187" y2="20" stroke="#dc2626" stroke-width="2"/><line x1="209" y1="86" x2="231" y2="64" stroke="#16a34a" stroke-width="2"/><text x="198" y="108" text-anchor="middle" class="sm sans">Đối xứng qua đường chéo</text>
+</svg>

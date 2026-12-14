@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="25" y1="150" x2="320" y2="150" stroke="#64748b" stroke-width="1"/>
+<line x1="120" y1="20" x2="120" y2="215" stroke="#64748b" stroke-width="1"/>
+<line x1="25" y1="190" x2="320" y2="190" stroke="#1e293b" stroke-width="1.2"/>
+<polyline points="35,104.8 39,109.0 43,112.9 47,116.7 51,120.2 55,123.6 59,126.7 63,129.7 67,132.4 71,135.0 75,137.3 79,139.5 83,141.4 87,143.2 91,144.7 95,146.1 99,147.2 103,148.2 107,148.9 111,149.5 115,149.8 119,150.0 123,149.9 127,149.7 131,149.2 135,148.6 139,147.7 143,146.7 147,145.4 151,144.0 155,142.3 159,140.5 163,138.4 167,136.2 171,133.7 175,131.1 179,128.2 183,125.2 187,121.9 191,118.5 195,114.8 199,111.0 203,106.9 207,102.7 211,98.2 215,93.6 219,88.7 223,83.7 227,78.4 231,73.0 235,67.3 239,61.5 243,55.4 247,49.2 251,42.7 255,36.1 259,29.2" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+<line x1="250" y1="44.4" x2="250" y2="190" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="120" y1="110" x2="250" y2="44.4" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="120" y1="110" x2="250" y2="110" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="295.0" y1="-28.8" x2="100.0" y2="288.1" stroke="#1e293b" stroke-width="1.4"/>
+<circle cx="120" cy="150" r="2.5" fill="#1e293b"/><text x="106" y="164" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">O</text>
+<circle cx="120" cy="110" r="2.5" fill="#1e293b"/><text x="106" y="108" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">A</text>
+<circle cx="250" cy="44.4" r="2.5" fill="#1e293b"/><text x="255" y="38.4" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">M</text>
+<circle cx="250" cy="110" r="2.5" fill="#1e293b"/><text x="256" y="114" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">E</text>
+<circle cx="250" cy="190" r="2.5" fill="#1e293b"/><text x="256" y="202" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">B</text>
+<text x="30" y="185" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">d</text>
+<text x="224" y="68.4" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">&#x03b1;</text>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="270" height="200">
+  <defs>
+    <style>
+      text { font-family: "Times New Roman", serif; font-size: 14px; fill: #1e293b; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .sm { font-size: 12px; }
+      .xs { font-size: 10px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    
+  </defs>
+  <rect width="270" height="200" fill="#ffffff"/>
+
+  <ellipse cx="135" cy="105" rx="105" ry="42" fill="#fdba74" fill-opacity="0.5" stroke="#1e293b" stroke-width="1.5"/>
+  <ellipse cx="135" cy="105" rx="95" ry="62" transform="rotate(-18 135 105)" fill="#7dd3fc" fill-opacity="0.45" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="135" y1="105" x2="245" y2="105" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="135" y1="105" x2="135" y2="45" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="135" y1="105" x2="215" y2="75" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <line x1="135" y1="105" x2="105" y2="35" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="248" y="108" class="bold sm">x̂</text>
+  <text x="135" y="38" class="bold sm">ŷ</text>
+  <text x="218" y="70" class="bold sm">x̂₁</text>
+  <text x="98" y="28" class="bold sm">x̂₂</text>
+  <text x="182" y="98" class="xs">φ₁</text>
+  <text x="120" y="75" class="xs">φ₂</text>
+  <text x="58" y="128" class="xs">α</text>
+
+</svg>

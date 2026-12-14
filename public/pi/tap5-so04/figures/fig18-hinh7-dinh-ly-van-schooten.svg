@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270">
+  <rect width="360" height="270" fill="#ffffff"/>
+  
+  <circle cx="180" cy="150" r="75" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Rays from S=(127,203) through A=(252.4,169.4) and B=(112,118.3) -->
+  <line x1="80" y1="215.7" x2="290" y2="159.3" stroke="#475569" stroke-width="1.4"/>
+  <line x1="138" y1="265" x2="95" y2="25" stroke="#475569" stroke-width="1.4"/>
+  <!-- Triangle ABC: C=(195,45) -->
+  <polygon points="252.4,169.4 112,118.3 195,45" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <!-- Diameter PQ through C and M=(180,150) -->
+  <!-- Direction M->C = (15, -105), unit = (0.1414, -0.99) -->
+  <!-- P = M - 75*(0.1414,-0.99) = (169.4, 224.2), Q = M + 75*(0.1414,-0.99) = (190.6, 75.8) -->
+  <line x1="195" y1="45" x2="169.4" y2="224.2" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="127" y1="203" x2="169.4" y2="224.2" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="127" y1="203" x2="190.6" y2="75.8" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="180" cy="150" r="3" fill="#1e293b"/>
+  <circle cx="127" cy="203" r="3.5" fill="#1e293b"/>
+  <circle cx="252.4" cy="169.4" r="3.5" fill="#0f766e"/>
+  <circle cx="112" cy="118.3" r="3.5" fill="#0f766e"/>
+  <circle cx="195" cy="45" r="3.8" fill="#dc2626"/>
+  <circle cx="169.4" cy="224.2" r="3" fill="#dc2626"/>
+  <circle cx="190.6" cy="75.8" r="3" fill="#dc2626"/>
+  <g font-family="serif" font-size="14" font-style="italic" fill="#0f172a">
+    <text x="112" y="216">S</text>
+    <text x="256" y="184">A</text>
+    <text x="96" y="118">B</text>
+    <text x="198" y="42">C</text>
+    <text x="185" y="154">M</text>
+    <text x="164" y="240">P</text>
+    <text x="195" y="84">Q</text>
+  </g>
+
+</svg>

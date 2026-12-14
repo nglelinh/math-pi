@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 235" width="295" height="235">
+  <defs>
+    <style>
+      text { font-family: "Times New Roman", serif; font-size: 14px; fill: #1e293b; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .sm { font-size: 12px; }
+      .xs { font-size: 10px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    
+  </defs>
+  <rect width="295" height="235" fill="#ffffff"/>
+
+  <line x1="15" y1="210" x2="285" y2="210" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="155,30 115,210 265,210" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="155" y1="30" x2="155" y2="210" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="115" y1="210" x2="191" y2="88" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="265" y1="210" x2="141" y2="95" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="15" y1="210" x2="210" y2="75" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="155" y1="30" x2="210" y2="210" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="155" y1="114" x2="210" y2="210" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="147" cy="70" r="42" fill="none" stroke="#dc2626" stroke-width="1.3"/>
+  <circle cx="155" cy="72" r="42" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="155" y="23" class="bold italic">A</text>
+  <text x="108" y="224" class="bold italic">B</text>
+  <text x="151" y="224" class="bold italic">D</text>
+  <text x="206" y="224" class="bold italic">M</text>
+  <text x="263" y="224" class="bold italic">C</text>
+  <text x="10" y="224" class="bold italic">I</text>
+  <text x="195" y="85" class="bold italic">E</text>
+  <text x="131" y="108" class="bold italic">F</text>
+  <text x="159" y="122" class="bold italic sm">K</text>
+  <text x="157" y="96" class="bold italic sm">J</text>
+  <text x="163" y="88" class="bold italic sm">P</text>
+  <text x="143" y="92" class="bold italic sm">Q</text>
+  <text x="160" y="136" class="bold italic sm">H</text>
+  <text x="82" y="146" class="bold italic sm">L</text>
+  <text x="107" y="96" class="bold italic sm">G</text>
+<line x1="155" y1="30" x2="88" y2="160" stroke="#1e293b" stroke-width="1.2"/>
+</svg>

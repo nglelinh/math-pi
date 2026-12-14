@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="100" cy="95" r="52" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+<rect x="82.0" y="19.5" width="36" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="100" y="30.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">???</text>
+<rect x="92.0" y="36.0" width="16" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="100" y="46.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">1</text>
+<rect x="74.0" y="51.5" width="52" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="100" y="62.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Xanh lá</text>
+<rect x="156.0" y="87.5" width="32" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="172" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">???</text>
+<rect x="145.0" y="88.0" width="14" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="152" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">2</text>
+<rect x="104.0" y="87.5" width="44" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="126" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Xanh lam</text>
+<rect x="82.0" y="155.5" width="36" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="100" y="166.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">???</text>
+<rect x="92.0" y="140.0" width="16" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="100" y="150.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">3</text>
+<rect x="78.0" y="123.5" width="44" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="100" y="134.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">???</text>
+<rect x="11.0" y="87.5" width="34" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="28" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Xuân</text>
+<rect x="41.0" y="88.0" width="14" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="48" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">4</text>
+<rect x="56.0" y="87.5" width="36" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="74" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">???</text>
+<circle cx="300" cy="95" r="52" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+<rect x="282.0" y="19.5" width="36" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="300" y="30.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Hà</text>
+<rect x="292.0" y="36.0" width="16" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="300" y="46.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">1</text>
+<rect x="274.0" y="51.5" width="52" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="300" y="62.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Xanh lá</text>
+<rect x="356.0" y="87.5" width="32" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="372" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Vân</text>
+<rect x="345.0" y="88.0" width="14" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="352" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">2</text>
+<rect x="304.0" y="87.5" width="44" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="326" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Xanh lam</text>
+<rect x="282.0" y="155.5" width="36" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="300" y="166.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Anh</text>
+<rect x="292.0" y="140.0" width="16" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="300" y="150.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">3</text>
+<rect x="278.0" y="123.5" width="44" height="15" fill="#0284c7" stroke="#1e293b" stroke-width="1"/><text x="300" y="134.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#ffffff">Trắng</text>
+<rect x="211.0" y="87.5" width="34" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="228" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Xuân</text>
+<rect x="241.0" y="88.0" width="14" height="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/><text x="248" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">4</text>
+<rect x="256.0" y="87.5" width="36" height="15" fill="#ffffff" stroke="#1e293b" stroke-width="1"/><text x="274" y="98.5" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0f172a">Hồng</text>
+
+</svg>

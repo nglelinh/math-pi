@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 148" width="360" height="148">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="45,12 81,12 81,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="45,12 45,48 81,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,12 117,12 117,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,12 81,48 117,48" fill="#1e3a8a" stroke="#1e293b" stroke-width="1"/>
+<polygon points="117,12 153,12 117,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="153,12 153,48 117,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="45,48 81,48 45,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,48 81,84 45,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,48 117,48 117,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,48 81,84 117,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="117,48 153,48 117,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="153,48 153,84 117,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="45,84 81,84 45,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,84 81,120 45,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,84 117,84 117,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="81,84 81,120 117,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="117,84 153,84 153,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="117,84 117,120 153,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<rect x="45" y="12" width="108" height="108" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="205,12 241,12 241,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="205,12 205,48 241,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,12 277,12 277,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,12 241,48 277,48" fill="#1e3a8a" stroke="#1e293b" stroke-width="1"/>
+<polygon points="277,12 313,12 277,48" fill="#dc2626" stroke="#1e293b" stroke-width="1"/>
+<polygon points="313,12 313,48 277,48" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="205,48 241,48 205,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,48 241,84 205,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,48 277,48 277,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,48 241,84 277,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="277,48 313,48 277,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="313,48 313,84 277,84" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="205,84 241,84 205,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,84 241,120 205,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,84 277,84 277,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="241,84 241,120 277,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="277,84 313,84 313,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<polygon points="277,84 277,120 313,120" fill="none" stroke="#1e293b" stroke-width="1"/>
+<rect x="205" y="12" width="108" height="108" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+<text x="99" y="135" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">Người chơi 1 mở đầu</text>
+<text x="259" y="135" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#dc2626">Người chơi 2 chặn</text>
+</svg>
