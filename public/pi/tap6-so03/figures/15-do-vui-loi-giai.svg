@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 305" width="360" height="305">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.t{font:12px sans-serif;fill:#222}.cap{font:12px serif;font-style:italic;fill:#222}</style>
+<line x1="20" y1="50" x2="320" y2="50" stroke="#8b3a3a" stroke-width="1.8"/>
+<line x1="160" y1="50" x2="250" y2="15" stroke="#8b3a3a" stroke-width="1.8"/>
+<text x="45" y="44" class="t">80 + A</text>
+<text x="175" y="24" class="t">B + 40</text>
+<text x="255" y="44" class="t">40</text>
+<text x="155" y="66" class="cap">(a)</text>
+<line x1="20" y1="125" x2="320" y2="125" stroke="#8b3a3a" stroke-width="1.8"/>
+<line x1="160" y1="125" x2="250" y2="90" stroke="#8b3a3a" stroke-width="1.8"/>
+<text x="45" y="119" class="t">B + 40</text>
+<text x="255" y="119" class="t">80 + A + 40</text>
+<text x="155" y="141" class="cap">(b)</text>
+<line x1="20" y1="200" x2="320" y2="200" stroke="#8b3a3a" stroke-width="1.8"/>
+<line x1="160" y1="200" x2="250" y2="165" stroke="#8b3a3a" stroke-width="1.8"/>
+<text x="45" y="194" class="t">B + 40 + 80</text>
+<text x="175" y="174" class="t">A + 40</text>
+<text x="155" y="216" class="cap">(c)</text>
+<line x1="20" y1="275" x2="320" y2="275" stroke="#8b3a3a" stroke-width="1.8"/>
+<line x1="160" y1="275" x2="250" y2="240" stroke="#8b3a3a" stroke-width="1.8"/>
+<text x="45" y="269" class="t">B + 40</text>
+<text x="175" y="249" class="t">40</text>
+<text x="255" y="269" class="t">80 + A</text>
+<text x="155" y="291" class="cap">(d)</text>
+</svg>

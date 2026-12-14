@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="500" height="320" fill="#ffffff"/>
+<text x="250" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">Phương pháp Omar Khayyam giải phương trình x³ + bx = c</text>
+<line x1="40" y1="260" x2="460" y2="260" stroke="#475569" stroke-width="1.5"/>
+<line x1="120" y1="290" x2="120" y2="40" stroke="#475569" stroke-width="1.5"/>
+<path d="M 120 260 A 150 150 0 0 1 420 260" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<polyline points="37.5,229.8 42.3,233.2 47.2,236.4 52.0,239.4 56.8,242.3 61.7,244.9 66.5,247.3 71.3,249.5 76.1,251.5 81.0,253.2 85.8,254.8 90.6,256.2 95.5,257.3 100.3,258.3 105.1,259.0 110.0,259.6 114.8,259.9 119.6,260.0 124.4,259.9 129.3,259.6 134.1,259.1 138.9,258.4 143.8,257.5 148.6,256.4 153.4,255.0 158.3,253.5 163.1,251.7 167.9,249.8 172.8,247.6 177.6,245.3 182.4,242.7 187.2,239.9 192.1,236.9 196.9,233.7 201.7,230.3 206.6,226.7 211.4,222.9 216.2,218.8 221.1,214.6 225.9,210.2 230.7,205.5 235.6,200.7 240.4,195.6 245.2,190.3 250.0,184.8 254.9,179.2 259.7,173.3 264.5,167.2 269.4,160.8 274.2,154.3 279.0,147.6 283.9,140.7 288.7,133.5 293.5,126.2 298.3,118.6 303.2,110.9 308.0,102.9 312.8,94.7 317.7,86.3 322.5,77.8" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<line x1="301.6" y1="113.4" x2="301.6" y2="260" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="4,3"/>
+<circle cx="301.6" cy="113.4" r="4.5" fill="#16a34a"/>
+<circle cx="301.6" cy="260" r="3.5" fill="#16a34a"/>
+<text x="106" y="276" font-size="12" fill="#0f172a">O</text>
+<text x="414" y="276" font-size="12" fill="#dc2626">c/b</text>
+<text x="309.6" y="107.4" font-size="12" font-weight="bold" fill="#16a34a">P(x₀, y₀)</text>
+<text x="293.6" y="276" font-size="12" font-weight="bold" fill="#16a34a">x₀</text>
+<text x="340" y="75" font-size="12" fill="#2563eb">Parabol: x² = √b · y</text>
+<text x="340" y="95" font-size="12" fill="#dc2626">Nửa đường tròn đường kính c/b</text>
+</svg>

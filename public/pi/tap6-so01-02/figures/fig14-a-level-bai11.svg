@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="340" height="240" fill="#fff"/>
+  <!-- Scoring line XY -->
+  <line x1="25" y1="45" x2="315" y2="45" stroke="#111" stroke-width="1.6"/>
+  <!-- Perpendicular AB -->
+  <line x1="95" y1="45" x2="95" y2="215" stroke="#111" stroke-width="1.6"/>
+  <polyline points="95,57 107,57 107,45" fill="none" stroke="#111" stroke-width="1.1"/>
+  <!-- Lines KC, KD -->
+  <line x1="95" y1="190" x2="175" y2="45" stroke="#1e3a8a" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="95" y1="190" x2="235" y2="45" stroke="#1e3a8a" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Angle theta arc -->
+  <path d="M 107,168 A 25,25 0 0,1 113,172" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <g fill="#111">
+    <circle cx="95" cy="45" r="2.5"/><circle cx="175" cy="45" r="2.5"/>
+    <circle cx="235" cy="45" r="2.5"/><circle cx="95" cy="190" r="2.5"/>
+  </g>
+  <g font-size="13" font-style="italic" fill="#111">
+    <text x="15" y="49">X</text>
+    <text x="95" y="34" text-anchor="middle">A</text>
+    <text x="175" y="34" text-anchor="middle">C</text>
+    <text x="235" y="34" text-anchor="middle">D</text>
+    <text x="320" y="49">Y</text>
+    <text x="135" y="38" text-anchor="middle">a <tspan font-style="normal" font-size="11">m</tspan></text>
+    <text x="205" y="38" text-anchor="middle" font-style="normal" font-size="12">4 m</text>
+    <text x="275" y="62" text-anchor="middle" font-size="12">scoring line</text>
+    <text x="72" y="122" text-anchor="middle">x <tspan font-style="normal" font-size="11">m</tspan></text>
+    <text x="115" y="160" fill="#b91c1c">θ</text>
+    <text x="80" y="195">K</text>
+    <text x="80" y="222">B</text>
+  </g>
+</svg>

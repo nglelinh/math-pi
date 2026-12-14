@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" width="520" height="200">
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<style>.t{font:13px serif;fill:#222;font-style:italic}</style>
+<!-- Left spherical figure -->
+<path d="M 70,50 Q 130,30 195,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 70,50 Q 95,85 110,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 110,95 Q 155,105 195,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 110,95 Q 98,135 88,165" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 88,165 Q 145,155 195,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="58" y="45" class="t">γ₂</text>
+<text x="135" y="45" class="t">α₁</text>
+<text x="72" y="85" class="t">α₂</text>
+<text x="115" y="90" class="t">γ₃</text>
+<text x="200" y="98" class="t">γ₁</text>
+<text x="82" y="132" class="t">α₃</text>
+<text x="82" y="180" class="t">γ₄</text>
+<text x="148" y="158" class="t">α₄</text>
+<!-- Right spherical figure with chord zeta -->
+<path d="M 320,50 Q 385,30 450,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 320,50 Q 345,85 360,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 360,95 Q 405,105 450,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 360,95 Q 348,135 338,165" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 338,165 Q 395,155 450,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M 320,50 L 338,165" fill="none" stroke="#222" stroke-width="1.4"/>
+<text x="332" y="48" class="t">π−γ₂</text>
+<text x="385" y="45" class="t">α₁</text>
+<text x="315" y="100" class="t">α₂</text>
+<text x="366" y="88" class="t">φ</text>
+<text x="358" y="114" class="t">ψ</text>
+<text x="405" y="88" class="t">ζ</text>
+<text x="455" y="98" class="t">γ₁</text>
+<text x="312" y="138" class="t">α₃</text>
+<text x="336" y="152" class="t">π−γ₄</text>
+<text x="400" y="158" class="t">α₄</text>
+
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270">
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<style>.t{font:13px serif;font-style:italic;fill:#222}</style>
+<circle cx="178" cy="135" r="95" fill="none" stroke="#8b3a3a" stroke-width="1.4"/>
+<circle cx="115" cy="135" r="78" fill="none" stroke="#222" stroke-width="1.2"/>
+<polygon points="155,43 115,205 268,205" fill="none" stroke="#222" stroke-width="1.5"/>
+<line x1="80" y1="205" x2="268" y2="205" stroke="#222" stroke-width="1.2"/>
+<line x1="155" y1="43" x2="195" y2="232" stroke="#222" stroke-width="1.2"/>
+<line x1="80" y1="205" x2="195" y2="232" stroke="#222" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="80" y1="205" x2="178" y2="145" stroke="#222" stroke-width="1.2"/>
+<line x1="155" y1="43" x2="132" y2="218" stroke="#222" stroke-width="1.2"/>
+<text x="152" y="34" class="t">A</text><text x="103" y="218" class="t">B</text><text x="272" y="212" class="t">C</text>
+<text x="72" y="218" class="t">K</text><text x="132" y="232" class="t">F</text><text x="196" y="244" class="t">E</text>
+<text x="180" y="142" class="t">I</text><text x="172" y="218" class="t">D</text><text x="115" y="168" class="t">H</text>
+
+</svg>

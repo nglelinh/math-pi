@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <rect width="640" height="240" fill="#ffffff"/>
+  <defs>
+    <marker id="arrO" markerWidth="6" markerHeight="6" refX="4.5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Left: Diamond cut (Hình 15) -->
+  <polygon points="55,65 155,65 180,95 105,165 30,95" fill="#f0f9ff" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="30" y1="95" x2="180" y2="95" stroke="#94a3b8" stroke-width="1"/>
+  <polyline points="68,30 78,65 66,128 135,137 135,35" fill="none" stroke="#dc2626" stroke-width="1.7" marker-end="url(#arrO)"/>
+  <text x="105" y="195" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Cắt kim cương (θ<tspan dy="3" font-size="9">gh</tspan><tspan dy="-3"> ≈ 25°)</tspan></text>
+
+  <!-- Middle: Periscope prism (Hình 16 left) -->
+  <polygon points="240,45 275,45 240,80" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="240,145 275,145 275,110" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="240" y1="80" x2="240" y2="145" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="275" y1="45" x2="275" y2="110" stroke="#64748b" stroke-width="1.2"/>
+  <polyline points="205,58 258,58 258,132 300,132" fill="none" stroke="#dc2626" stroke-width="1.7" marker-end="url(#arrO)"/>
+  <text x="255" y="195" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Lăng kính kính tiềm vọng</text>
+
+  <!-- Right: Optical fiber (Hình 17a) -->
+  <rect x="355" y="68" width="250" height="74" rx="10" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="355" y="84" width="250" height="42" fill="#fef3c7" stroke="#64748b" stroke-width="1.2"/>
+  <polyline points="360,115 405,84 460,126 515,84 570,126 602,102" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrO)"/>
+  <polyline points="360,96 420,126 485,84 550,126 602,98" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="480" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Lớp vỏ (n₂ &lt; n₁)</text>
+  <text x="480" y="195" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Phản xạ toàn phần trong cáp quang</text>
+</svg>

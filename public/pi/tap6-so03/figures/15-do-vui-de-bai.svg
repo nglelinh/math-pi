@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<style>.t{font:13px sans-serif;fill:#222}</style>
+<line x1="20" y1="85" x2="440" y2="85" stroke="#8b3a3a" stroke-width="2.2"/>
+<line x1="210" y1="85" x2="310" y2="25" stroke="#8b3a3a" stroke-width="2.2"/>
+<rect x="65" y="65" width="70" height="16" fill="#2c5f8a" stroke="#222"/>
+<text x="100" y="55" text-anchor="middle" class="t">Đoàn tàu A (80 toa)</text>
+<rect x="330" y="65" width="70" height="16" fill="#b3472d" stroke="#222"/>
+<text x="365" y="55" text-anchor="middle" class="t">Đoàn tàu B (80 toa)</text>
+<text x="275" y="22" class="t">Nhánh rẽ (40 toa)</text>
+
+</svg>

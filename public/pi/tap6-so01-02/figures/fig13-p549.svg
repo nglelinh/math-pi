@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 360" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="380" height="360" fill="#fff"/>
+  <circle cx="192.5" cy="140.8" r="44.2" fill="none" stroke="#1e3a8a" stroke-width="1.2"/>
+  <circle cx="192.5" cy="77.6" r="107.4" fill="none" stroke="#b91c1c" stroke-width="1.1"/>
+  <polygon points="175.0,35.0 135.0,185.0 275.0,185.0" fill="none" stroke="#111" stroke-width="1.4"/>
+  <line x1="135.0" y1="185.0" x2="235.0" y2="335.0" stroke="#111" stroke-width="1.1"/>
+  <line x1="275.0" y1="185.0" x2="235.0" y2="335.0" stroke="#111" stroke-width="1.1"/>
+  <line x1="235.0" y1="335.0" x2="103.1" y2="137.2" stroke="#475569" stroke-width="1"/>
+  <line x1="235.0" y1="335.0" x2="296.3" y2="105.3" stroke="#475569" stroke-width="1"/>
+  <line x1="103.1" y1="137.2" x2="296.3" y2="105.3" stroke="#111" stroke-width="1.1"/>
+  <line x1="235.0" y1="335.0" x2="199.7" y2="121.2" stroke="#15803d" stroke-width="1.1"/>
+  <line x1="235.0" y1="335.0" x2="192.5" y2="185.0" stroke="#15803d" stroke-width="1.1"/>
+  <line x1="192.5" y1="185.0" x2="199.7" y2="121.2" stroke="#1e3a8a" stroke-width="1.1"/>
+  <line x1="192.5" y1="185.0" x2="103.1" y2="137.2" stroke="#64748b" stroke-width="0.9"/>
+  <line x1="192.5" y1="185.0" x2="296.3" y2="105.3" stroke="#64748b" stroke-width="0.9"/>
+  <g fill="#111">
+    <circle cx="192.5" cy="140.8" r="2.2"/><circle cx="192.5" cy="185.0" r="2.2"/>
+    <circle cx="229.2" cy="116.3" r="2.2"/><circle cx="149.8" cy="129.5" r="2.2"/>
+    <circle cx="199.7" cy="121.2" r="2.2"/><circle cx="235.0" cy="335.0" r="2.2"/>
+    <circle cx="103.1" cy="137.2" r="2.2"/><circle cx="296.3" cy="105.3" r="2.2"/>
+  </g>
+  <g font-size="12" font-style="italic" fill="#111">
+    <text x="175.0" y="27.0" text-anchor="middle">A</text>
+    <text x="123.0" y="195.0">B</text>
+    <text x="283.0" y="195.0">C</text>
+    <text x="192.4820915947004" y="199.0" text-anchor="middle">D</text>
+    <text x="235.22730001548481" y="112.34095002322724">E</text>
+    <text x="137.8109880800423" y="125.45879469984135">F</text>
+    <text x="199.68822775569373" y="115.22016126272939" text-anchor="middle">H</text>
+    <text x="182.4820915947004" y="144.83775563708355">I</text>
+    <text x="241.0" y="347.0">P</text>
+    <text x="91.11467251298308" y="135.17200876947464">Q</text>
+    <text x="302.2617829984042" y="103.26831375598418">R</text>
+  </g>
+</svg>
