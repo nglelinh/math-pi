@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+  <rect width="460" height="220" fill="#ffffff"/>
+  <!-- Top view: 2x4 -->
+  <text x="85" y="30" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Nhìn từ trên xuống</text>
+  <g transform="translate(25,45)" fill="#fde047" stroke="#1e293b" stroke-width="1.8">
+    <rect x="0" y="0" width="30" height="30"/><rect x="30" y="0" width="30" height="30"/>
+    <rect x="60" y="0" width="30" height="30"/><rect x="90" y="0" width="30" height="30"/>
+    <rect x="0" y="30" width="30" height="30"/><rect x="30" y="30" width="30" height="30"/>
+    <rect x="60" y="30" width="30" height="30"/><rect x="90" y="30" width="30" height="30"/>
+  </g>
+  <!-- Right view -->
+  <text x="240" y="30" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Nhìn từ bên phải</text>
+  <g transform="translate(210,45)" fill="#fde047" stroke="#1e293b" stroke-width="1.8">
+    <rect x="30" y="0" width="30" height="30"/>
+    <rect x="0" y="30" width="30" height="30"/><rect x="30" y="30" width="30" height="30"/>
+  </g>
+  <!-- Left view -->
+  <text x="380" y="30" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Nhìn từ bên trái</text>
+  <g transform="translate(350,45)" fill="#fde047" stroke="#1e293b" stroke-width="1.8">
+    <rect x="0" y="0" width="30" height="30"/>
+    <rect x="0" y="30" width="30" height="30"/><rect x="30" y="30" width="30" height="30"/>
+  </g>
+  <!-- Bottom caption -->
+  <text x="230" y="155" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Bài 4 (Toán của Bi): Ba hình chiếu của khối hình Lenny</text>
+  <text x="230" y="178" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#64748b">Đế gồm 2 × 4 hình lập phương, hàng sau cao 2 tầng</text>
+</svg>

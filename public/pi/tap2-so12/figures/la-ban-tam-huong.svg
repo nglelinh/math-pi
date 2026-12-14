@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <rect width="280" height="280" fill="#ffffff"/>
+  <style>
+    .circ { fill: none; stroke: #0f172a; stroke-width: 1.5; }
+    .axis { stroke: #0f172a; stroke-width: 1.4; }
+    .sub { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; }
+    .lbl { font: bold 13px sans-serif; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .sublbl { font: 12px sans-serif; fill: #334155; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <circle cx="140" cy="140" r="85" class="circ"/>
+  <!-- Main axes: Đ (top), N (right), T (bottom), B (left) -->
+  <line x1="140" y1="35" x2="140" y2="245" class="axis"/>
+  <line x1="35" y1="140" x2="245" y2="140" class="axis"/>
+  <!-- Sub-axes: ĐN, TN, TB, ĐB -->
+  <line x1="65" y1="65" x2="215" y2="215" class="sub"/>
+  <line x1="215" y1="65" x2="65" y2="215" class="sub"/>
+  <!-- Center star -->
+  <polygon points="140,95 148,132 185,140 148,148 140,185 132,148 95,140 132,132" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.2"/>
+  <!-- Labels -->
+  <text x="140" y="22" class="lbl">Đ (Đông)</text>
+  <text x="260" y="140" class="lbl">N (Nam)</text>
+  <text x="140" y="258" class="lbl">T (Tây)</text>
+  <text x="20" y="140" class="lbl">B (Bắc)</text>
+  <text x="218" y="55" class="sublbl">ĐN</text>
+  <text x="218" y="225" class="sublbl">TN</text>
+  <text x="62" y="225" class="sublbl">TB</text>
+  <text x="62" y="55" class="sublbl">ĐB</text>
+</svg>

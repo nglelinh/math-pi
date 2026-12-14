@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+  <rect width="460" height="220" fill="#fff"/>
+  <!-- Left: (x+y)^2 -->
+  <rect x="40" y="35" width="140" height="140" fill="#d85a1a" stroke="#111" stroke-width="1.8"/>
+  <text x="110" y="110" text-anchor="middle" font-family="serif" font-size="15" font-style="italic">(x + y)²</text>
+  <text x="110" y="25" text-anchor="middle" font-family="serif" font-size="14" font-style="italic">x + y</text>
+  <text x="20" y="110" text-anchor="middle" font-family="serif" font-size="14" font-style="italic">x + y</text>
+
+  <text x="210" y="110" text-anchor="middle" font-family="serif" font-size="18">=</text>
+
+  <!-- Right: y^2 (95x95) + xy (45x95) + xy (95x45) + x^2 (45x45) -->
+  <rect x="250" y="35" width="95" height="95" fill="#6aaed6" stroke="#111" stroke-width="1.6"/>
+  <text x="297" y="87" text-anchor="middle" font-family="serif" font-size="15" font-style="italic">y²</text>
+  <rect x="345" y="35" width="45" height="95" fill="#9bc53d" stroke="#111" stroke-width="1.6"/>
+  <text x="367" y="87" text-anchor="middle" font-family="serif" font-size="14" font-style="italic">xy</text>
+  <rect x="250" y="130" width="95" height="45" fill="#9bc53d" stroke="#111" stroke-width="1.6"/>
+  <text x="297" y="157" text-anchor="middle" font-family="serif" font-size="14" font-style="italic">xy</text>
+  <rect x="345" y="130" width="45" height="45" fill="#5c2c06" stroke="#111" stroke-width="1.6"/>
+  <text x="367" y="157" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" fill="#fff">x²</text>
+
+  <text x="238" y="87" text-anchor="end" font-family="serif" font-size="13" font-style="italic">y</text>
+  <text x="238" y="157" text-anchor="end" font-family="serif" font-size="13" font-style="italic">x</text>
+  <text x="297" y="193" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">y</text>
+  <text x="367" y="193" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">x</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 310">
+  <rect width="280" height="310" fill="#f5f5f4"/>
+  <!-- 9x10 xiangqi board: x=30..250 (step 27.5), y=30..277.5 (step 27.5) -->
+  <g stroke="#292524" stroke-width="1" fill="none">
+    <!-- Horizontal lines -->
+    <line x1="30" y1="30" x2="250" y2="30"/><line x1="30" y1="57.5" x2="250" y2="57.5"/>
+    <line x1="30" y1="85" x2="250" y2="85"/><line x1="30" y1="112.5" x2="250" y2="112.5"/>
+    <line x1="30" y1="140" x2="250" y2="140"/><line x1="30" y1="167.5" x2="250" y2="167.5"/>
+    <line x1="30" y1="195" x2="250" y2="195"/><line x1="30" y1="222.5" x2="250" y2="222.5"/>
+    <line x1="30" y1="250" x2="250" y2="250"/><line x1="30" y1="277.5" x2="250" y2="277.5"/>
+    <!-- Vertical lines -->
+    <line x1="30" y1="30" x2="30" y2="277.5"/><line x1="250" y1="30" x2="250" y2="277.5"/>
+    <line x1="57.5" y1="30" x2="57.5" y2="140"/><line x1="57.5" y1="167.5" x2="57.5" y2="277.5"/>
+    <line x1="85" y1="30" x2="85" y2="140"/><line x1="85" y1="167.5" x2="85" y2="277.5"/>
+    <line x1="112.5" y1="30" x2="112.5" y2="140"/><line x1="112.5" y1="167.5" x2="112.5" y2="277.5"/>
+    <line x1="140" y1="30" x2="140" y2="140"/><line x1="140" y1="167.5" x2="140" y2="277.5"/>
+    <line x1="167.5" y1="30" x2="167.5" y2="140"/><line x1="167.5" y1="167.5" x2="167.5" y2="277.5"/>
+    <line x1="195" y1="30" x2="195" y2="140"/><line x1="195" y1="167.5" x2="195" y2="277.5"/>
+    <line x1="222.5" y1="30" x2="222.5" y2="140"/><line x1="222.5" y1="167.5" x2="222.5" y2="277.5"/>
+    <!-- Palaces -->
+    <line x1="112.5" y1="30" x2="167.5" y2="85"/><line x1="167.5" y1="30" x2="112.5" y2="85"/>
+    <line x1="112.5" y1="222.5" x2="167.5" y2="277.5"/><line x1="167.5" y1="222.5" x2="112.5" y2="277.5"/>
+  </g>
+  <g font-family="sans-serif" font-size="10" fill="#57534e" text-anchor="middle">
+    <text x="30" y="20">1</text><text x="57.5" y="20">2</text><text x="85" y="20">3</text>
+    <text x="112.5" y="20">4</text><text x="140" y="20">5</text><text x="167.5" y="20">6</text>
+    <text x="195" y="20">7</text><text x="222.5" y="20">8</text><text x="250" y="20">9</text>
+    <text x="30" y="298">9</text><text x="57.5" y="298">8</text><text x="85" y="298">7</text>
+    <text x="112.5" y="298">6</text><text x="140" y="298">5</text><text x="167.5" y="298">4</text>
+    <text x="195" y="298">3</text><text x="222.5" y="298">2</text><text x="250" y="298">1</text>
+  </g>
+  <!-- Pieces -->
+  <!-- Black Advisor at (6,1) -> (167.5, 30) -->
+  <circle cx="167.5" cy="30" r="11" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="167.5" y="34" font-family="serif" font-size="13" fill="#111" text-anchor="middle">士</text>
+  <!-- Black General at (6,2) -> (167.5, 57.5) -->
+  <circle cx="167.5" cy="57.5" r="11" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="167.5" y="61.5" font-family="serif" font-size="13" fill="#111" text-anchor="middle">將</text>
+  <!-- Red Pawn at (4,2) -> (112.5, 57.5) -->
+  <circle cx="112.5" cy="57.5" r="11" fill="#fff" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="112.5" y="61.5" font-family="serif" font-size="13" fill="#991b1b" text-anchor="middle">兵</text>
+  <!-- Black Advisor at (4,3) -> (112.5, 85) -->
+  <circle cx="112.5" cy="85" r="11" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="112.5" y="89" font-family="serif" font-size="13" fill="#111" text-anchor="middle">士</text>
+  <!-- Black Elephant at (5,3) -> (140, 85) -->
+  <circle cx="140" cy="85" r="11" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="140" y="89" font-family="serif" font-size="13" fill="#111" text-anchor="middle">象</text>
+  <!-- Red Knight at (8,7) -> (222.5, 195) -->
+  <circle cx="222.5" cy="195" r="11" fill="#fff" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="222.5" y="199" font-family="serif" font-size="13" fill="#991b1b" text-anchor="middle">傌</text>
+  <!-- Red King at (5,10) -> (140, 277.5) -->
+  <circle cx="140" cy="277.5" r="11" fill="#fff" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="140" y="281.5" font-family="serif" font-size="13" fill="#991b1b" text-anchor="middle">帥</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.4" fill="none">
+    <line x1="20" y1="164" x2="264" y2="164"/>
+    <line x1="76" y1="186" x2="76" y2="16"/>
+    <polyline points="259,160 264,164 259,168"/>
+    <polyline points="72,21 76,16 80,21"/>
+    <!-- Curve f(x) from a(40,94) to b(220,130) with peak d(170,36) -->
+    <path d="M 40 94 C 60 120, 80 128, 96 64 C 110 42, 124 88, 138 88 C 154 88, 160 36, 170 36 C 184 36, 196 114, 220 130" stroke-width="1.8"/>
+    <line x1="40" y1="94" x2="40" y2="164" stroke-dasharray="3,3" stroke-width="1"/>
+    <line x1="154" y1="60" x2="154" y2="164" stroke-dasharray="3,3" stroke-width="1"/>
+    <line x1="170" y1="36" x2="170" y2="164" stroke-dasharray="3,3" stroke-width="1"/>
+    <line x1="220" y1="130" x2="220" y2="164" stroke-dasharray="3,3" stroke-width="1"/>
+    <line x1="76" y1="36" x2="170" y2="36" stroke-dasharray="3,3" stroke-width="1"/>
+    <line x1="76" y1="60" x2="154" y2="60" stroke-dasharray="3,3" stroke-width="1"/>
+    <line x1="76" y1="130" x2="220" y2="130" stroke-dasharray="3,3" stroke-width="1"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="40" cy="94" r="2.2"/>
+    <circle cx="154" cy="60" r="2.2"/>
+    <circle cx="170" cy="36" r="2.2"/>
+    <circle cx="220" cy="130" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111111">
+    <text x="260" y="178">x</text>
+    <text x="64" y="22">y</text>
+    <text x="36" y="178">a</text>
+    <text x="150" y="178">x</text>
+    <text x="166" y="178">d</text>
+    <text x="216" y="178">b</text>
+    <text x="224" y="158">c</text>
+    <text x="48" y="40">f(d)</text>
+    <text x="48" y="64">f(x)</text>
+    <text x="80" y="96">f(a)</text>
+    <text x="48" y="132">f(b)</text>
+    <text x="80" y="148">f(c)</text>
+  </g>
+</svg>

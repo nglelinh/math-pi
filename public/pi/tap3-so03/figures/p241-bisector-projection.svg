@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280">
+  <rect width="420" height="280" fill="#ffffff"/>
+  <!-- Triangle ABC: A=(140,30), B=(60,240), C=(360,240), M=(210,240) -->
+  <polygon points="140,30 60,240 360,240" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="140" y1="30" x2="210" y2="240" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- K on AM: let's place K=(168,114) -->
+  <!-- D = proj of B on MD (bisector of BMA), E = proj of C on ME (bisector of AMC) -->
+  <!-- Visual clean geometry: B=(60,240), M=(210,240), K=(170,120), D=(115,180), E=(255,185), F=(190,182) -->
+  <line x1="60" y1="240" x2="170" y2="120" stroke="#2563eb" stroke-width="1.6"/>
+  <line x1="360" y1="240" x2="170" y2="120" stroke="#2563eb" stroke-width="1.6"/>
+  <line x1="210" y1="240" x2="115" y2="180" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="210" y1="240" x2="255" y2="185" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="115" y1="180" x2="255" y2="185" stroke="#059669" stroke-width="1.8"/>
+  <!-- Points -->
+  <circle cx="140" cy="30" r="3" fill="#1e293b"/><text x="140" y="20" font-family="serif" font-size="14" font-style="italic" text-anchor="middle">A</text>
+  <circle cx="60" cy="240" r="3" fill="#1e293b"/><text x="48" y="252" font-family="serif" font-size="14" font-style="italic">B</text>
+  <circle cx="360" cy="240" r="3" fill="#1e293b"/><text x="366" y="252" font-family="serif" font-size="14" font-style="italic">C</text>
+  <circle cx="210" cy="240" r="3" fill="#1e293b"/><text x="210" y="258" font-family="serif" font-size="14" font-style="italic" text-anchor="middle">M</text>
+  <circle cx="170" cy="120" r="3" fill="#2563eb"/><text x="180" y="118" font-family="serif" font-size="14" font-style="italic">K</text>
+  <circle cx="115" cy="180" r="3" fill="#dc2626"/><text x="100" y="178" font-family="serif" font-size="14" font-style="italic">D</text>
+  <circle cx="255" cy="185" r="3" fill="#dc2626"/><text x="263" y="183" font-family="serif" font-size="14" font-style="italic">E</text>
+  <circle cx="191" cy="183" r="3" fill="#059669"/><text x="196" y="174" font-family="serif" font-size="14" font-style="italic">F</text>
+</svg>

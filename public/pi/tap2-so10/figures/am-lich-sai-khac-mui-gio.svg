@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 195" width="360" height="195">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #111827; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .italic { font-style: italic; }
+    .bold { font-weight: bold; }
+  </style>
+
+  <text x="20" y="35" font-size="12" class="sans bold">Giờ UTC:</text>
+  <text x="155" y="35" font-size="11" text-anchor="middle" class="sans">16:00</text>
+  <text x="195" y="35" font-size="11" text-anchor="middle" class="sans bold">16:02</text>
+  <text x="275" y="35" font-size="11" text-anchor="middle" class="sans">17:00</text>
+  <!-- Hanoi UTC+7 -->
+  <text x="20" y="75" font-size="12" class="sans bold">Giờ Hà Nội:</text>
+  <rect x="115" y="60" width="160" height="22" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+  <rect x="275" y="60" width="60" height="22" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+  <text x="155" y="54" font-size="11" text-anchor="middle" class="sans">23:00</text>
+  <text x="195" y="54" font-size="11" text-anchor="middle" class="sans">23:02</text>
+  <text x="275" y="54" font-size="11" text-anchor="middle" class="sans">24:00</text>
+  <text x="215" y="75" font-size="11" text-anchor="middle" class="sans bold">7/11</text>
+  <text x="305" y="75" font-size="11" text-anchor="middle" class="sans bold">8/11</text>
+  <!-- Beijing UTC+8 -->
+  <text x="20" y="120" font-size="12" class="sans bold">Giờ Bắc Kinh:</text>
+  <rect x="115" y="105" width="40" height="22" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+  <rect x="155" y="105" width="180" height="22" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+  <text x="155" y="99" font-size="11" text-anchor="middle" class="sans">00:00</text>
+  <text x="195" y="99" font-size="11" text-anchor="middle" class="sans">00:02</text>
+  <text x="275" y="99" font-size="11" text-anchor="middle" class="sans">01:00</text>
+  <text x="135" y="120" font-size="11" text-anchor="middle" class="sans bold">7/11</text>
+  <text x="235" y="120" font-size="11" text-anchor="middle" class="sans bold">8/11</text>
+  <!-- Vertical line for Diem soc -->
+  <line x1="195" y1="38" x2="195" y2="145" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="195" y="158" font-size="12" text-anchor="middle" fill="#dc2626" style="fill:#dc2626" class="sans bold">Điểm sóc</text>
+  <text x="180" y="182" font-size="13" text-anchor="middle" class="italic">Hình 2. Sai khác ngày sóc do múi giờ Hà Nội (UTC+7) và Bắc Kinh (UTC+8).</text>
+
+</svg>

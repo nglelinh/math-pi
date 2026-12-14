@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 265" width="290" height="265">
+  <rect width="290" height="265" fill="#fff"/>
+  <!-- a) -->
+  <line x1="35" y1="15" x2="35" y2="105" stroke="#111" stroke-width="1.2"/>
+  <line x1="35" y1="105" x2="260" y2="105" stroke="#111" stroke-width="1.2"/>
+  <line x1="35" y1="60" x2="255" y2="60" stroke="#999" stroke-dasharray="3,3"/>
+  <text x="262" y="64" font-family="sans-serif" font-size="11">1</text>
+  <text x="265" y="109" font-family="serif" font-size="12" font-style="italic">n</text>
+  <text x="15" y="105" font-family="sans-serif" font-size="12">a)</text>
+  <circle cx="48" cy="92.8" r="2.2" fill="#1e56a0"/><circle cx="61" cy="34.4" r="2.2" fill="#1e56a0"/><circle cx="74" cy="79.9" r="2.2" fill="#1e56a0"/><circle cx="87" cy="44.5" r="2.2" fill="#1e56a0"/><circle cx="100" cy="72.1" r="2.2" fill="#1e56a0"/><circle cx="113" cy="50.5" r="2.2" fill="#1e56a0"/><circle cx="126" cy="67.4" r="2.2" fill="#1e56a0"/><circle cx="139" cy="54.2" r="2.2" fill="#1e56a0"/><circle cx="152" cy="64.5" r="2.2" fill="#1e56a0"/><circle cx="165" cy="56.5" r="2.2" fill="#1e56a0"/><circle cx="178" cy="62.7" r="2.2" fill="#1e56a0"/><circle cx="191" cy="57.9" r="2.2" fill="#1e56a0"/><circle cx="204" cy="61.7" r="2.2" fill="#1e56a0"/><circle cx="217" cy="58.7" r="2.2" fill="#1e56a0"/><circle cx="230" cy="61.0" r="2.2" fill="#1e56a0"/><circle cx="243" cy="59.2" r="2.2" fill="#1e56a0"/>
+  <!-- b) with epsilon tube -->
+  <rect x="35" y="168" width="220" height="24" fill="#fff3e0" opacity="0.7"/>
+  <line x1="35" y1="130" x2="35" y2="225" stroke="#111" stroke-width="1.2"/>
+  <line x1="35" y1="225" x2="260" y2="225" stroke="#111" stroke-width="1.2"/>
+  <line x1="35" y1="168" x2="255" y2="168" stroke="#e65100" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="35" y1="192" x2="255" y2="192" stroke="#e65100" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="126" y1="180" x2="126" y2="225" stroke="#555" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="258" y="172" font-family="sans-serif" font-size="10">1+ε</text>
+  <text x="258" y="196" font-family="sans-serif" font-size="10">1-ε</text>
+  <text x="126" y="238" text-anchor="middle" font-family="serif" font-size="11" font-style="italic">N₀</text>
+  <text x="265" y="229" font-family="serif" font-size="12" font-style="italic">n</text>
+  <text x="15" y="225" font-family="sans-serif" font-size="12">b)</text>
+  <circle cx="48" cy="212.8" r="2.2" fill="#1e56a0"/><circle cx="61" cy="154.4" r="2.2" fill="#1e56a0"/><circle cx="74" cy="199.9" r="2.2" fill="#1e56a0"/><circle cx="87" cy="164.5" r="2.2" fill="#1e56a0"/><circle cx="100" cy="192.1" r="2.2" fill="#1e56a0"/><circle cx="113" cy="170.5" r="2.2" fill="#1e56a0"/><circle cx="126" cy="187.4" r="2.2" fill="#1e56a0"/><circle cx="139" cy="174.2" r="2.2" fill="#1e56a0"/><circle cx="152" cy="184.5" r="2.2" fill="#1e56a0"/><circle cx="165" cy="176.5" r="2.2" fill="#1e56a0"/><circle cx="178" cy="182.7" r="2.2" fill="#1e56a0"/><circle cx="191" cy="177.9" r="2.2" fill="#1e56a0"/><circle cx="204" cy="181.7" r="2.2" fill="#1e56a0"/><circle cx="217" cy="178.7" r="2.2" fill="#1e56a0"/><circle cx="230" cy="181.0" r="2.2" fill="#1e56a0"/><circle cx="243" cy="179.2" r="2.2" fill="#1e56a0"/>
+  <text x="145" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" font-style="italic" fill="#333">Hình 3: Định nghĩa giới hạn dãy số bằng dải ε</text>
+</svg>

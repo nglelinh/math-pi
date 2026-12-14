@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" width="360" height="150">
+  <!-- Left: Pinwheel tile with inscribed equilateral triangle -->
+  <g transform="translate(80, 80)">
+    <!-- Pinwheel curved boundary around equilateral triangle vertices: (0,-52), (-45, 26), (45, 26) -->
+    <path d="M 0,-52 C -25,-30 -15,0 -45,26 C -15,20 15,40 45,26 C 15,5 25,-30 0,-52 Z" fill="#ef476f" fill-opacity="0.85" stroke="#111" stroke-width="1.4"/>
+    <polygon points="0,-52 -45,26 45,26" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="3,2"/>
+  </g>
+  <!-- Arrow -->
+  <line x1="150" y1="80" x2="195" y2="80" stroke="#111" stroke-width="1.6"/>
+  <polygon points="195,80 187,76 187,84" fill="#111"/>
+  <!-- Right: Reassembled equilateral triangle -->
+  <g transform="translate(275, 80)">
+    <polygon points="0,-52 -45,26 45,26" fill="#e5989b" stroke="#111" stroke-width="1.6"/>
+  </g>
+</svg>

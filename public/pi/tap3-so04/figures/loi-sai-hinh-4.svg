@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <rect width="360" height="240" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.8" fill="none">
+    <!-- Base AB -->
+    <line x1="70" y1="205" x2="230" y2="205"/>
+    <!-- Perpendicular BQ -->
+    <line x1="230" y1="205" x2="230" y2="25"/>
+    <!-- Oblique ray AP -->
+    <line x1="70" y1="205" x2="185" y2="25"/>
+    <!-- Segments A1B1 and A2B2 -->
+    <line x1="108" y1="145" x2="230" y2="125" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="138" y1="98" x2="230" y2="85" stroke="#2563eb" stroke-width="1.4"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="70" cy="205" r="2.5"/>
+    <circle cx="150" cy="205" r="2.5"/>
+    <circle cx="230" cy="205" r="2.5"/>
+    <circle cx="108" cy="145" r="2.5"/>
+    <circle cx="230" cy="125" r="2.5"/>
+    <circle cx="138" cy="98" r="2.5"/>
+    <circle cx="230" cy="85" r="2.5"/>
+    <circle cx="160" cy="64" r="2.5"/>
+    <circle cx="230" cy="52" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="13" fill="#1e293b" font-style="italic">
+    <text x="64" y="222">A</text>
+    <text x="146" y="222">C</text>
+    <text x="226" y="222">B</text>
+    <text x="86" y="148">A₁</text>
+    <text x="237" y="130">B₁</text>
+    <text x="165" y="152">C₁</text>
+    <text x="116" y="100">A₂</text>
+    <text x="237" y="88">B₂</text>
+    <text x="182" y="106">C₂</text>
+    <text x="138" y="66">A₃</text>
+    <text x="237" y="56">B₃</text>
+    <text x="180" y="20">P</text>
+    <text x="230" y="20">Q</text>
+  </g>
+</svg>

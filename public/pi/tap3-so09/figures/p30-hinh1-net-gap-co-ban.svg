@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#111"/>
+    </marker>
+  </defs>
+  <!-- Original square -->
+  <rect x="25" y="65" width="85" height="85" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <!-- Arrow to (a) -->
+  <path d="M120,75 Q150,45 180,55" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#arr-f)"/>
+  <text x="195" y="25" font-family="serif" font-size="13" font-weight="bold">(a) Kiểu gấp sách</text>
+  <rect x="195" y="32" width="42.5" height="75" fill="#d0d0d0" stroke="#111" stroke-width="1.8"/>
+  <rect x="237.5" y="32" width="42.5" height="75" fill="none" stroke="#777" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Arrow to (b) -->
+  <path d="M120,145 Q150,175 180,165" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#arr-f)"/>
+  <text x="195" y="130" font-family="serif" font-size="13" font-weight="bold">(b) Kiểu gấp chéo</text>
+  <polygon points="195,210 270,135 270,210" fill="#ffffff" stroke="#777" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polygon points="195,135 270,135 195,210" fill="#b0b0b0" stroke="#111" stroke-width="1.8"/>
+</svg>

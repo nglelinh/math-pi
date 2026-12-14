@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" width="360" height="330">
+  <rect width="360" height="330" fill="#ffffff"/>
+  <!-- Outer tangent circle (O, AB) -->
+  <circle cx="175" cy="166.7" r="100" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <!-- 4 circles on sides -->
+  <circle cx="150" cy="210" r="50" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <circle cx="225" cy="166.7" r="50" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <circle cx="200" cy="123.4" r="50" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <circle cx="125" cy="166.7" r="50" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <!-- Rhombus ABCD and diagonals -->
+  <polygon points="100,210 200,210 250,123.4 150,123.4" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="100" y1="210" x2="250" y2="123.4" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="200" y1="210" x2="150" y2="123.4" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="175" cy="166.7" r="2.8" fill="#0f172a"/>
+  <text x="86" y="222" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">A</text>
+  <text x="205" y="224" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">B</text>
+  <text x="256" y="122" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">C</text>
+  <text x="136" y="118" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">D</text>
+  <text x="178" y="160" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">O</text>
+</svg>

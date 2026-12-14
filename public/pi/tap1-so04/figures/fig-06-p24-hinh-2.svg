@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="420" height="155">
+  <!-- Three regular hexagons showing 3 triangle types -->
+  <!-- Hex 1: center (70, 78), R=52 -> A=(70,26), F=(115,52), E=(115,104), D=(70,130), C=(25,104), B=(25,52) -->
+  <g>
+    <polygon points="70,26 115,52 115,104 70,130 25,104 25,52" fill="none" stroke="#111" stroke-width="1.4"/>
+    <!-- Type 1: A-B-F -->
+    <polygon points="70,26 25,52 115,52" fill="#1b5e20" stroke="#111" stroke-width="1.2"/>
+    <text x="70" y="19" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">A</text>
+    <text x="16" y="54" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">B</text>
+    <text x="16" y="108" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">C</text>
+    <text x="70" y="144" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">D</text>
+    <text x="124" y="108" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">E</text>
+    <text x="124" y="54" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">F</text>
+  </g>
+  <!-- Hex 2: center (210, 78), R=52 -->
+  <g transform="translate(140,0)">
+    <polygon points="70,26 115,52 115,104 70,130 25,104 25,52" fill="none" stroke="#111" stroke-width="1.4"/>
+    <!-- Type 2: B-E-F -->
+    <polygon points="25,52 115,104 115,52" fill="#1b5e20" stroke="#111" stroke-width="1.2"/>
+    <text x="70" y="19" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">A</text>
+    <text x="16" y="54" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">B</text>
+    <text x="16" y="108" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">C</text>
+    <text x="70" y="144" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">D</text>
+    <text x="124" y="108" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">E</text>
+    <text x="124" y="54" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">F</text>
+  </g>
+  <!-- Hex 3: center (350, 78), R=52 -->
+  <g transform="translate(280,0)">
+    <polygon points="70,26 115,52 115,104 70,130 25,104 25,52" fill="none" stroke="#111" stroke-width="1.4"/>
+    <!-- Type 3: B-D-F (equilateral) -->
+    <polygon points="25,52 70,130 115,52" fill="#1b5e20" stroke="#111" stroke-width="1.2"/>
+    <text x="70" y="19" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">A</text>
+    <text x="16" y="54" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">B</text>
+    <text x="16" y="108" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">C</text>
+    <text x="70" y="144" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">D</text>
+    <text x="124" y="108" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">E</text>
+    <text x="124" y="54" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#111">F</text>
+  </g>
+</svg>

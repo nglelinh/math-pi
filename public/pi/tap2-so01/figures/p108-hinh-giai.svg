@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.2" fill="none">
+    <!-- A(210, 30), B(140, 200), C(285, 200) -->
+    <polygon points="210,30 140,200 285,200" stroke-width="1.4"/>
+    <!-- Rotated B'(42, 72) around A by 60 deg -->
+    <polygon points="210,30 42,72 140,200" stroke="#64748b" stroke-dasharray="4,3"/>
+    <!-- Cevians -->
+    <line x1="210" y1="30" x2="205" y2="200"/>
+    <line x1="140" y1="200" x2="245" y2="110"/>
+    <line x1="285" y1="200" x2="178" y2="108"/>
+    <!-- A1B1C1 -->
+    <polygon points="205,200 245,110 178,108" stroke="#2563eb" stroke-width="1.2"/>
+    <!-- Dashed lines from B' to I', H', C -->
+    <line x1="42" y1="72" x2="285" y2="200" stroke="#64748b" stroke-dasharray="3,2"/>
+    <line x1="148" y1="128" x2="208" y2="152" stroke="#dc2626" stroke-dasharray="3,2"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="210" cy="30" r="2.2"/>
+    <circle cx="140" cy="200" r="2.2"/>
+    <circle cx="285" cy="200" r="2.2"/>
+    <circle cx="42" cy="72" r="2.1"/>
+    <circle cx="205" cy="200" r="2.0"/>
+    <circle cx="245" cy="110" r="2.0"/>
+    <circle cx="178" cy="108" r="2.0"/>
+    <circle cx="208" cy="152" r="2.0"/>
+    <circle cx="195" cy="136" r="2.0"/>
+    <circle cx="148" cy="128" r="2.0"/>
+    <circle cx="156" cy="112" r="2.0"/>
+  </g>
+  <g font-family="serif" font-size="12" font-style="italic" fill="#0f172a">
+    <text x="214" y="25">A</text>
+    <text x="126" y="210">B</text>
+    <text x="290" y="210">C</text>
+    <text x="28" y="70">B'</text>
+    <text x="200" y="215">A₁</text>
+    <text x="250" y="110">B₁</text>
+    <text x="163" y="106">C₁</text>
+    <text x="213" y="158">I</text>
+    <text x="198" y="132">H</text>
+    <text x="134" y="135">I'</text>
+    <text x="148" y="106">H'</text>
+  </g>
+</svg>

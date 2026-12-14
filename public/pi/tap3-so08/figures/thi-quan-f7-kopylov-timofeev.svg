@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#ffffff"/>
+  <rect x="28" y="16" width="208" height="208" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <g fill="#cbd5e1">
+    <rect x="54" y="16" width="26" height="26"/><rect x="106" y="16" width="26" height="26"/><rect x="158" y="16" width="26" height="26"/><rect x="210" y="16" width="26" height="26"/>
+    <rect x="28" y="42" width="26" height="26"/><rect x="80" y="42" width="26" height="26"/><rect x="132" y="42" width="26" height="26"/><rect x="184" y="42" width="26" height="26"/>
+    <rect x="54" y="68" width="26" height="26"/><rect x="106" y="68" width="26" height="26"/><rect x="158" y="68" width="26" height="26"/><rect x="210" y="68" width="26" height="26"/>
+    <rect x="28" y="94" width="26" height="26"/><rect x="80" y="94" width="26" height="26"/><rect x="132" y="94" width="26" height="26"/><rect x="184" y="94" width="26" height="26"/>
+    <rect x="54" y="120" width="26" height="26"/><rect x="106" y="120" width="26" height="26"/><rect x="158" y="120" width="26" height="26"/><rect x="210" y="120" width="26" height="26"/>
+    <rect x="28" y="146" width="26" height="26"/><rect x="80" y="146" width="26" height="26"/><rect x="132" y="146" width="26" height="26"/><rect x="184" y="146" width="26" height="26"/>
+    <rect x="54" y="172" width="26" height="26"/><rect x="106" y="172" width="26" height="26"/><rect x="158" y="172" width="26" height="26"/><rect x="210" y="172" width="26" height="26"/>
+    <rect x="28" y="198" width="26" height="26"/><rect x="80" y="198" width="26" height="26"/><rect x="132" y="198" width="26" height="26"/><rect x="184" y="198" width="26" height="26"/>
+  </g>
+  <g font-family="sans-serif" font-size="11" fill="#334155" text-anchor="middle">
+    <text x="16" y="33">8</text><text x="16" y="59">7</text><text x="16" y="85">6</text><text x="16" y="111">5</text>
+    <text x="16" y="137">4</text><text x="16" y="163">3</text><text x="16" y="189">2</text><text x="16" y="215">1</text>
+    <text x="41" y="240">a</text><text x="67" y="240">b</text><text x="93" y="240">c</text><text x="119" y="240">d</text>
+    <text x="145" y="240">e</text><text x="171" y="240">f</text><text x="197" y="240">g</text><text x="223" y="240">h</text>
+  </g>
+  <!-- Hình 1: Kopylov - Timofeev 1969 -->
+  <!-- Black: Ba8, Rd8, Rf8, Kg8, Qb7, Be7, Pf7, Pg7, Pb6, Pe6, Ph6, Nh5 -->
+  <g font-family="serif" font-size="19" text-anchor="middle" fill="#0f172a">
+    <text x="41" y="36">♝</text><text x="119" y="36">♜</text><text x="171" y="36">♜</text><text x="197" y="36">♚</text>
+    <text x="67" y="62">♛</text><text x="145" y="62">♝</text><text x="171" y="62">♟</text><text x="197" y="62">♟</text>
+    <text x="67" y="88">♟</text><text x="145" y="88">♟</text><text x="223" y="88">♟</text>
+    <text x="145" y="114">♘</text><text x="223" y="114">♞</text>
+    <text x="93" y="140">♙</text><text x="171" y="140">♖</text>
+    <text x="67" y="166">♙</text><text x="93" y="166">♗</text><text x="171" y="166">♘</text>
+    <text x="67" y="192">♙</text><text x="145" y="192">♕</text><text x="171" y="192">♙</text><text x="197" y="192">♙</text><text x="223" y="192">♙</text>
+    <text x="145" y="218">♖</text><text x="197" y="218">♔</text>
+  </g>
+  <text x="132" y="255" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">Hình 1: M. Kopylov – Timofeev (USSR 1969)</text>
+</svg>

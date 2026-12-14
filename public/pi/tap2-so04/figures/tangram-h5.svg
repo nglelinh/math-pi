@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <!-- Tangram square 160x160 from (30,30) to (190,190) -->
+  <!-- Coordinates normalized to [0,160]:
+       Corners: TL(0,0), TR(160,0), BR(160,160), BL(0,160)
+       Center: O(80,80)
+       Midpoints: T(80,0), R(160,80), B(80,160), L(0,80)
+       Wait: standard tangram:
+       Diag 1: BL(0,160) to TR(160,0)
+       Diag 2 (half): TL(0,0) to O(80,80)
+       Medium triangle: T(80,0) to R(160,80) -> vertices TR(160,0), T(80,0), R(160,80)
+       Wait: look at Hinh 5 on p. 53:
+       Large triangle 1 (pink): TL(0,0), TR(160,0)... wait no:
+       In Hinh 5:
+       - Top-left pink triangle: TL(0,0), T(80,0)... no, it's TL(0,0), TR(160,0), center(80,80)? No, top-left has vertical edge on left? Let's look at Hinh 5:
+       Left edge has yellow triangle (TL(0,0), L(0,80)? No, TL(0,0) to BL(0,160) is yellow!).
+       Wait: yellow is a large triangle? No, BL(0,160) to (80,80)? No, let's check standard tangram orientation in Hinh 5:
+       Left vertical edge is divided? No, bottom-left is yellow: (0,0)-(0,160)-(40,120)? Let's use the exact construction from p. 54 (ABCD)!
+       In p. 54:
+       Square ABCD: A(0,0), B(160,0), C(160,160), D(0,160).
+       E midpoint of AB: (80,0). F midpoint of AD: (0,80).
+       G midpoint of EF: (40,40).
+       Diagonal BD: (160,0) to (0,160).
+       H, O, I divide BD into 4 equal parts:
+       H = (40, 120), O = (80, 80), I = (120, 40).
+       Lines:
+       - BD: (160,0) to (0,160)
+       - OC: (80,80) to (160,160)
+       - EF: (80,0) to (0,80)
+       - GO: (40,40) to (80,80)
+       - GH: (40,40) to (40,120)
+       - EI: (80,0) to (120,40)
+       Let's verify the 7 pieces!
+       1. Large triangle 1 (OBC): O(80,80), B(160,0), C(160,160)
+       2. Large triangle 2 (ODC): O(80,80), D(0,160), C(160,160)
+       3. Medium triangle (AEF): A(0,0), E(80,0), F(0,80)
+       4. Square (OIEG): O(80,80), I(120,40), E(80,0), G(40,40)
+       5. Small triangle 1 (EBI): E(80,0), B(160,0), I(120,40)
+       6. Small triangle 2 (OGH): O(80,80), G(40,40), H(40,120)
+       7. Parallelogram (DFGH): D(0,160), F(0,80), G(40,40), H(40,120)
+  -->
+  <g transform="translate(30,30)" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="80,80 160,0 160,160" fill="#ef4444"/>
+    <polygon points="80,80 0,160 160,160" fill="#3b82f6"/>
+    <polygon points="0,0 80,0 0,80" fill="#ec4899"/>
+    <polygon points="80,80 120,40 80,0 40,40" fill="#84cc16"/>
+    <polygon points="80,0 160,0 120,40" fill="#06b6d4"/>
+    <polygon points="80,80 40,40 40,120" fill="#7c3aed"/>
+    <polygon points="0,160 0,80 40,40 40,120" fill="#eab308"/>
+  </g>
+</svg>

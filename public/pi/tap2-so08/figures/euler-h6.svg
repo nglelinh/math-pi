@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <rect width="200" height="220" fill="#ffffff"/>
+  <!-- Klein bottle outline -->
+  <path d="M 100 25 C 145 25, 165 65, 130 110 C 110 135, 145 160, 145 182 C 145 198, 55 198, 55 182 C 55 150, 75 115, 75 75 C 75 45, 85 25, 100 25 Z" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Neck passing through side -->
+  <path d="M 102 45 C 122 45, 128 65, 108 92 C 94 112, 85 140, 88 182" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <path d="M 100 45 C 88 45, 88 68, 100 85" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Base ellipse -->
+  <ellipse cx="100" cy="182" rx="45" ry="10" fill="none" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="4 3"/>
+</svg>

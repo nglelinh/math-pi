@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 455" width="560" height="455">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111827; }
+    .lbl-sm { font-family: "Times New Roman", serif; font-size: 11px; fill: #374151; }
+    .lbl-it { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #111827; }
+    .lbl-b { font-family: "Times New Roman", serif; font-weight: bold; font-size: 14px; fill: #111827; }
+    .axis { stroke: #374151; stroke-width: 1.2; }
+    .grid { stroke: #e5e7eb; stroke-width: 0.8; stroke-dasharray: 2,2; }
+    .curve { fill: none; stroke: #2563eb; stroke-width: 2; }
+    .curve2 { fill: none; stroke: #dc2626; stroke-width: 2; }
+    .geom { fill: none; stroke: #111827; stroke-width: 1.5; }
+    .geom-red { fill: none; stroke: #991b1b; stroke-width: 1.6; }
+  </style>
+<line x1="280" y1="25" x2="70" y2="85" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="25" x2="175" y2="85" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="25" x2="280" y2="85" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="25" x2="385" y2="85" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="25" x2="490" y2="85" stroke="#374151" stroke-width="1.1"/>
+<line x1="70" y1="85" x2="175" y2="145" stroke="#374151" stroke-width="1.1"/>
+<line x1="175" y1="85" x2="175" y2="145" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="85" x2="175" y2="145" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="85" x2="280" y2="145" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="85" x2="385" y2="145" stroke="#374151" stroke-width="1.1"/>
+<line x1="385" y1="85" x2="385" y2="145" stroke="#374151" stroke-width="1.1"/>
+<line x1="490" y1="85" x2="385" y2="145" stroke="#374151" stroke-width="1.1"/>
+<line x1="175" y1="145" x2="280" y2="200" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="145" x2="280" y2="200" stroke="#374151" stroke-width="1.1"/>
+<line x1="385" y1="145" x2="280" y2="200" stroke="#374151" stroke-width="1.1"/>
+<rect x="243.5" y="15" width="73" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="29" text-anchor="middle" class="lbl-sm">ℚ(⁴√2, i)</text>
+<rect x="26.5" y="75" width="87" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="70" y="89" text-anchor="middle" class="lbl-sm">ℚ((1+i)⁴√2)</text>
+<rect x="131.5" y="75" width="87" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="175" y="89" text-anchor="middle" class="lbl-sm">ℚ((1−i)⁴√2)</text>
+<rect x="247.0" y="75" width="66" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="89" text-anchor="middle" class="lbl-sm">ℚ(i, √2)</text>
+<rect x="359.0" y="75" width="52" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="385" y="89" text-anchor="middle" class="lbl-sm">ℚ(⁴√2)</text>
+<rect x="460.5" y="75" width="59" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="490" y="89" text-anchor="middle" class="lbl-sm">ℚ(i⁴√2)</text>
+<rect x="149.0" y="135" width="52" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="175" y="149" text-anchor="middle" class="lbl-sm">ℚ(i√2)</text>
+<rect x="258.0" y="135" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="149" text-anchor="middle" class="lbl-sm">ℚ(i)</text>
+<rect x="362.5" y="135" width="45" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="385" y="149" text-anchor="middle" class="lbl-sm">ℚ(√2)</text>
+<rect x="258.0" y="190" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="204" text-anchor="middle" class="lbl-sm">ℚ</text>
+<line x1="280" y1="255" x2="80" y2="315" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="255" x2="180" y2="315" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="255" x2="280" y2="315" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="255" x2="380" y2="315" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="255" x2="480" y2="315" stroke="#374151" stroke-width="1.1"/>
+<line x1="80" y1="315" x2="180" y2="375" stroke="#374151" stroke-width="1.1"/>
+<line x1="180" y1="315" x2="180" y2="375" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="315" x2="180" y2="375" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="315" x2="280" y2="375" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="315" x2="380" y2="375" stroke="#374151" stroke-width="1.1"/>
+<line x1="380" y1="315" x2="380" y2="375" stroke="#374151" stroke-width="1.1"/>
+<line x1="480" y1="315" x2="380" y2="375" stroke="#374151" stroke-width="1.1"/>
+<line x1="180" y1="375" x2="280" y2="430" stroke="#374151" stroke-width="1.1"/>
+<line x1="280" y1="375" x2="280" y2="430" stroke="#374151" stroke-width="1.1"/>
+<line x1="380" y1="375" x2="280" y2="430" stroke="#374151" stroke-width="1.1"/>
+<rect x="258.0" y="245" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="259" text-anchor="middle" class="lbl-sm">{e}</text>
+<rect x="57.5" y="305" width="45" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="80" y="319" text-anchor="middle" class="lbl-sm">⟨r³f⟩</text>
+<rect x="158.0" y="305" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="180" y="319" text-anchor="middle" class="lbl-sm">⟨rf⟩</text>
+<rect x="258.0" y="305" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="319" text-anchor="middle" class="lbl-sm">⟨r²⟩</text>
+<rect x="358.0" y="305" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="380" y="319" text-anchor="middle" class="lbl-sm">⟨f⟩</text>
+<rect x="457.5" y="305" width="45" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="480" y="319" text-anchor="middle" class="lbl-sm">⟨r²f⟩</text>
+<rect x="147.0" y="365" width="66" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="180" y="379" text-anchor="middle" class="lbl-sm">⟨r², rf⟩</text>
+<rect x="258.0" y="365" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="379" text-anchor="middle" class="lbl-sm">⟨r⟩</text>
+<rect x="350.5" y="365" width="59" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="380" y="379" text-anchor="middle" class="lbl-sm">⟨r², f⟩</text>
+<rect x="258.0" y="420" width="44" height="20" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="280" y="434" text-anchor="middle" class="lbl-sm">D₄</text>
+</svg>

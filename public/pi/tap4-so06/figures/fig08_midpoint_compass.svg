@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335 220" width="335" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111827; }
+    .lbl-sm { font-family: "Times New Roman", serif; font-size: 11px; fill: #374151; }
+    .lbl-it { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #111827; }
+    .lbl-b { font-family: "Times New Roman", serif; font-weight: bold; font-size: 14px; fill: #111827; }
+    .axis { stroke: #374151; stroke-width: 1.2; }
+    .grid { stroke: #e5e7eb; stroke-width: 0.8; stroke-dasharray: 2,2; }
+    .curve { fill: none; stroke: #2563eb; stroke-width: 2; }
+    .curve2 { fill: none; stroke: #dc2626; stroke-width: 2; }
+    .geom { fill: none; stroke: #111827; stroke-width: 1.5; }
+    .geom-red { fill: none; stroke: #991b1b; stroke-width: 1.6; }
+  </style>
+<circle cx="130" cy="110" r="75" class="geom"/>
+<circle cx="205" cy="110" r="75" class="geom"/>
+<line x1="90" y1="110" x2="245" y2="110" stroke="#374151" stroke-width="1.3"/>
+<line x1="167.5" y1="15" x2="167.5" y2="205" stroke="#374151" stroke-width="1.3"/>
+<circle cx="130" cy="110" r="3" fill="#111827"/>
+<circle cx="205" cy="110" r="3" fill="#111827"/>
+<circle cx="167.5" cy="110" r="3" fill="#b91c1c"/>
+<circle cx="167.5" cy="45" r="3" fill="#111827"/>
+<circle cx="167.5" cy="175" r="3" fill="#111827"/>
+</svg>

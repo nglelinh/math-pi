@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280">
+<rect width="660" height="280" fill="#ffffff"/>
+<g stroke="#e2e8f0" stroke-width="0.8">
+<line x1="40" y1="22" x2="40" y2="258"/>
+<line x1="30" y1="248" x2="290" y2="248"/>
+<line x1="60" y1="22" x2="60" y2="258"/>
+<line x1="30" y1="230" x2="290" y2="230"/>
+<line x1="80" y1="22" x2="80" y2="258"/>
+<line x1="30" y1="212" x2="290" y2="212"/>
+<line x1="100" y1="22" x2="100" y2="258"/>
+<line x1="30" y1="194" x2="290" y2="194"/>
+<line x1="120" y1="22" x2="120" y2="258"/>
+<line x1="30" y1="176" x2="290" y2="176"/>
+<line x1="140" y1="22" x2="140" y2="258"/>
+<line x1="30" y1="158" x2="290" y2="158"/>
+<line x1="160" y1="22" x2="160" y2="258"/>
+<line x1="30" y1="140" x2="290" y2="140"/>
+<line x1="180" y1="22" x2="180" y2="258"/>
+<line x1="30" y1="122" x2="290" y2="122"/>
+<line x1="200" y1="22" x2="200" y2="258"/>
+<line x1="30" y1="104" x2="290" y2="104"/>
+<line x1="220" y1="22" x2="220" y2="258"/>
+<line x1="30" y1="86" x2="290" y2="86"/>
+<line x1="240" y1="22" x2="240" y2="258"/>
+<line x1="30" y1="68" x2="290" y2="68"/>
+<line x1="260" y1="22" x2="260" y2="258"/>
+<line x1="30" y1="50" x2="290" y2="50"/>
+<line x1="280" y1="22" x2="280" y2="258"/>
+<line x1="30" y1="32" x2="290" y2="32"/>
+</g>
+<line x1="30" y1="140" x2="290" y2="140" stroke="#111" stroke-width="1.2"/>
+<line x1="160" y1="22" x2="160" y2="258" stroke="#111" stroke-width="1.2"/>
+<text x="40" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">-6</text>
+<text x="155" y="251" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">-6</text>
+<text x="60" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">-5</text>
+<text x="155" y="233" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">-5</text>
+<text x="80" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">-4</text>
+<text x="155" y="215" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">-4</text>
+<text x="100" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">-3</text>
+<text x="155" y="197" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">-3</text>
+<text x="120" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">-2</text>
+<text x="155" y="179" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">-2</text>
+<text x="140" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">-1</text>
+<text x="155" y="161" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">-1</text>
+<text x="180" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">1</text>
+<text x="155" y="125" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">1</text>
+<text x="200" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">2</text>
+<text x="155" y="107" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">2</text>
+<text x="220" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">3</text>
+<text x="155" y="89" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">3</text>
+<text x="240" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">4</text>
+<text x="155" y="71" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">4</text>
+<text x="260" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">5</text>
+<text x="155" y="53" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">5</text>
+<text x="280" y="151" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#111">6</text>
+<text x="155" y="35" font-family="sans-serif" font-size="8" text-anchor="end" fill="#111">6</text>
+<polyline points="40,248 280,32" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+<polyline points="128.0,22.0 130.0,48.9 132.0,70.9 134.0,88.6 136.0,102.7 138.0,113.6 140.0,122.0 142.0,128.2 144.0,132.6 146.0,135.7 148.0,137.7 150.0,138.9 152.0,139.5 154.0,139.9 156.0,140.0 158.0,140.0 160.0,140.0 162.0,140.0 164.0,140.0 166.0,139.9 168.0,139.5 170.0,138.9 172.0,137.7 174.0,135.7 176.0,132.6 178.0,128.2 180.0,122.0 182.0,113.6 184.0,102.7 186.0,88.6 188.0,70.9 190.0,48.9 192.0,22.0" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<polyline points="40.0,139.7 42.0,139.7 44.0,139.7 46.0,139.7 48.0,139.6 50.0,139.6 52.0,139.6 54.0,139.5 56.0,139.5 58.0,139.5 60.0,139.4 62.0,139.4 64.0,139.4 66.0,139.3 68.0,139.3 70.0,139.2 72.0,139.1 74.0,139.1 76.0,139.0 78.0,139.0 80.0,138.9 82.0,138.8 84.0,138.7 86.0,138.6 88.0,138.5 90.0,138.4 92.0,138.3 94.0,138.2 96.0,138.0 98.0,137.9 100.0,137.8 102.0,137.6 104.0,137.4 106.0,137.2 108.0,137.0 110.0,136.8 112.0,136.6 114.0,136.3 116.0,136.1 118.0,135.8 120.0,135.5 122.0,135.2 124.0,134.8 126.0,134.5 128.0,134.1 130.0,133.6 132.0,133.2 134.0,132.7 136.0,132.2 138.0,131.6 140.0,131.0 142.0,130.4 144.0,129.7 146.0,128.9 148.0,128.1 150.0,127.3 152.0,126.4 154.0,125.4 156.0,124.3 158.0,123.2 160.0,122.0 162.0,120.7 164.0,119.3 166.0,117.8 168.0,116.2 170.0,114.5 172.0,112.7 174.0,110.8 176.0,108.7 178.0,106.4 180.0,104.0 182.0,101.4 184.0,98.6 186.0,95.7 188.0,92.5 190.0,89.1 192.0,85.4 194.0,81.5 196.0,77.3 198.0,72.8 200.0,68.0 202.0,62.8 204.0,57.3 206.0,51.4 208.0,45.0 210.0,38.2 212.0,30.9" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+<text x="58" y="50" font-family="sans-serif" font-size="10" fill="#dc2626">y = 2ˣ</text>
+<text x="58" y="65" font-family="sans-serif" font-size="10" fill="#2563eb">y = x⁴</text>
+<text x="58" y="80" font-family="sans-serif" font-size="10" fill="#1e293b">y = x</text>
+<g stroke="#e2e8f0" stroke-width="0.8">
+<line x1="362" y1="22" x2="362" y2="258"/>
+<line x1="382" y1="22" x2="382" y2="258"/>
+<line x1="402" y1="22" x2="402" y2="258"/>
+<line x1="422" y1="22" x2="422" y2="258"/>
+<line x1="442" y1="22" x2="442" y2="258"/>
+<line x1="462" y1="22" x2="462" y2="258"/>
+<line x1="482" y1="22" x2="482" y2="258"/>
+<line x1="502" y1="22" x2="502" y2="258"/>
+<line x1="522" y1="22" x2="522" y2="258"/>
+<line x1="542" y1="22" x2="542" y2="258"/>
+<line x1="562" y1="22" x2="562" y2="258"/>
+<line x1="582" y1="22" x2="582" y2="258"/>
+<line x1="602" y1="22" x2="602" y2="258"/>
+<line x1="360" y1="250.0" x2="625" y2="250.0"/>
+<line x1="360" y1="230.0" x2="625" y2="230.0"/>
+<line x1="360" y1="210.0" x2="625" y2="210.0"/>
+<line x1="360" y1="190.0" x2="625" y2="190.0"/>
+<line x1="360" y1="170.0" x2="625" y2="170.0"/>
+<line x1="360" y1="150.0" x2="625" y2="150.0"/>
+<line x1="360" y1="130.0" x2="625" y2="130.0"/>
+<line x1="360" y1="110.0" x2="625" y2="110.0"/>
+<line x1="360" y1="90.0" x2="625" y2="90.0"/>
+<line x1="360" y1="70.0" x2="625" y2="70.0"/>
+<line x1="360" y1="50.0" x2="625" y2="50.0"/>
+<line x1="360" y1="30.0" x2="625" y2="30.0"/>
+</g>
+<line x1="360" y1="230.0" x2="625" y2="230.0" stroke="#111" stroke-width="1.2"/>
+<line x1="382" y1="22" x2="382" y2="258" stroke="#111" stroke-width="1.2"/>
+<text x="402" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">2</text>
+<text x="422" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">4</text>
+<text x="442" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">6</text>
+<text x="462" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">8</text>
+<text x="482" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">10</text>
+<text x="502" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">12</text>
+<text x="522" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">14</text>
+<text x="542" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">16</text>
+<text x="562" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">18</text>
+<text x="582" y="241.0" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#111">20</text>
+<text x="378" y="233.0" font-family="sans-serif" font-size="7.5" text-anchor="end" fill="#111">0</text>
+<text x="378" y="193.0" font-family="sans-serif" font-size="7.5" text-anchor="end" fill="#111">20000</text>
+<text x="378" y="153.0" font-family="sans-serif" font-size="7.5" text-anchor="end" fill="#111">40000</text>
+<text x="378" y="113.0" font-family="sans-serif" font-size="7.5" text-anchor="end" fill="#111">60000</text>
+<text x="378" y="73.0" font-family="sans-serif" font-size="7.5" text-anchor="end" fill="#111">80000</text>
+<text x="378" y="33.0" font-family="sans-serif" font-size="7.5" text-anchor="end" fill="#111">100000</text>
+<polyline points="362,230.004 602,229.956" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+<polyline points="362.0,230.0 367.0,230.0 372.0,230.0 377.0,230.0 382.0,230.0 387.0,230.0 392.0,230.0 397.0,230.0 402.0,230.0 407.0,229.9 412.0,229.8 417.0,229.7 422.0,229.5 427.0,229.2 432.0,228.8 437.0,228.2 442.0,227.4 447.0,226.4 452.0,225.2 457.0,223.7 462.0,221.8 467.0,219.6 472.0,216.9 477.0,213.7 482.0,210.0 487.0,205.7 492.0,200.7 497.0,195.0 502.0,188.5 507.0,181.2 512.0,172.9 517.0,163.6 522.0,153.2 527.0,141.6 532.0,128.8 537.0,114.6 542.0,98.9 547.0,81.8 552.0,63.0 557.0,42.4" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<polyline points="362.0,230.0 367.0,230.0 372.0,230.0 377.0,230.0 382.0,230.0 387.0,230.0 392.0,230.0 397.0,230.0 402.0,230.0 407.0,230.0 412.0,230.0 417.0,230.0 422.0,230.0 427.0,230.0 432.0,229.9 437.0,229.9 442.0,229.9 447.0,229.8 452.0,229.7 457.0,229.6 462.0,229.5 467.0,229.3 472.0,229.0 477.0,228.6 482.0,228.0 487.0,227.1 492.0,225.9 497.0,224.2 502.0,221.8 507.0,218.4 512.0,213.6 517.0,206.8 522.0,197.2 527.0,183.7 532.0,164.5 537.0,137.3 542.0,98.9 547.0,44.6" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+<text x="505" y="105" font-family="sans-serif" font-size="10" fill="#dc2626">y = 2ˣ</text>
+<text x="572" y="55" font-family="sans-serif" font-size="10" fill="#2563eb">y = x⁴</text>
+<text x="570" y="218" font-family="sans-serif" font-size="10" fill="#1e293b">y = x</text>
+</svg>

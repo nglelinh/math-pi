@@ -38,6 +38,8 @@ module Jekyll
       end
     end
 
+    PI_ISSUE_INCLUDE = "{% include sidebar-pi-issue.html issue=issue in_issue=false %}"
+
     def generate(site)
       f = FilterRunner.new(site)
       posts = site.posts.docs
@@ -73,10 +75,42 @@ module Jekyll
       site.data["lang_posts_by_lang"] = lang_posts
       site.data["chapter_posts_by_lang_chapter"] = chapter_posts
       site.data["posts_by_lang_category"] = by_category
+      build_pi_indexes(site)
       site.data["chapter_sidebar_html"] = build_chapter_sidebar(site, langs)
     end
 
     private
+
+    def build_pi_indexes(site)
+      issues = site.data.dig("pi_issues", "issues")
+      issues = [] unless issues.is_a?(Array)
+      by_issue = {}
+      issues.each { |issue| by_issue[issue["slug"].to_s] ||= issue }
+      site.data["pi_issues_by_issue"] = by_issue
+      blocks = render_pi_sidebar_blocks(site, issues)
+      all = +""
+      offsets = {}
+      blocks.each do |key, html|
+        all << "\n"
+        offsets[key] = [all.length, html.length]
+        all << html
+      end
+      site.data["pi_sidebar"] = { "all" => all, "offsets" => offsets } unless blocks.empty?
+    end
+
+    def render_pi_sidebar_blocks(site, issues)
+      html = {}
+      return html if issues.empty?
+      template = Liquid::Template.parse(PI_ISSUE_INCLUDE)
+      registers = { :site => site, :page => { "url" => "", "issue_slug" => nil } }
+      issues.each do |issue|
+        key = issue["slug"].to_s
+        next if html.key?(key)
+        html[key] = template.render!({ "issue" => issue, "page" => { "url" => "", "issue_slug" => nil } },
+                                     :registers => registers)
+      end
+      html
+    end
 
     # Chapter rows of the sidebar, rendered once per language for pages that belong to no chapter.
     def build_chapter_sidebar(site, langs)

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 240" width="310" height="240">
+  <rect width="310" height="240" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.4" fill="none">
+    <polygon points="75,65 195,45 255,200 55,190"/>
+    <line x1="68.0" y1="108.8" x2="216.0" y2="99.2" stroke="#2563eb"/>
+    <line x1="135.0" y1="55.0" x2="155.0" y2="195.0" stroke="#dc2626" stroke-dasharray="4,3"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="75" cy="65" r="2.3"/>
+    <circle cx="195" cy="45" r="2.3"/>
+    <circle cx="255" cy="200" r="2.3"/>
+    <circle cx="55" cy="190" r="2.3"/>
+    <circle cx="68.0" cy="108.8" r="2.3"/>
+    <circle cx="216.0" cy="99.2" r="2.3"/>
+    <circle cx="135.0" cy="55.0" r="2.3"/>
+    <circle cx="155.0" cy="195.0" r="2.3"/>
+    <circle cx="142.0" cy="104.0" r="2.3"/>
+  </g>
+  <g font-family="serif" font-size="14" font-style="italic" fill="#0f172a">
+    <text x="60" y="65">A</text>
+    <text x="200" y="41">B</text>
+    <text x="262" y="205">C</text>
+    <text x="39" y="195">D</text>
+    <text x="50.0" y="112.8">M</text>
+    <text x="223.0" y="101.2">N</text>
+    <text x="131.0" y="46.0">X</text>
+    <text x="151.0" y="211.0">Y</text>
+    <text x="132.0" y="96.0">Z</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" width="360" height="210">
+  <rect width="360" height="210" fill="#ffffff"/>
+  <!-- A=(85,30), B=(30,175), C=(330,175) -->
+  <!-- N on AB: 0.45 from A -> (60.25, 95.25), M on AC: 0.42 from A -> (187.9, 90.9) -->
+  <!-- BM and CN intersect at P -->
+  <polygon points="85,30 30,175 330,175" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="30" y1="175" x2="188" y2="91" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="330" y1="175" x2="60" y2="95" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="145" cy="120" r="2.8" fill="#1e293b"/>
+  <text x="82" y="22" font-family="serif" font-size="15" font-style="italic" fill="#111">A</text>
+  <text x="15" y="182" font-family="serif" font-size="15" font-style="italic" fill="#111">B</text>
+  <text x="335" y="182" font-family="serif" font-size="15" font-style="italic" fill="#111">C</text>
+  <text x="44" y="96" font-family="serif" font-size="15" font-style="italic" fill="#111">N</text>
+  <text x="193" y="88" font-family="serif" font-size="15" font-style="italic" fill="#111">M</text>
+  <text x="142" y="138" font-family="serif" font-size="15" font-style="italic" fill="#111">P</text>
+</svg>

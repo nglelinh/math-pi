@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360">
+  <rect width="500" height="360" fill="#ffffff"/>
+  <!-- C=(100,150), A=(60,290), B=(430,290) -> wait: let's make C=(110,160), A=(70,290), B=(430,290)? Let's use clean coords where AC perp BC -->
+  <!-- C=(120,160), vector CA=(-40,120), vector CB=(270,90) -> (-40)(270)+(120)(90)=-10800+10800=0! Exact right angle at C! -->
+  <!-- A=(80,280), B=(390,250), M=midpoint(A,B)=(235,265) -->
+  <!-- P on BC with CP:PB = 1:2 => P = C + (1/3)CB = (120+90, 160+30) = (210,190) -->
+  <!-- Line MP: M=(235,265), P=(210,190). Line AC: A=(80,280), C=(120,160) -->
+  <!-- T = MP cap AC: MP param t: (235-25t, 265-75t); AC param s: (120-40s, 160+120s) -->
+  <!-- Solve: 235-25t=120-40s and 265-75t=160+120s -> t=1.64, s=-0.95 => T=(158, 46)? Let's check exact: -->
+  <!-- 3*(235-25t) + (265-75t) = 3*(120-40s) + (160+120s) => 970 - 150t = 520 => 150t = 450 => t = 3! -->
+  <!-- At t=3: T = (235-75, 265-225) = (160, 40)! Check AC at s=-1: (120+40, 160-120) = (160,40)! Exact! -->
+  <!-- N = midpoint(B,C) = (255, 205) -->
+  <!-- Secant from B=(390,250) through X on AC (say s=0.6 => X=(96,232)): -->
+  <!-- Line BX: B=(390,250), X=(96,232). AP: A=(80,280), P=(210,190). MP: M=(235,265), P=(210,190). -->
+  <!-- Y = BX cap AP: approx (158, 236); Z = BX cap MP: approx (226, 240) -->
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <polygon points="120,160 80,280 390,250"/>
+    <line x1="120" y1="160" x2="160" y2="40" stroke-dasharray="5,4"/>
+    <line x1="235" y1="265" x2="160" y2="40" stroke="#2563eb"/>
+    <line x1="80" y1="280" x2="210" y2="190"/>
+    <line x1="390" y1="250" x2="96" y2="232" stroke="#dc2626"/>
+    <line x1="235" y1="265" x2="255" y2="205" stroke-dasharray="4,3"/>
+    <line x1="120" y1="160" x2="152" y2="230" stroke="#059669" stroke-width="1.5"/>
+    <line x1="120" y1="160" x2="226" y2="240" stroke="#059669" stroke-width="1.5"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="120" cy="160" r="3.5"/><circle cx="80" cy="280" r="3.5"/><circle cx="390" cy="250" r="3.5"/>
+    <circle cx="235" cy="265" r="3.5"/><circle cx="210" cy="190" r="3.5"/><circle cx="160" cy="40" r="3.5"/>
+    <circle cx="255" cy="205" r="3.5"/><circle cx="96" cy="232" r="3.5"/><circle cx="152" cy="235" r="3.5"/><circle cx="226" cy="240" r="3.5"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">
+    <text x="102" y="158">C</text><text x="64" y="294">A</text><text x="400" y="256">B</text>
+    <text x="232" y="286">M</text><text x="218" y="184">P</text><text x="166" y="38">T</text>
+    <text x="262" y="200">N</text><text x="76" y="232">X</text><text x="148" y="254">Y</text><text x="228" y="232">Z</text>
+  </g>
+</svg>

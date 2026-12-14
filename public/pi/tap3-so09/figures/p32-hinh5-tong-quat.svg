@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 235" width="280" height="235">
+  <rect width="280" height="235" fill="#ffffff"/>
+  <rect x="50.0" y="25.0" width="180.0" height="180.0" fill="none" stroke="#111" stroke-width="1.8"/>
+  <polygon points="167.0,25.0 230.0,104.0 50.0,167.0 26.3,137.2" fill="#f5f5f5" stroke="#111" stroke-width="1.8"/>
+  <line x1="167.0" y1="25.0" x2="230.0" y2="205.0" stroke="#555" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="50.0" y1="167.0" x2="230.0" y2="167.0" stroke="#777" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <text x="36.0" y="29.0" font-family="serif" font-size="13" font-weight="bold">A</text>
+  <text x="36.0" y="211.0" font-family="serif" font-size="13" font-weight="bold">B</text>
+  <text x="236.0" y="211.0" font-family="serif" font-size="13" font-weight="bold">C</text>
+  <text x="236.0" y="29.0" font-family="serif" font-size="13" font-weight="bold">D</text>
+  <text x="163.0" y="19.0" font-family="serif" font-size="13" font-weight="bold">E</text>
+  <text x="236.0" y="108.0" font-family="serif" font-size="13" font-weight="bold">F</text>
+  <text x="36.0" y="171.0" font-family="serif" font-size="13" font-weight="bold">G</text>
+  <text x="56.0" y="128.3" font-family="serif" font-size="13" font-weight="bold">H</text>
+  <text x="12.3" y="141.2" font-family="serif" font-size="13" font-weight="bold">I</text>
+  <text x="236.0" y="171.0" font-family="serif" font-size="13" font-weight="bold">J</text>
+  <text x="194.5" y="109.0" font-family="serif" font-size="13" font-weight="bold">K</text>
+  <!-- Lengths -->
+  <text x="108.5" y="20.0" font-family="serif" font-size="12" font-style="italic" text-anchor="middle">1 - x</text>
+  <text x="198.5" y="20.0" font-family="serif" font-size="12" font-style="italic" text-anchor="middle">x</text>
+  <text x="236.0" y="64.5" font-family="serif" font-size="12" font-style="italic">y₁</text>
+  <text x="236.0" y="154.5" font-family="serif" font-size="12" font-style="italic">1 - y₁</text>
+  <text x="34.0" y="71.7" font-family="serif" font-size="12" font-style="italic">y₂</text>
+  <text x="34.0" y="186.0" font-family="serif" font-size="12" font-style="italic">y₄</text>
+  <text x="140.0" y="219.0" font-family="serif" font-size="12" font-style="italic" text-anchor="middle">1</text>
+</svg>

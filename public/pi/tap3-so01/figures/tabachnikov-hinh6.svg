@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" width="240" height="230">
+  <rect width="240" height="230" fill="#ffffff"/>
+  <line x1="40" y1="190" x2="185" y2="190" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="40" y1="190" x2="135" y2="32" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="185" y1="190" x2="185" y2="32" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- A1 at dist 72.5 along AP: (40 + 72.5*0.515, 190 - 72.5*0.857) = (77.3, 127.9), B1 at (185, 117.5) -->
+  <line x1="77.3" y1="127.9" x2="185" y2="117.5" stroke="#1e293b" stroke-width="1.1"/>
+  <!-- A2 at dist 126.4 along AP: (105.1, 81.7), B2 at (185, 63.6) -->
+  <line x1="105.1" y1="81.7" x2="185" y2="63.6" stroke="#1e293b" stroke-width="1.1"/>
+  <circle cx="112.5" cy="190" r="2" fill="#1e293b"/>
+  <circle cx="131.1" cy="122.7" r="2" fill="#1e293b"/>
+  <circle cx="145.0" cy="72.6" r="2" fill="#1e293b"/>
+  <text x="34" y="204" font-family="serif" font-size="13" font-style="italic">A</text>
+  <text x="110" y="204" font-family="serif" font-size="13" font-style="italic">C</text>
+  <text x="182" y="204" font-family="serif" font-size="13" font-style="italic">B</text>
+  <text x="137" y="28" font-family="serif" font-size="13" font-style="italic">P</text>
+  <text x="188" y="28" font-family="serif" font-size="13" font-style="italic">Q</text>
+  <text x="60" y="128" font-family="serif" font-size="12" font-style="italic">A<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="190" y="121" font-family="serif" font-size="12" font-style="italic">B<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="86" y="81" font-family="serif" font-size="12" font-style="italic">A<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="140" y="86" font-family="serif" font-size="12" font-style="italic">C<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="190" y="67" font-family="serif" font-size="12" font-style="italic">B<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="120" y="222" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">Hình 6</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#ffffff"/>
+  <g transform="translate(180,180)">
+    <!-- Outer frame -->
+    <rect x="-140" y="-140" width="280" height="280" fill="none" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Axes -->
+    <line x1="-140" y1="0" x2="140" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="0" y1="-140" x2="0" y2="140" stroke="#64748b" stroke-width="1.2"/>
+    <!-- Unit circle -->
+    <circle cx="0" cy="0" r="47" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <!-- Conformal image circles (Cayley transform family) -->
+    <circle cx="0" cy="-65" r="65" fill="none" stroke="#b91c1c" stroke-width="1.1" opacity="0.8"/>
+    <circle cx="0" cy="65" r="65" fill="none" stroke="#1d4ed8" stroke-width="1.1" opacity="0.8"/>
+    <circle cx="-65" cy="0" r="65" fill="none" stroke="#0f766e" stroke-width="1.1" opacity="0.8"/>
+    <circle cx="65" cy="0" r="65" fill="none" stroke="#0f766e" stroke-width="1.1" opacity="0.8"/>
+    <circle cx="0" cy="-35" r="35" fill="none" stroke="#b91c1c" stroke-width="1.1" opacity="0.7"/>
+    <circle cx="0" cy="35" r="35" fill="none" stroke="#1d4ed8" stroke-width="1.1" opacity="0.7"/>
+    <circle cx="-35" cy="0" r="35" fill="none" stroke="#0f766e" stroke-width="1.1" opacity="0.7"/>
+    <circle cx="35" cy="0" r="35" fill="none" stroke="#0f766e" stroke-width="1.1" opacity="0.7"/>
+    <circle cx="0" cy="-105" r="105" fill="none" stroke="#b91c1c" stroke-width="0.9" opacity="0.6"/>
+    <circle cx="0" cy="105" r="105" fill="none" stroke="#1d4ed8" stroke-width="0.9" opacity="0.6"/>
+    <circle cx="-105" cy="0" r="105" fill="none" stroke="#0f766e" stroke-width="0.9" opacity="0.6"/>
+    <circle cx="105" cy="0" r="105" fill="none" stroke="#0f766e" stroke-width="0.9" opacity="0.6"/>
+    <!-- Formula label -->
+    <rect x="-46" y="-134" width="92" height="44" rx="4" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="0.8"/>
+    <text x="0" y="-107" text-anchor="middle" font-family="serif" font-size="16" font-style="italic" fill="#0f172a">i (1 &#8722; z) / (1 + z)</text>
+    <!-- Axis ticks -->
+    <text x="-4" y="154" text-anchor="middle" font-family="serif" font-size="12" font-style="italic" fill="#475569">x</text>
+    <text x="-154" y="4" text-anchor="middle" font-family="serif" font-size="12" font-style="italic" fill="#475569">y</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1">
+    <!-- 8x8 chessboard -->
+    <rect x="28" y="16" width="208" height="208" fill="none" stroke-width="2"/>
+    <!-- Dark squares -->
+    <g fill="#cbd5e1">
+      <!-- row 8 (y=16): b,d,f,h -->
+      <rect x="54" y="16" width="26" height="26"/><rect x="106" y="16" width="26" height="26"/><rect x="158" y="16" width="26" height="26"/><rect x="210" y="16" width="26" height="26"/>
+      <!-- row 7 (y=42): a,c,e,g -->
+      <rect x="28" y="42" width="26" height="26"/><rect x="80" y="42" width="26" height="26"/><rect x="132" y="42" width="26" height="26"/><rect x="184" y="42" width="26" height="26"/>
+      <!-- row 6 (y=68): b,d,f,h -->
+      <rect x="54" y="68" width="26" height="26"/><rect x="106" y="68" width="26" height="26"/><rect x="158" y="68" width="26" height="26"/><rect x="210" y="68" width="26" height="26"/>
+      <!-- row 5 (y=94): a,c,e,g -->
+      <rect x="28" y="94" width="26" height="26"/><rect x="80" y="94" width="26" height="26"/><rect x="132" y="94" width="26" height="26"/><rect x="184" y="94" width="26" height="26"/>
+      <!-- row 4 (y=120): b,d,f,h -->
+      <rect x="54" y="120" width="26" height="26"/><rect x="106" y="120" width="26" height="26"/><rect x="158" y="120" width="26" height="26"/><rect x="210" y="120" width="26" height="26"/>
+      <!-- row 3 (y=146): a,c,e,g -->
+      <rect x="28" y="146" width="26" height="26"/><rect x="80" y="146" width="26" height="26"/><rect x="132" y="146" width="26" height="26"/><rect x="184" y="146" width="26" height="26"/>
+      <!-- row 2 (y=172): b,d,f,h -->
+      <rect x="54" y="172" width="26" height="26"/><rect x="106" y="172" width="26" height="26"/><rect x="158" y="172" width="26" height="26"/><rect x="210" y="172" width="26" height="26"/>
+      <!-- row 1 (y=198): a,c,e,g -->
+      <rect x="28" y="198" width="26" height="26"/><rect x="80" y="198" width="26" height="26"/><rect x="132" y="198" width="26" height="26"/><rect x="184" y="198" width="26" height="26"/>
+    </g>
+  </g>
+  <!-- Coordinates -->
+  <g font-family="sans-serif" font-size="11" fill="#334155" text-anchor="middle">
+    <text x="16" y="33">8</text><text x="16" y="59">7</text><text x="16" y="85">6</text><text x="16" y="111">5</text>
+    <text x="16" y="137">4</text><text x="16" y="163">3</text><text x="16" y="189">2</text><text x="16" y="215">1</text>
+    <text x="41" y="240">a</text><text x="67" y="240">b</text><text x="93" y="240">c</text><text x="119" y="240">d</text>
+    <text x="145" y="240">e</text><text x="171" y="240">f</text><text x="197" y="240">g</text><text x="223" y="240">h</text>
+  </g>
+  <!-- Pieces: White King h8 (223, 29), White Pawn c6 (93, 81), Black King a6 (41, 81), Black Pawn h5 (223, 107) -->
+  <g font-family="serif" font-size="20" text-anchor="middle">
+    <text x="223" y="36" fill="#0f172a">♔</text>
+    <text x="93" y="88" fill="#0f172a">♙</text>
+    <text x="41" y="88" fill="#0f172a">♚</text>
+    <text x="223" y="114" fill="#0f172a">♟</text>
+  </g>
+  <text x="132" y="255" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">Thế cờ Richard Réti (1921)</text>
+</svg>

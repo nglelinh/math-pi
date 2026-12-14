@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250">
+  <rect width="460" height="250" fill="#ffffff"/>
+  <!-- Line d at y=60 -->
+  <line x1="30" y1="60" x2="380" y2="60" stroke="#1e293b" stroke-width="2"/>
+  <text x="38" y="52" font-family="serif" font-size="14" font-style="italic">d</text>
+  <!-- Line a parallel to d at y=190 -->
+  <line x1="80" y1="190" x2="430" y2="190" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="415" y="182" font-family="serif" font-size="14" font-style="italic">a</text>
+  <!-- A=(200,190), B=(275,60), D=(125,60), C=(350,190) -->
+  <!-- Line BC -->
+  <line x1="250" y1="17" x2="380" y2="242" stroke="#2563eb" stroke-width="2"/>
+  <!-- Equilateral triangles ABD and ABC -->
+  <line x1="200" y1="190" x2="125" y2="60" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="200" y1="190" x2="275" y2="60" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="200" y1="190" x2="350" y2="190" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Point M=(70,60) on d, N=(265,25)? Let's draw M=(85,60) and K(N) on BC -->
+  <line x1="200" y1="190" x2="85" y2="60" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="200" y1="190" x2="255" y2="26" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="85" y1="60" x2="255" y2="26" stroke="#dc2626" stroke-width="1.6"/>
+  <!-- Dots and labels -->
+  <circle cx="200" cy="190" r="3.5" fill="#1e293b"/><text x="200" y="210" font-family="serif" font-size="14" font-style="italic" text-anchor="middle">A</text>
+  <circle cx="125" cy="60" r="3.5" fill="#1e293b"/><text x="125" y="50" font-family="serif" font-size="14" font-style="italic" text-anchor="middle">D</text>
+  <circle cx="275" cy="60" r="3.5" fill="#1e293b"/><text x="285" y="52" font-family="serif" font-size="14" font-style="italic">B</text>
+  <circle cx="350" cy="190" r="3.5" fill="#1e293b"/><text x="360" y="182" font-family="serif" font-size="14" font-style="italic">C</text>
+  <circle cx="85" cy="60" r="3.5" fill="#dc2626"/><text x="85" y="50" font-family="serif" font-size="14" font-style="italic" fill="#dc2626" text-anchor="middle">M</text>
+  <circle cx="255" cy="26" r="3.5" fill="#dc2626"/><text x="266" y="24" font-family="serif" font-size="14" font-style="italic" fill="#dc2626">N (K)</text>
+</svg>

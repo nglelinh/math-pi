@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 110" width="460" height="110">
+  <rect width="460" height="110" fill="#ffffff"/>
+  <!-- Unknot -->
+  <ellipse cx="75" cy="58" rx="52" ry="22" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <!-- Closed trefoil -->
+  <path d="M 165 62 C 165 92, 275 92, 275 62 C 275 45, 255 38, 238 42" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 165 62 C 165 44, 188 38, 204 44 C 222 50, 224 22, 206 22 C 190 22, 188 58, 214 60 C 240 62, 245 22, 226 22 C 216 22, 216 34, 222 40" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Closed figure-8 -->
+  <path d="M 315 62 C 315 92, 435 92, 435 62 C 435 44, 412 38, 396 44" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 315 62 C 315 44, 338 38, 354 44 C 370 50, 376 22, 358 22 C 340 22, 340 60, 366 60 C 392 60, 404 22, 384 22 C 372 22, 374 38, 384 44" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

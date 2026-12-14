@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190">
+  <rect width="320" height="190" fill="#ffffff"/>
+  <style>
+    .line { stroke: #0f172a; stroke-width: 1.2; fill: none; }
+    .arc { stroke: #0f172a; stroke-width: 1.4; fill: none; }
+    .dot { fill: #0f172a; }
+    .lbl { font: italic 12px serif; fill: #0f172a; }
+  </style>
+  <!-- Semicircle with diameter AB: center (160, 155), R=120 -> A=(40,155), B=(280,155) -->
+  <path d="M 40 155 A 120 120 0 0 1 280 155 Z" class="arc"/>
+  <!-- Angles from A: a = 18 deg, b = 26 deg, a+b = 44 deg -->
+  <!-- C at 2a = 36 deg from B: x = 160 + 120*cos(36)=257.1, y = 155 - 120*sin(36)=84.5 -->
+  <!-- D at 2b = 52 deg? Wait: angle DAB = b -> D at 2b from B: cos(52)=0.616, sin(52)=0.788 -> D=(233.9, 60.4) -->
+  <!-- E at 2(a+b) = 88 deg from B: cos(88)=0.035, sin(88)=0.999 -> E=(164.2, 35.1) -->
+  <!--Wait let's place C, D, E cleanly: C=(263,92), D=(215,48), E=(132,38) -->
+  <!-- Let's compute exact angles from A=(40,155), B=(280,155):
+       If angle CAB = a = 18 deg -> C = (40 + 240*cos18*cos18, 155 - 240*cos18*sin18) = (257.1, 84.5)
+       If angle DAB = b = 24 deg -> D = (40 + 240*cos24*cos24, 155 - 240*cos24*sin24) = (240.3, 65.9)
+       Wait in the figure on p.20: E is left of D, D is above G, C is right of D.
+       And angle EAB = a+b = 42 deg -> E = (40 + 240*cos42*cos42, 155 - 240*cos42*sin42) = (172.5, 35.7)
+       Let's use C=(257.1, 84.5), D=(214.0, 47.8), E=(140.0, 36.7) and G=(214.0, 155).
+  -->
+  <line x1="40" y1="155" x2="257.1" y2="84.5" class="line"/>
+  <line x1="40" y1="155" x2="214.0" y2="47.8" class="line"/>
+  <line x1="40" y1="155" x2="140.0" y2="36.7" class="line"/>
+  <line x1="280" y1="155" x2="257.1" y2="84.5" class="line"/>
+  <line x1="280" y1="155" x2="214.0" y2="47.8" class="line"/>
+  <line x1="280" y1="155" x2="140.0" y2="36.7" class="line"/>
+  <line x1="214.0" y1="47.8" x2="214.0" y2="155" class="line"/>
+  <!-- Right angle mark at G -->
+  <polyline points="214,147 206,147 206,155" class="line"/>
+  <!-- Intersection I of AC and BD:
+       AC: y - 155 = (-70.5/217.1)(x - 40) = -0.3247(x - 40)
+       BD: y - 155 = (-107.2/-66.0)(x - 280) = 1.6242(x - 280)
+       -0.3247(x-40) = 1.6242(x-280) -> -0.3247x + 12.99 = 1.6242x - 454.78 -> 1.9489x = 467.77 -> x=240.0, y=90.1
+  -->
+  <circle cx="240.0" cy="90.1" r="2.2" class="dot"/><text x="235" y="83" class="lbl">I</text>
+  <text x="28" y="162" class="lbl">A</text>
+  <text x="284" y="162" class="lbl">B</text>
+  <text x="262" y="83" class="lbl">C</text>
+  <text x="212" y="40" class="lbl">D</text>
+  <text x="134" y="30" class="lbl">E</text>
+  <text x="210" y="169" class="lbl">G</text>
+  <text x="86" y="149" class="lbl">a</text>
+  <text x="86" y="133" class="lbl">b</text>
+  <text x="72" y="118" class="lbl">a</text>
+</svg>

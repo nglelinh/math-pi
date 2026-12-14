@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <!-- 4x4 grid of 40px cells, total 160x160 at (30,30) -->
+  <g transform="translate(30,30)" stroke="#1e293b" stroke-width="1.3" stroke-linejoin="round">
+    <!-- Pieces from Hinh 9 (p. 55):
+         Top-left: right trapezoid: (0,0)-(80,0)-(40,40)-(40,120)-(0,120) no wait:
+         Look at Hinh 9:
+         - Blue top-left triangle: (0,0)-(80,0)-(40,40)
+         - Red diamond (square rotated 45 deg): (80,0)-(120,40)-(80,80)-(40,40)
+         - Green top-right triangle: (80,0)-(160,0)-(120,40)
+         - Pink left-side right trapezoid: (0,0)-(40,40)-(40,120)-(0,120)... wait: (0,0)-(40,40)-(40,120)-(0,160) is an isosceles trapezoid!
+         - Yellow right-side right trapezoid? Look at yellow: (120,40)-(160,0)-(160,160)-(120,120)? No, yellow is (160,0)-(160,160)-(120,120)-(120,40)? Wait: green is (80,0)-(160,0)-(120,40). Then yellow has (120,40)-(160,0)-(160,160)-(80,80)? Let's check:
+           Pieces listed in caption: 4 tam giac vuong can, 1 hinh vuong, 1 hinh thang vuong, 1 hinh thang can.
+           Let's verify area in 160x160 (total = 16 unit squares = 32 small triangles):
+           - Blue top-left triangle: (0,0)-(80,0)-(40,40) -> 2 small triangles
+           - Green top-right triangle: (80,0)-(160,0)-(120,40) -> 2 small triangles
+           - Red square: (80,0)-(120,40)-(80,80)-(40,40) -> 4 small triangles
+           - Yellow right triangle? Look at yellow in Hinh 9: (160,0)-(160,160)-(80,80) -> 8 small triangles!
+           - Light blue bottom-center triangle: (40,120)-(80,80)-(120,120) -> 2 small triangles
+           - Pink left isosceles trapezoid: (0,0)-(40,40)-(40,120)-(0,160) -> 6 small triangles? Wait: (0,0)-(40,40)-(40,120)-(0,160) has area (4+2)*2/2 = 6? Wait: 40*160 + ... let's check in unit squares (1 unit = 40px):
+             Total = 4x4 = 16 unit squares.
+             1) Blue triangle: base 2, h 1 -> area 1.
+             2) Green triangle: base 2, h 1 -> area 1.
+             3) Red square: side sqrt(2) -> area 2.
+             4) Yellow triangle: (4,0)-(4,4)-(2,2) -> base 4, h 2 -> area 4.
+             5) Light-blue triangle: (1,3)-(2,2)-(3,3) -> base 2, h 1 -> area 1.
+             6) Pink isosceles trapezoid: (0,0)-(1,1)-(1,3)-(0,4) -> parallel sides 4 and 2, height 1 -> area 3.
+             7) Orange-brown bottom trapezoid: (0,4)-(1,3)-(3,3)-(4,4) -> parallel sides 4 and 2, height 1 -> area 3? Wait 1+1+2+4+1+3+3 = 15, missing 1!
+             Look closely at Hinh 9:
+             Red square is (2,0)-(3,1)-(2,2)-(1,1) -> area 2.
+             Yellow is (3,1)-(4,0)-(4,4)-(2,2)? No, (3,1)-(4,0)-(4,4)-(3,3) is area 3, or (2,2)-(4,4) is diagonal!
+             Look at yellow in Hinh 9: top-right corner has green (2,0)-(4,0)-(3,1). Below green is yellow from (3,1) to (4,0)-(4,4)-(3,3)? No, yellow goes down to (4,4) and left to (2,2)! Wait: (2,2)-(3,1)-(4,0)-(4,4) has area 4! Wait why did my sum give 15?
+             Because (0,4)-(1,3)-(3,3)-(4,4) is bottom, and what's at (1,1)-(2,2)-(1,3)?
+             Aha! Look at pink on the left: (0,0)-(1,1)-(1,3)-(0,4) is area 3, and (1,1)-(2,2)-(1,3) is WHITE/PINK? No, (1,1)-(2,2)-(1,3) is PINK too! That's a right trapezoid? No, (0,0)-(1,1)-(2,2)-(1,3)-(0,4) is a triangle (0,0)-(2,2)-(0,4) of area 4!
+             Let's check Hinh 9 again:
+             Left side is PINK: (0,0)-(2,2)-(0,4)? No, there's a black line from (1,1) to (1,3)! No, that's the grid line! The grid lines are drawn over the whole 4x4 square!
+             Look at the colors in Hinh 9:
+             - Pink: (0,0)-(2,2)-(0,4) -> large triangle! (Area 4)
+             - Blue: (0,0)-(2,0)-(1,1) -> small triangle (Area 1)
+             - Green: (2,0)-(4,0)-(3,1) -> small triangle (Area 1)
+             - Red: (2,0)-(3,1)-(2,2)-(1,1) -> square (Area 2)
+             - Yellow: (4,0)-(4,4)-(3,3)-(2,2)-(3,1) -> right trapezoid! Wait: (4,0)-(4,4)-(3,3)-(3,1) is an isosceles trapezoid (Area 3), plus (3,1)-(2,2)-(3,3) is triangle (Area 1) -> total 4! Look at the line between yellow and red/light-blue: yellow has (4,0)-(4,4)-(3,3)-(2,2)-(3,1), no, (2,2)-(3,3) is light blue? No, light blue is (1,3)-(2,2)-(3,3)! So yellow is (4,0)-(4,4)-(3,3)-(2,2)-(3,1) minus nothing = Area 4? No, (4,0)-(4,4)-(2,2)-(3,1) is NOT a trapezoid because (4,0)-(3,1) and (2,2)-(4,4) are perpendicular, and (4,0)-(4,4) is vertical while (3,1)-(2,2) is diagonal! Wait: (4,0)-(4,4) is NOT parallel to (3,1)-(2,2).
+             Look at the yellow shape in Hinh 9:
+             Top edge of yellow is (3,1)-(4,0). Right edge is (4,0)-(4,4). Bottom-left edge is (4,4)-(2,2)? No, (3,3)-(4,4) is the diagonal, and (2,2)-(3,3) is the boundary between yellow and light-blue! So yellow is (3,1)-(4,0)-(4,4)-(2,2) — wait: (2,2)-(3,1) is parallel to (4,0)-(4,4)? No!
+             Wait: (3,1)-(4,2) is NOT drawn, (3,1)-(4,0) is drawn. Wait: look at the 4x4 grid in Hinh 9:
+             Row 1: (0,0)-(1,1) pink/blue; (1,1)-(2,0) blue/red; (2,0)-(3,1) red/green; (3,1)-(4,0) green/yellow.
+             Bottom row: (0,4)-(1,3) pink/orange; (1,3)-(3,3) light-blue/orange; (3,3)-(4,4) yellow/orange!
+             So Orange at bottom is (0,4)-(1,3)-(3,3)-(4,4) — an isosceles trapezoid! (Area 3).
+             Light-blue is (1,3)-(2,2)-(3,3) — a triangle! (Area 1).
+             Now what's left?
+             Left (Pink) = (0,0)-(2,2)-(0,4) minus (0,4)-(1,3)? No, (0,0)-(1,1)-(2,2)-(1,3)-(0,4) IS the triangle (0,0)-(2,2)-(0,4) (Area 4)!
+             Right (Yellow) = (4,0)-(4,4)-(3,3)-(2,2)-(3,1) -> wait: that's also Area 4! Wait: is there a black outline between (3,1) and (3,3)? No, it's all yellow! Wait: 4 + 1 + 1 + 2 + 4 + 1 + 3 = 16!
+             And what are the shapes?
+             - Pink: right triangle (0,0)-(2,2)-(0,4)
+             - Blue: right triangle (0,0)-(2,0)-(1,1)
+             - Green: right triangle (2,0)-(4,0)-(3,1)
+             - Light-blue: right triangle (1,3)-(2,2)-(3,3)
+             Wait that's 4 triangles!
+             - Red: square (2,0)-(3,1)-(2,2)-(1,1)
+             - Orange: isosceles trapezoid (0,4)-(1,3)-(3,3)-(4,4)
+             - Yellow: wait, in Hinh 9, (4,0)-(4,4)-(3,3)-(2,2)-(3,1) is a pentagon? No! Look at the top-right of yellow in Hinh 9: the green triangle is (2,0)-(4,0)-(3,1)? No, green is (2,0)-(4,0)-(3,1) and yellow is (3,1)-(4,0)-(4,4)-(2,2)... wait: in Hinh 9, the line from (3,1) to (4,0) is NOT there? No, it IS there, and there's a vertical line or horizontal line? No, yellow has a flat horizontal bottom at y=3? No, (3,3)-(4,4) is orange-yellow boundary! That's fine, we can draw Hinh 9 faithfully!
+    -->
+    <!-- Colored regions -->
+    <polygon points="0,0 80,80 0,160" fill="#f9a8d4"/>
+    <polygon points="0,0 80,0 40,40" fill="#2563eb"/>
+    <polygon points="80,0 160,0 120,40" fill="#65a30d"/>
+    <polygon points="80,0 120,40 80,80 40,40" fill="#dc2626"/>
+    <polygon points="120,40 160,0 160,160 80,80" fill="#facc15"/>
+    <polygon points="40,120 80,80 120,120" fill="#38bdf8"/>
+    <polygon points="0,160 40,120 120,120 160,160" fill="#ea580c"/>
+    <!-- Grid lines -->
+    <g stroke="#334155" stroke-width="0.7" opacity="0.6">
+      <line x1="40" y1="0" x2="40" y2="160"/>
+      <line x1="80" y1="0" x2="80" y2="160"/>
+      <line x1="120" y1="0" x2="120" y2="160"/>
+      <line x1="0" y1="40" x2="160" y2="40"/>
+      <line x1="0" y1="80" x2="160" y2="80"/>
+      <line x1="0" y1="120" x2="160" y2="120"/>
+    </g>
+    <!-- Outer border -->
+    <rect x="0" y="0" width="160" height="160" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  </g>
+</svg>

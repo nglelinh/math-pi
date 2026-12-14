@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" width="320" height="170">
+  <rect width="320" height="170" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.5" fill="none">
+    <!-- Line B'ABC -->
+    <line x1="20" y1="92" x2="302" y2="92"/>
+    <!-- Circle centered at O(228, 92), r=52: A=(176,92), C=(280,92) -->
+    <circle cx="228" cy="92" r="52" stroke-width="1.7"/>
+    <!-- B=(212, 92), P=(212, 42.5) approx sqrt(52^2 - 16^2)=49.5 -->
+    <line x1="212" y1="42.5" x2="212" y2="92"/>
+    <!-- Tangent from B'(46, 92) to P(212, 42.5) -->
+    <line x1="46" y1="92" x2="212" y2="42.5"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="46" cy="92" r="2.2"/>
+    <circle cx="176" cy="92" r="2.2"/>
+    <circle cx="212" cy="92" r="2.2"/>
+    <circle cx="228" cy="92" r="2.2"/>
+    <circle cx="280" cy="92" r="2.2"/>
+    <circle cx="212" cy="42.5" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111111">
+    <text x="38" y="108">B′</text>
+    <text x="172" y="108">A</text>
+    <text x="208" y="108">B</text>
+    <text x="226" y="108">O</text>
+    <text x="282" y="108">C</text>
+    <text x="208" y="34">P</text>
+  </g>
+</svg>

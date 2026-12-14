@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260">
+  <rect width="560" height="260" fill="#ffffff"/>
+  <style>
+    .circle { fill: none; stroke: #0f172a; stroke-width: 1.6; }
+    .dot { fill: #0f172a; }
+    .lbl { font: 13px sans-serif; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .cap { font: italic 13px serif; fill: #334155; text-anchor: middle; }
+  </style>
+
+  <!-- Hinh 1: p=7, g=3 -> 1, 3, 2, 6, 4, 5 -->
+  <circle cx="135" cy="115" r="75" class="circle"/>
+  <!-- 6 points at 60 deg intervals starting from top (-90 deg) -->
+  <!-- 1: (135, 40) -->
+  <circle cx="135" cy="40" r="3.2" class="dot"/><text x="135" y="25" class="lbl">1</text>
+  <!-- 3: (200, 77.5) -->
+  <circle cx="200" cy="77.5" r="3.2" class="dot"/><text x="213" y="72" class="lbl">3</text>
+  <!-- 2: (200, 152.5) -->
+  <circle cx="200" cy="152.5" r="3.2" class="dot"/><text x="213" y="158" class="lbl">2</text>
+  <!-- 6: (135, 190) -->
+  <circle cx="135" cy="190" r="3.2" class="dot"/><text x="135" y="205" class="lbl">6</text>
+  <!-- 4: (70, 152.5) -->
+  <circle cx="70" cy="152.5" r="3.2" class="dot"/><text x="57" y="158" class="lbl">4</text>
+  <!-- 5: (70, 77.5) -->
+  <circle cx="70" cy="77.5" r="3.2" class="dot"/><text x="57" y="72" class="lbl">5</text>
+  <text x="135" y="236" class="cap">Hình 1 (p = 7, g = 3)</text>
+
+  <!-- Hinh 2: p=11, g=2 -> 1, 2, 4, 8, 5, 10, 9, 7, 3, 6 -->
+  <circle cx="415" cy="115" r="75" class="circle"/>
+  <!-- 10 points at 36 deg intervals starting from -90 deg -->
+  <!-- k=0 (-90): 1 -->
+  <circle cx="415" cy="40" r="3.2" class="dot"/><text x="415" y="24" class="lbl">1</text>
+  <!-- k=1 (-54): 2 -->
+  <circle cx="459.1" cy="54.3" r="3.2" class="dot"/><text x="470" y="43" class="lbl">2</text>
+  <!-- k=2 (-18): 4 -->
+  <circle cx="486.3" cy="91.8" r="3.2" class="dot"/><text x="500" y="88" class="lbl">4</text>
+  <!-- k=3 (18): 8 -->
+  <circle cx="486.3" cy="138.2" r="3.2" class="dot"/><text x="500" y="142" class="lbl">8</text>
+  <!-- k=4 (54): 5 -->
+  <circle cx="459.1" cy="175.7" r="3.2" class="dot"/><text x="470" y="187" class="lbl">5</text>
+  <!-- k=5 (90): 10 -->
+  <circle cx="415" cy="190" r="3.2" class="dot"/><text x="415" y="206" class="lbl">10</text>
+  <!-- k=6 (126): 9 -->
+  <circle cx="370.9" cy="175.7" r="3.2" class="dot"/><text x="360" y="187" class="lbl">9</text>
+  <!-- k=7 (162): 7 -->
+  <circle cx="343.7" cy="138.2" r="3.2" class="dot"/><text x="329" y="142" class="lbl">7</text>
+  <!-- k=8 (198): 3 -->
+  <circle cx="343.7" cy="91.8" r="3.2" class="dot"/><text x="329" y="88" class="lbl">3</text>
+  <!-- k=9 (234): 6 -->
+  <circle cx="370.9" cy="54.3" r="3.2" class="dot"/><text x="360" y="43" class="lbl">6</text>
+  <text x="415" y="236" class="cap">Hình 2 (p = 11, g = 2)</text>
+</svg>

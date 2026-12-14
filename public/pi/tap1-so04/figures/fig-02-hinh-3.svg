@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <!-- Circle O at (105, 100), r=72 -->
+  <circle cx="105" cy="100" r="72" fill="none" stroke="#111" stroke-width="1.8"/>
+  <circle cx="105" cy="100" r="2.5" fill="#111"/>
+  <text x="95" y="96" font-family="serif" font-style="italic" font-size="15" fill="#111">O</text>
+  <!-- Point P outside at (272, 118) -->
+  <circle cx="272" cy="118" r="2.5" fill="#111"/>
+  <text x="278" y="124" font-family="serif" font-style="italic" font-size="15" fill="#111">P</text>
+  <!-- M on circle: (158, 51) -> dist from (105,100) = sqrt(53^2+49^2)=72.18 (approx on circle) -->
+  <!-- Exact point on circle: angle -40 deg: (105 + 72*0.766, 100 - 72*0.643) = (160.2, 53.7) -->
+  <circle cx="160.2" cy="53.7" r="2.5" fill="#111"/>
+  <text x="164" y="46" font-family="serif" font-style="italic" font-size="15" fill="#111">M</text>
+  <!-- M' on circle: angle 155 deg: (105 - 72*0.906, 100 + 72*0.423) = (39.8, 130.4) -->
+  <circle cx="39.8" cy="130.4" r="2.5" fill="#111"/>
+  <text x="22" y="138" font-family="serif" font-style="italic" font-size="15" fill="#111">M′</text>
+  <!-- Segments PM and PM' -->
+  <line x1="272" y1="118" x2="160.2" y2="53.7" stroke="#2d6a4f" stroke-width="1.8"/>
+  <line x1="272" y1="118" x2="39.8" y2="130.4" stroke="#2d6a4f" stroke-width="1.8"/>
+</svg>

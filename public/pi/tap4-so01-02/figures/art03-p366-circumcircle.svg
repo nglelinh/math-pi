@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 275" width="350" height="275">
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<circle cx="170" cy="145" r="105" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="218" cy="126" r="87" fill="none" stroke="#991b1b" stroke-width="1.6"/>
+<polygon points="195,43 72,185 262,195" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<line x1="195" y1="43" x2="170" y2="145" stroke="#334155" stroke-width="1.3"/>
+<line x1="170" y1="145" x2="262" y2="195" stroke="#334155" stroke-width="1.3"/>
+<!-- E on AB (~143, 103), F on BC (~204, 192) -->
+<polygon points="143,103 204,192 195,43" fill="none" stroke="#d97706" stroke-width="1.4"/>
+<line x1="143" y1="103" x2="204" y2="192" stroke="#0f172a" stroke-width="1.4"/>
+<circle cx="170" cy="145" r="2.8" fill="#0f172a"/>
+<circle cx="195" cy="43" r="2.8" fill="#0f172a"/>
+<circle cx="72" cy="185" r="2.8" fill="#0f172a"/>
+<circle cx="262" cy="195" r="2.8" fill="#0f172a"/>
+<circle cx="143" cy="103" r="2.8" fill="#0f172a"/>
+<circle cx="204" cy="192" r="2.8" fill="#0f172a"/>
+<text x="195" y="34" font-family="serif" font-size="14" font-style="italic">A</text>
+<text x="58" y="194" font-family="serif" font-size="14" font-style="italic">B</text>
+<text x="268" y="205" font-family="serif" font-size="14" font-style="italic">C</text>
+<text x="154" y="148" font-family="serif" font-size="14" font-style="italic">O</text>
+<text x="128" y="102" font-family="serif" font-size="14" font-style="italic">E</text>
+<text x="200" y="209" font-family="serif" font-size="14" font-style="italic">F</text>
+
+</svg>

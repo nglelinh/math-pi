@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 420" width="380" height="420">
+  <rect width="380" height="420" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Circle (O) -->
+    <circle cx="185" cy="272" r="118" stroke-width="2"/>
+    <!-- Dashed circle through K, E, F, L centered at O -->
+    <circle cx="185" cy="272" r="102" stroke-dasharray="5,4" stroke-width="1.8"/>
+    <!-- P(182, 24), D(69, 294), C(282, 340), A(114, 177), B(226, 161) -->
+    <!-- Lines PD and PC -->
+    <line x1="182" y1="24" x2="69" y2="294" stroke-width="1.6"/>
+    <line x1="182" y1="24" x2="282" y2="340" stroke-width="1.6"/>
+    <!-- Chords AB, CD, AC, BD -->
+    <line x1="114" y1="177" x2="226" y2="161"/>
+    <line x1="69" y1="294" x2="282" y2="340"/>
+    <line x1="114" y1="177" x2="282" y2="340"/>
+    <line x1="226" y1="161" x2="69" y2="294"/>
+    <!-- Altitudes / H approx (131, 255) -->
+    <!-- HE || BD, HF || AC -->
+    <line x1="131" y1="255" x2="233" y2="184" stroke="#8b2626" stroke-width="1.3"/>
+    <line x1="131" y1="255" x2="100" y2="234" stroke="#8b2626" stroke-width="1.3"/>
+    <!-- EL perp BC and FK perp AD -->
+    <line x1="233" y1="184" x2="100" y2="218" stroke-width="1.3"/>
+    <line x1="100" y1="234" x2="274" y2="314" stroke-width="1.3"/>
+    <!-- Right angle markers at E and F -->
+    <polyline points="227,186 229,193 236,191" stroke-width="1.1"/>
+    <polyline points="97,241 104,244 107,237" stroke-width="1.1"/>
+  </g>
+  <!-- Points -->
+  <g fill="#111111">
+    <circle cx="182" cy="24" r="2.5"/>
+    <circle cx="114" cy="177" r="2.5"/>
+    <circle cx="226" cy="161" r="2.5"/>
+    <circle cx="282" cy="340" r="2.5"/>
+    <circle cx="69" cy="294" r="2.5"/>
+    <circle cx="185" cy="272" r="2.5"/>
+    <circle cx="131" cy="255" r="2.5"/>
+    <circle cx="233" cy="184" r="2.5"/>
+    <circle cx="100" cy="234" r="2.5"/>
+    <circle cx="100" cy="218" r="2.5"/>
+    <circle cx="274" cy="314" r="2.5"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="16" fill="#111111">
+    <text x="178" y="17">P</text>
+    <text x="97" y="172">A</text>
+    <text x="232" y="156">B</text>
+    <text x="287" y="352">C</text>
+    <text x="50" y="300">D</text>
+    <text x="191" y="286">O</text>
+    <text x="115" y="266">H</text>
+    <text x="239" y="182">E</text>
+    <text x="82" y="236">F</text>
+    <text x="83" y="216">L</text>
+    <text x="279" y="312">K</text>
+  </g>
+</svg>

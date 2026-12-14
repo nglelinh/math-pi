@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <rect width="260" height="190" fill="#ffffff"/>
+  <line x1="30" y1="115" x2="230" y2="115" stroke="#1e293b" stroke-width="1.2"/><path d="M 30.0,115 A 100.0,100.0 0 0,1 230.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 30.0,115 A 50.0,50.0 0 0,1 130.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 130.0,115 A 50.0,50.0 0 0,0 230.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 30.0,115 A 25.0,25.0 0 0,1 80.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 80.0,115 A 25.0,25.0 0 0,0 130.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 130.0,115 A 25.0,25.0 0 0,1 180.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 180.0,115 A 25.0,25.0 0 0,0 230.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 30.0,115 A 12.5,12.5 0 0,1 55.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 55.0,115 A 12.5,12.5 0 0,0 80.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 80.0,115 A 12.5,12.5 0 0,1 105.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 105.0,115 A 12.5,12.5 0 0,0 130.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 130.0,115 A 12.5,12.5 0 0,1 155.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 155.0,115 A 12.5,12.5 0 0,0 180.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 180.0,115 A 12.5,12.5 0 0,1 205.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/><path d="M 205.0,115 A 12.5,12.5 0 0,0 230.0,115" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="16" y="120" font-family="serif" font-size="13" font-style="italic">A</text>
+  <text x="235" y="120" font-family="serif" font-size="13" font-style="italic">B</text>
+  <text x="80" y="64" font-family="serif" font-size="11" font-style="italic">1</text>
+  <text x="180" y="154" font-family="serif" font-size="11" font-style="italic">1</text>
+  <text x="55" y="88" font-family="serif" font-size="11" font-style="italic">2</text>
+  <text x="105" y="136" font-family="serif" font-size="11" font-style="italic">2</text>
+  <text x="155" y="88" font-family="serif" font-size="11" font-style="italic">2</text>
+  <text x="205" y="136" font-family="serif" font-size="11" font-style="italic">2</text>
+  <text x="130" y="182" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">Hình 8</text>
+</svg>

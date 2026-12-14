@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 270" width="260" height="270">
+  <rect width="260" height="270" fill="#ffffff"/>
+  <g stroke="#0f172a" fill="none">
+    <circle cx="130" cy="135" r="85" stroke-width="1.5"/>
+    <ellipse cx="130" cy="135" rx="85" ry="26" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <!-- Axes -->
+    <line x1="130" y1="30" x2="130" y2="240" stroke-width="1.2"/>
+    <line x1="130" y1="135" x2="230" y2="135" stroke-width="1.2"/>
+    <line x1="130" y1="135" x2="72" y2="178" stroke-width="1.2"/>
+    <!-- State vector |psi> -->
+    <line x1="130" y1="135" x2="175" y2="75" stroke="#2563eb" stroke-width="1.8"/>
+    <circle cx="175" cy="75" r="3.5" fill="#2563eb" stroke="none"/>
+    <!-- Projections -->
+    <line x1="175" y1="75" x2="175" y2="152" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="130" y1="135" x2="175" y2="152" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+    <!-- Angles -->
+    <path d="M 130,108 A 27,27 0 0,1 146,113" stroke-width="1.1"/>
+    <path d="M 116,145 A 18,18 0 0,0 144,140" stroke-width="1.1"/>
+  </g>
+  <g font-family="serif" font-size="14" fill="#0f172a">
+    <text x="135" y="42">|0⟩</text>
+    <text x="135" y="236">|1⟩</text>
+    <text x="115" y="64" font-style="italic">z</text>
+    <text x="225" y="128" font-style="italic">y</text>
+    <text x="64" y="182" font-style="italic">x</text>
+    <text x="180" y="72">|ψ⟩</text>
+    <text x="138" y="104" font-style="italic">θ</text>
+    <text x="128" y="160" font-style="italic">φ</text>
+  </g>
+</svg>

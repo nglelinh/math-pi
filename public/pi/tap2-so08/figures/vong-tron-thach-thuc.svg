@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#ffffff"/>
+  <!-- Circle center (130,130), R=90 -->
+  <circle cx="130" cy="130" r="90" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- 5 diameters at angles -85, -49, -13, 23, 59 deg (step 36 deg) -->
+  <!-- Wait: 10 points around circle at 36 deg intervals:
+       0: -90° -> 16 (opp +90° -> 8)
+       1: -54° -> 2  (opp +126° -> 14)
+       2: -18° -> 49 (opp +162° -> 47)
+       3: 18°  -> 22 (opp +198° -> 26)
+       4: 54°  -> 19 (opp +234° -> 13)
+  -->
+  <g stroke="#334155" stroke-width="1">
+    <line x1="130" y1="40" x2="130" y2="220"/>
+    <line x1="182.9" y1="57.2" x2="77.1" y2="202.8"/>
+    <line x1="215.6" y1="102.2" x2="44.4" y2="157.8"/>
+    <line x1="215.6" y1="157.8" x2="44.4" y2="102.2"/>
+    <line x1="182.9" y1="202.8" x2="77.1" y2="57.2"/>
+  </g>
+  <!-- 10 boxes -->
+  <g fill="#d9f99d" stroke="#365314" stroke-width="1.2">
+    <rect x="117" y="28" width="26" height="22" rx="2"/>
+    <rect x="170" y="46" width="26" height="22" rx="2"/>
+    <rect x="203" y="91" width="26" height="22" rx="2"/>
+    <rect x="203" y="147" width="26" height="22" rx="2"/>
+    <rect x="170" y="192" width="26" height="22" rx="2"/>
+    <rect x="117" y="210" width="26" height="22" rx="2"/>
+    <rect x="64" y="192" width="26" height="22" rx="2"/>
+    <rect x="31" y="147" width="26" height="22" rx="2"/>
+    <rect x="31" y="91" width="26" height="22" rx="2"/>
+    <rect x="64" y="46" width="26" height="22" rx="2"/>
+  </g>
+  <g font-family="sans-serif" font-size="12" font-weight="bold" fill="#1a2e05" text-anchor="middle">
+    <text x="130" y="44">16</text>
+    <text x="183" y="62">2</text>
+    <text x="216" y="107">49</text>
+    <text x="216" y="163">22</text>
+    <text x="183" y="208">19</text>
+    <text x="130" y="226">8</text>
+    <text x="77" y="208">14</text>
+    <text x="44" y="163">47</text>
+    <text x="44" y="107">26</text>
+    <text x="77" y="62">13</text>
+  </g>
+</svg>

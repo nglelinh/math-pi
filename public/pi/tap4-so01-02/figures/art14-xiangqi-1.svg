@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 300" width="272" height="300">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="18" y="18" width="236" height="264" fill="#f5e6c8" stroke="#78350f" stroke-width="1.5"/>
+<line x1="24" y1="24" x2="248" y2="24" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="52" x2="248" y2="52" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="80" x2="248" y2="80" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="108" x2="248" y2="108" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="136" x2="248" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="164" x2="248" y2="164" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="192" x2="248" y2="192" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="220" x2="248" y2="220" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="248" x2="248" y2="248" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="276" x2="248" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="24" y1="24" x2="24" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="52" y1="24" x2="52" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="52" y1="164" x2="52" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="80" y1="24" x2="80" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="80" y1="164" x2="80" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="108" y1="24" x2="108" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="108" y1="164" x2="108" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="136" y1="24" x2="136" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="136" y1="164" x2="136" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="164" y1="24" x2="164" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="164" y1="164" x2="164" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="192" y1="24" x2="192" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="192" y1="164" x2="192" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="220" y1="24" x2="220" y2="136" stroke="#78350f" stroke-width="1"/>
+<line x1="220" y1="164" x2="220" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="248" y1="24" x2="248" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="108" y1="24" x2="164" y2="80" stroke="#78350f" stroke-width="1"/>
+<line x1="164" y1="24" x2="108" y2="80" stroke="#78350f" stroke-width="1"/>
+<line x1="108" y1="220" x2="164" y2="276" stroke="#78350f" stroke-width="1"/>
+<line x1="164" y1="220" x2="108" y2="276" stroke="#78350f" stroke-width="1"/>
+<circle cx="52" cy="24" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="52" y="28.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">車</text>
+<circle cx="136" cy="24" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="136" y="28.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">將</text>
+<circle cx="164" cy="24" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="164" y="28.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">士</text>
+<circle cx="192" cy="24" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="192" y="28.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">象</text>
+<circle cx="136" cy="52" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="136" y="56.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">士</text>
+<circle cx="220" cy="52" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="220" y="56.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">車</text>
+<circle cx="136" cy="80" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="136" y="84.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">象</text>
+<circle cx="24" cy="108" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="24" y="112.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">卒</text>
+<circle cx="52" cy="108" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="52" y="112.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">砲</text>
+<circle cx="80" cy="108" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="80" y="112.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">卒</text>
+<circle cx="136" cy="108" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="136" y="112.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">馬</text>
+<circle cx="164" cy="108" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="164" y="112.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">馬</text>
+<circle cx="248" cy="108" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="248" y="112.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">卒</text>
+<circle cx="136" cy="136" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="136" y="140.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">砲</text>
+<circle cx="80" cy="164" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="80" y="168.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">兵</text>
+<circle cx="108" cy="164" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="108" y="168.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">馬</text>
+<circle cx="164" cy="164" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="164" y="168.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">卒</text>
+<circle cx="24" cy="192" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="24" y="196.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">兵</text>
+<circle cx="192" cy="192" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="192" y="196.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">砲</text>
+<circle cx="220" cy="192" r="11.5" fill="#fffbeb" stroke="#0f172a" stroke-width="1.6"/>
+<text x="220" y="196.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">砲</text>
+<circle cx="248" cy="192" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="248" y="196.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">兵</text>
+<circle cx="136" cy="220" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="136" y="224.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">相</text>
+<circle cx="192" cy="220" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="192" y="224.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">馬</text>
+<circle cx="136" cy="248" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="136" y="252.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">仕</text>
+<circle cx="52" cy="276" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="52" y="280.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">車</text>
+<circle cx="80" cy="276" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="80" y="280.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">相</text>
+<circle cx="108" cy="276" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="108" y="280.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">仕</text>
+<circle cx="136" cy="276" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="136" y="280.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">帥</text>
+<circle cx="220" cy="276" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="220" y="280.5" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#b91c1c">車</text>
+</svg>

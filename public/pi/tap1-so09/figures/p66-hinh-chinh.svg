@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310" width="380" height="310">
+  <rect width="380" height="310" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.2" fill="none">
+    <!-- Circumcircle (O) center (220, 155), r=115 -->
+    <circle cx="220" cy="155" r="115" stroke="#334155"/>
+    <!-- A(155, 60), B(148, 245), C(332, 180), D(265, 260) -->
+    <!-- Let's place A, B, C, D on circle (220, 155), r=115:
+         A at -130 deg: (146.1, 66.9)
+         B at 135 deg: (138.7, 236.3)
+         C at 12 deg: (332.5, 178.9)
+         D is midpoint of arc BC (73.5 deg): (252.7, 265.3)
+    -->
+    <polygon points="146.1,66.9 138.7,236.3 332.5,178.9" stroke-width="1.4"/>
+    <!-- AD -->
+    <line x1="146.1" y1="66.9" x2="252.7" y2="265.3"/>
+    <!-- EF and extension to S on BC -->
+    <line x1="25" y1="270" x2="235" y2="122" stroke="#475569"/>
+    <line x1="25" y1="270" x2="332.5" y2="178.9" stroke="#475569"/>
+    <!-- BP and CP to E, F -->
+    <line x1="138.7" y1="236.3" x2="225" y2="115" stroke="#2563eb"/>
+    <line x1="332.5" y1="178.9" x2="143" y2="142" stroke="#2563eb"/>
+    <!-- AKH -->
+    <line x1="146.1" y1="66.9" x2="180" y2="224" stroke="#dc2626" stroke-dasharray="3,2"/>
+    <!-- OA, OM, QRJ -->
+    <line x1="220" y1="155" x2="146.1" y2="66.9" stroke="#64748b"/>
+    <line x1="220" y1="155" x2="235.6" y2="207.6" stroke="#64748b"/>
+    <line x1="183" y1="111" x2="244" y2="236" stroke="#059669" stroke-width="1.2"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="146.1" cy="66.9" r="2.3"/>
+    <circle cx="138.7" cy="236.3" r="2.3"/>
+    <circle cx="332.5" cy="178.9" r="2.3"/>
+    <circle cx="252.7" cy="265.3" r="2.3"/>
+    <circle cx="220" cy="155" r="2.1"/>
+    <circle cx="235.6" cy="207.6" r="2.1"/>
+    <circle cx="25" cy="270" r="2.1"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#0f172a">
+    <text x="136" y="59">A</text>
+    <text x="128" y="250">B</text>
+    <text x="338" y="184">C</text>
+    <text x="255" y="280">D</text>
+    <text x="225" y="152">O</text>
+    <text x="242" y="212">M</text>
+    <text x="186" y="106">Q</text>
+    <text x="230" y="114">E</text>
+    <text x="131" y="144">F</text>
+    <text x="195" y="157">P</text>
+    <text x="166" y="138">K</text>
+    <text x="178" y="238">H</text>
+    <text x="18" y="285">S</text>
+    <text x="200" y="182">I</text>
+    <text x="215" y="176">R</text>
+    <text x="218" y="252">J = J'</text>
+  </g>
+</svg>

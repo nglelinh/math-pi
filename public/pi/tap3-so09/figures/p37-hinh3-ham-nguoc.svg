@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="260" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-k3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#111"/>
+    </marker>
+  </defs>
+  <line x1="25" y1="120" x2="235" y2="120" stroke="#111" stroke-width="1.4" marker-end="url(#arr-k3)"/>
+  <line x1="120" y1="205" x2="120" y2="20" stroke="#111" stroke-width="1.4" marker-end="url(#arr-k3)"/>
+  <line x1="40" y1="200" x2="200" y2="40" stroke="#555" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- g(x) = x^2 for x <= 0 -->
+  <path d="M 55,35 Q 95,115 120,120" fill="none" stroke="#c62828" stroke-width="2.2"/>
+  <text x="90" y="55" font-family="serif" font-size="14" font-style="italic" fill="#c62828">g</text>
+  <!-- f(x) = -sqrt(x) for x >= 0 -->
+  <path d="M 120,120 Q 130,145 205,175" fill="none" stroke="#1565c0" stroke-width="2.2"/>
+  <text x="175" y="150" font-family="serif" font-size="14" font-style="italic" fill="#1565c0">f</text>
+  <text x="232" y="114" font-family="serif" font-size="13" font-style="italic">x</text>
+  <text x="108" y="25" font-family="serif" font-size="13" font-style="italic">y</text>
+</svg>

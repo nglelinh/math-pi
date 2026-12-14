@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <rect width="320" height="320" fill="#ffffff"/>
+  <circle cx="160" cy="155" r="115" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Triangle ABC: A=(128,45), B=(70,228), C=(262,210) -->
+  <polygon points="128,45 70,228 262,210" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Midpoints X, Y, Z -->
+  <circle cx="166" cy="219" r="2.5" fill="#2563eb"/>
+  <circle cx="195" cy="127.5" r="2.5" fill="#2563eb"/>
+  <circle cx="99" cy="136.5" r="2.5" fill="#2563eb"/>
+  <!-- Euler circle through X, Y, Z -->
+  <circle cx="152" cy="162" r="57.5" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <!-- Altitude AD -->
+  <line x1="128" y1="45" x2="112" y2="224" stroke="#64748b" stroke-width="1.2"/>
+  <polygon points="166,219 195,127.5 99,136.5" fill="none" stroke="#475569" stroke-width="1.1"/>
+  <text x="124" y="36" font-family="serif" font-style="italic" font-size="14">A</text>
+  <text x="54" y="236" font-family="serif" font-style="italic" font-size="14">B</text>
+  <text x="268" y="216" font-family="serif" font-style="italic" font-size="14">C</text>
+  <text x="104" y="240" font-family="serif" font-style="italic" font-size="13">D</text>
+  <text x="166" y="236" font-family="serif" font-style="italic" font-size="13" fill="#2563eb">X</text>
+  <text x="202" y="128" font-family="serif" font-style="italic" font-size="13" fill="#2563eb">Y</text>
+  <text x="82" y="136" font-family="serif" font-style="italic" font-size="13" fill="#2563eb">Z</text>
+</svg>

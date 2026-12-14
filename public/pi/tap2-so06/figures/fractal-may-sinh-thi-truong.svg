@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 275" width="340" height="275">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #111827; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .italic { font-style: italic; }
+    .bold { font-weight: bold; }
+  </style>
+
+  <polyline points="40.0,95.0 157.0,56.5 196.0,111.5 300.0,95.0" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="170" y="120" font-size="13" text-anchor="middle">(a)</text>
+  <polyline points="40.0,205.0 79.2,146.7 116.0,199.4 157.0,166.5 193.8,177.6 172.2,205.3 196.0,221.5 237.0,177.7 260.9,227.2 300.0,205.0" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="170" y="235" font-size="13" text-anchor="middle">(b)</text>
+  <text x="170" y="260" font-size="13" text-anchor="middle" class="italic">Hình 2. (a) Máy sinh ban đầu; (b) Thay mỗi đoạn bằng bản sao thu nhỏ.</text>
+
+</svg>

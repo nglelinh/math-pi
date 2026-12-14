@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 275" width="360" height="275">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #111827; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .italic { font-style: italic; }
+    .bold { font-weight: bold; }
+  </style>
+
+  <path d="M 300 45 C 230 95, 195 125, 155 122 C 115 119, 85 100, 60 120 C 35 140, 45 190, 95 205 C 145 220, 210 175, 295 235"
+        fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Line through P, Q, P*Q, O? No: P, Q, P*Q collinear, then O to P*Q gives P+Q -->
+  <line x1="45" y1="115" x2="290" y2="145" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="275" y1="50" x2="110" y2="225" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- Points -->
+  <circle cx="80" cy="119" r="3.5" fill="#111827"/>
+  <text x="72" y="108" font-size="14" class="italic bold">P</text>
+  <circle cx="155" cy="128" r="3.5" fill="#111827"/>
+  <text x="150" y="116" font-size="14" class="italic bold">Q</text>
+  <circle cx="222" cy="137" r="3.5" fill="#111827"/>
+  <text x="228" y="152" font-size="14" class="italic bold">P * Q</text>
+  <circle cx="268" cy="58" r="3.5" fill="#111827"/>
+  <text x="275" y="56" font-size="14" class="italic bold">O</text>
+  <circle cx="132" cy="202" r="3.5" fill="#111827"/>
+  <text x="135" y="218" font-size="14" class="italic bold">P + Q</text>
+  <text x="180" y="258" font-size="13" text-anchor="middle" class="italic">Hình 1. Phép cộng các điểm trên C.</text>
+
+</svg>

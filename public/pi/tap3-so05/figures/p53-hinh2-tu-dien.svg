@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#ffffff"/>
+  <line x1="217.9" y1="177.2" x2="147.6" y2="115.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="62.1" y1="177.2" x2="217.9" y2="177.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="62.1" y1="177.2" x2="147.6" y2="115.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="140.0" y1="44.2" x2="62.1" y2="177.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="140.0" y1="44.2" x2="217.9" y2="177.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="140.0" y1="44.2" x2="147.6" y2="115.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="147.6" cy="115.5" r="6" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="217.9" cy="177.2" r="6" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="62.1" cy="177.2" r="6" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="140.0" cy="44.2" r="6" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <text x="140" y="205" font-family="serif" font-size="14" font-style="italic" fill="#111" text-anchor="middle">Hình 2</text>
+</svg>

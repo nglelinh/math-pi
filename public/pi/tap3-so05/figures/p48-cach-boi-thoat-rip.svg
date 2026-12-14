@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+  <rect width="560" height="320" fill="#b3e5fc"/>
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b71c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+  <!-- Beach at bottom -->
+  <rect x="0" y="255" width="560" height="65" fill="#f3e5ab"/>
+  <path d="M0,255 Q140,245 280,255 T560,255" fill="none" stroke="#c8b575" stroke-width="2"/>
+  <text x="280" y="290" font-family="sans-serif" font-size="14" font-weight="bold" fill="#5d4037" text-anchor="middle">BỜ BIỂN</text>
+
+  <!-- Rip current zone -->
+  <path d="M235,255 L250,60 L310,60 L325,255 Z" fill="#0277bd" opacity="0.3"/>
+  <line x1="280" y1="235" x2="280" y2="85" stroke="#b71c1c" stroke-width="4" marker-end="url(#arr-dark)"/>
+  <text x="280" y="248" font-family="sans-serif" font-size="12" font-weight="bold" fill="#b71c1c" text-anchor="middle">Dòng Rip (chảy ra khơi)</text>
+
+  <!-- Swimmer trapped -->
+  <circle cx="280" cy="145" r="7" fill="#ffb74d" stroke="#333" stroke-width="1.5"/>
+  <text x="280" y="132" font-family="sans-serif" font-size="11" font-weight="bold" fill="#111" text-anchor="middle">Người bơi</text>
+
+  <!-- Escape arrows parallel to shore, then back to shore -->
+  <path d="M265,145 L135,145 Q110,145 110,170 L110,240" fill="none" stroke="#2e7d32" stroke-width="4" marker-end="url(#arr-green)"/>
+  <path d="M295,145 L425,145 Q450,145 450,170 L450,240" fill="none" stroke="#2e7d32" stroke-width="4" marker-end="url(#arr-green)"/>
+
+  <text x="175" y="135" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1b5e20" text-anchor="middle">Bơi song song bờ</text>
+  <text x="385" y="135" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1b5e20" text-anchor="middle">Bơi song song bờ</text>
+  <text x="110" y="210" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1b5e20" text-anchor="middle" transform="rotate(-90 95 205)">Vào bờ</text>
+  <text x="450" y="210" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1b5e20" text-anchor="middle" transform="rotate(90 465 205)">Vào bờ</text>
+</svg>

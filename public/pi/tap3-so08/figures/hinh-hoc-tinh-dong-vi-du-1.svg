@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" width="360" height="230">
+  <rect width="360" height="230" fill="#ffffff"/>
+  <!-- Triangle ABC isosceles at A(110, 30), B(50, 195), C(170, 195) -->
+  <!-- M on AB: (88, 90), N on AC: (148, 135), circumcenter of AMN approx (135, 95) -->
+  <circle cx="135" cy="93" r="68" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <polygon points="110,30 50,195 170,195"/>
+    <line x1="88" y1="90" x2="148" y2="135"/>
+    <line x1="110" y1="30" x2="110" y2="148"/>
+  </g>
+  <!-- O at (110, 148) -->
+  <g stroke="#dc2626" stroke-width="1.2" fill="none">
+    <line x1="88" y1="90" x2="110" y2="148"/>
+    <line x1="110" y1="148" x2="170" y2="195"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="110" cy="30" r="2.5"/>
+    <circle cx="50" cy="195" r="2.5"/>
+    <circle cx="170" cy="195" r="2.5"/>
+    <circle cx="88" cy="90" r="2.5"/>
+    <circle cx="148" cy="135" r="2.5"/>
+    <circle cx="110" cy="148" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="106" y="22">A</text>
+    <text x="36" y="200">B</text>
+    <text x="176" y="200">C</text>
+    <text x="72" y="92">M</text>
+    <text x="155" y="138">N</text>
+    <text x="95" y="155">O</text>
+  </g>
+</svg>

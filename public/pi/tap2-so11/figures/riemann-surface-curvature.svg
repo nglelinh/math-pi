@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220">
+  <rect width="560" height="220" fill="#ffffff"/>
+  <path d="M 70 155 Q 170 40 280 110 T 490 75" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <path d="M 70 155 Q 170 190 280 145 T 490 155" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <path d="M 160 76 Q 230 120 310 98" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <path d="M 225 58 L 235 142" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <circle cx="230" cy="100" r="5" fill="#dc2626"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="280" y="198">Đa tạp cong và đường trắc địa trong Hình học Riemann</text>
+  </g>
+</svg>

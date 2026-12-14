@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="260" height="220" fill="#ffffff"/>
+  <style>
+    .grid { stroke: #0f172a; stroke-width: 1.1; fill: none; }
+    .cell { font: 12px monospace; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .inner { font: bold 13px sans-serif; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <!-- 7x7 visual grid representing 2(k+1) x 2(k+1) -->
+  <rect x="30" y="15" width="200" height="190" class="grid"/>
+  <!-- Inner 2k x 2k box -->
+  <rect x="58" y="42" width="144" height="136" class="grid" fill="#f8fafc"/>
+  <!-- Outer border lines -->
+  <line x1="58" y1="15" x2="58" y2="205" class="grid"/>
+  <line x1="202" y1="15" x2="202" y2="205" class="grid"/>
+  <line x1="30" y1="42" x2="230" y2="42" class="grid"/>
+  <line x1="30" y1="178" x2="230" y2="178" class="grid"/>
+  <!-- Top row: 0, 0, ..., 0, 1 -->
+  <text x="44" y="28" class="cell">0</text>
+  <text x="72" y="28" class="cell">0</text>
+  <text x="100" y="28" class="cell">0</text>
+  <text x="130" y="28" class="cell">…</text>
+  <text x="160" y="28" class="cell">0</text>
+  <text x="188" y="28" class="cell">0</text>
+  <text x="216" y="28" class="cell">1</text>
+  <!-- Bottom row: 2, 2, ..., 2, 2 -->
+  <text x="44" y="191" class="cell">2</text>
+  <text x="72" y="191" class="cell">2</text>
+  <text x="100" y="191" class="cell">2</text>
+  <text x="130" y="191" class="cell">…</text>
+  <text x="160" y="191" class="cell">2</text>
+  <text x="188" y="191" class="cell">2</text>
+  <text x="216" y="191" class="cell">2</text>
+  <!-- Left col: 0, 0, ..., 0 -->
+  <text x="44" y="56" class="cell">0</text>
+  <text x="44" y="80" class="cell">0</text>
+  <text x="44" y="110" class="cell">⋮</text>
+  <text x="44" y="140" class="cell">0</text>
+  <text x="44" y="164" class="cell">0</text>
+  <!-- Right col: 2, 2, ..., 2 -->
+  <text x="216" y="56" class="cell">2</text>
+  <text x="216" y="80" class="cell">2</text>
+  <text x="216" y="110" class="cell">⋮</text>
+  <text x="216" y="140" class="cell">2</text>
+  <text x="216" y="164" class="cell">2</text>
+  <!-- Center label -->
+  <text x="130" y="110" class="inner">Bảng 2k × 2k</text>
+</svg>

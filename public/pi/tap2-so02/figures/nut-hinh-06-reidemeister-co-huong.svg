@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 148" width="590" height="148">
+  <rect width="100%" height="100%" fill="#ffffff" rx="6"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+  <text x="290" y="25" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">Các phép biến đổi Reidemeister có hướng (Polyak)</text>
+  <path d="M 45,45 C 45,95 95,95 95,70 C 95,48 55,48 55,70" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="45" y1="78" x2="45" y2="108" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="115" y="78" font-family="sans-serif" font-size="15" text-anchor="middle">↔</text>
+  <line x1="138" y1="45" x2="138" y2="108" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="90" y="130" font-family="sans-serif" font-size="12" text-anchor="middle">R⃗₁ (dương)</text>
+  <path d="M 225,45 Q 270,78 225,108" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+  <path d="M 265,45 Q 220,78 265,108" fill="none" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="290" y="78" font-family="sans-serif" font-size="15" text-anchor="middle">↔</text>
+  <path d="M 315,45 Q 305,78 315,108" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+  <path d="M 345,45 Q 355,78 345,108" fill="none" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="285" y="130" font-family="sans-serif" font-size="12" text-anchor="middle">R⃗₂ (cùng hướng)</text>
+  <line x1="400" y1="58" x2="465" y2="58" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="410" y1="42" x2="455" y2="108" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="455" y1="42" x2="410" y2="108" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="485" y="78" font-family="sans-serif" font-size="15" text-anchor="middle">↔</text>
+  <line x1="505" y1="90" x2="570" y2="90" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="515" y1="42" x2="560" y2="108" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="560" y1="42" x2="515" y2="108" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="485" y="130" font-family="sans-serif" font-size="12" text-anchor="middle">R⃗₃</text>
+</svg>

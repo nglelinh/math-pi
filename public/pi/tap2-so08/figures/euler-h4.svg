@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#ffffff"/>
+  <!-- Tangent plane Pi -->
+  <polygon points="20,175 75,115 300,115 245,175" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+  <text x="275" y="128" font-family="serif" font-size="13" fill="#0f172a">Π</text>
+  <!-- Sphere S^2 tangent at N'(125,145), center (125,95), r=50 -->
+  <circle cx="125" cy="95" r="50" fill="#ffffff" fill-opacity="0.7" stroke="#0f172a" stroke-width="1.5"/>
+  <ellipse cx="125" cy="95" rx="50" ry="15" fill="none" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- Vertical axis N to N' -->
+  <line x1="125" y1="45" x2="125" y2="145" stroke="#475569" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <!-- Ray from N(125,45) through Q(165,65) to P'(245,155) -->
+  <!-- Wait: N(125,45) to P'(245,155): dx=120, dy=110.
+       At t=0.45: x=179, y=94.5 (roughly on sphere? Check distance from (125,95): (179-125)^2 + (94.5-95)^2 = 54^2 > 50^2).
+       Let's compute exact intersection of ray N(125,45) + t*(dx,dy) with circle (x-125)^2+(y-95)^2=2500:
+       dx = 120, dy = 110.
+       t^2*120^2 + (t*110 - 50)^2 = 2500
+       t^2*(14400 + 12100) - 11000*t = 0 => t = 11000/26500 = 0.4151.
+       Q = (125 + 0.4151*120, 45 + 0.4151*110) = (174.8, 90.7). -->
+  <line x1="125" y1="45" x2="245" y2="155" stroke="#2563eb" stroke-width="1.4"/>
+  <!-- Also N'(125,145) to P'(245,155) -->
+  <line x1="125" y1="145" x2="245" y2="155" stroke="#64748b" stroke-width="1" stroke-dasharray="3 2"/>
+  <circle cx="125" cy="45" r="2.8" fill="#0f172a"/>
+  <circle cx="125" cy="145" r="2.8" fill="#0f172a"/>
+  <circle cx="174.8" cy="90.7" r="2.8" fill="#dc2626"/>
+  <circle cx="245" cy="155" r="2.8" fill="#dc2626"/>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#0f172a">
+    <text x="125" y="36" text-anchor="middle">N</text>
+    <text x="120" y="160" text-anchor="end">N'</text>
+    <text x="182" y="88" fill="#dc2626">Q</text>
+    <text x="252" y="162" fill="#dc2626">P'</text>
+  </g>
+</svg>

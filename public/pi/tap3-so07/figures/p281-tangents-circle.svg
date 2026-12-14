@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <rect width="420" height="260" fill="#ffffff"/>
+  <circle cx="210" cy="135" r="75" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- A top(210,60), B bottom-left(145,172.5), C bottom-right(280,162) -->
+  <polygon points="210,60 145,172.5 280,162" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Tangent at A: y=60 -->
+  <line x1="70" y1="60" x2="350" y2="60" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- K on y=60: tangent at B, L on y=60: tangent at C -->
+  <line x1="145" y1="172.5" x2="80" y2="60" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="280" y1="162" x2="318" y2="60" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- P: KP || AB, LP || AC -->
+  <line x1="80" y1="60" x2="200" y2="268" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="318" y1="60" x2="170" y2="275" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- Labels -->
+  <circle cx="210" cy="135" r="3" fill="#1e293b"/><text x="218" y="138" font-family="serif" font-size="13" font-style="italic">O</text>
+  <circle cx="210" cy="60" r="3" fill="#1e293b"/><text x="210" y="50" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">A</text>
+  <circle cx="145" cy="172.5" r="3" fill="#1e293b"/><text x="130" y="180" font-family="serif" font-size="13" font-style="italic">B</text>
+  <circle cx="280" cy="162" r="3" fill="#1e293b"/><text x="288" y="170" font-family="serif" font-size="13" font-style="italic">C</text>
+  <circle cx="80" cy="60" r="3" fill="#2563eb"/><text x="75" y="50" font-family="serif" font-size="13" font-style="italic">K</text>
+  <circle cx="318" cy="60" r="3" fill="#2563eb"/><text x="320" y="50" font-family="serif" font-size="13" font-style="italic">L</text>
+  <circle cx="184" cy="240" r="3.5" fill="#dc2626"/><text x="192" y="246" font-family="serif" font-size="13" font-style="italic" fill="#dc2626">P</text>
+</svg>

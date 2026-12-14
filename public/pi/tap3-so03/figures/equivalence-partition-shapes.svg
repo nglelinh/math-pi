@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220">
+  <rect width="600" height="220" fill="#ffffff"/>
+  <text x="150" y="22" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">Phân hoạch theo màu (Hình 2a)</text>
+  <rect x="20" y="32" width="260" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="55,95 80,45 105,95" fill="#2563eb"/>
+  <polygon points="120,95 145,45 170,95" fill="#2563eb"/>
+  <circle cx="205" cy="70" r="22" fill="#2563eb"/>
+  <rect x="238" y="52" width="32" height="32" fill="#2563eb"/>
+  <rect x="20" y="122" width="260" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="55,185 80,135 105,185" fill="#dc2626"/>
+  <circle cx="145" cy="162" r="22" fill="#dc2626"/>
+  <rect x="188" y="142" width="34" height="34" fill="#dc2626"/>
+  <circle cx="250" cy="162" r="15" fill="#dc2626"/>
+
+  <text x="450" y="22" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">Phân hoạch theo hình dạng (Hình 2b)</text>
+  <rect x="320" y="32" width="260" height="52" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="350,74 370,40 390,74" fill="#2563eb"/>
+  <polygon points="410,74 430,40 450,74" fill="#2563eb"/>
+  <polygon points="470,74 490,40 510,74" fill="#dc2626"/>
+  <rect x="320" y="92" width="260" height="52" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="355" y="102" width="32" height="32" fill="#2563eb"/>
+  <rect x="425" y="102" width="32" height="32" fill="#dc2626"/>
+  <rect x="320" y="152" width="260" height="52" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="370" cy="178" r="18" fill="#2563eb"/>
+  <circle cx="435" cy="178" r="18" fill="#dc2626"/>
+  <circle cx="495" cy="178" r="13" fill="#dc2626"/>
+</svg>

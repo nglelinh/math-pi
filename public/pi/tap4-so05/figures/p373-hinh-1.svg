@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140" width="380" height="140">
+  <rect width="380" height="140" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.6" fill="none">
+    <!-- Dashed horizontal line AB -->
+    <line x1="25" y1="68" x2="355" y2="68" stroke-dasharray="4,3" stroke-width="1.2"/>
+    <!-- Three semicircles: R1=75 (25..175, down), R2=50 (175..275, up), R3=58 (275..391 -> scale 25..155 R1=65, 155..245 R2=45, 245..355 R3=55) -->
+    <!-- Semicircle 1 (down, center 90, r=65): 25 to 155 -->
+    <path d="M 25 68 A 65 65 0 0 0 155 68" stroke-width="2"/>
+    <!-- Semicircle 2 (up, center 200, r=45): 155 to 245 -->
+    <path d="M 155 68 A 45 45 0 0 1 245 68" stroke-width="2"/>
+    <!-- Semicircle 3 (down, center 300, r=55): 245 to 355 -->
+    <path d="M 245 68 A 55 55 0 0 0 355 68" stroke-width="2"/>
+    <!-- Radius arrows -->
+    <line x1="90" y1="68" x2="128" y2="120" stroke-width="1.2"/>
+    <line x1="200" y1="68" x2="218" y2="27" stroke-width="1.2"/>
+    <line x1="300" y1="68" x2="332" y2="112" stroke-width="1.2"/>
+  </g>
+  <circle cx="25" cy="68" r="4.5" fill="#111111"/>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111111">
+    <text x="10" y="72">A</text>
+    <text x="95" y="106">R₁</text>
+    <text x="193" y="47">R₂</text>
+    <text x="303" y="102">R₃</text>
+  </g>
+</svg>

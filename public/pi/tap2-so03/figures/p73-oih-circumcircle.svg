@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340">
+  <rect width="460" height="340" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <polygon points="180,45 70,285 390,285"/>
+    <!-- Circumcircle arc / hint -->
+    <circle cx="210" cy="185" r="36" stroke="#2563eb" stroke-dasharray="5,4" stroke-width="1.5"/>
+    <!-- Lines from C(180,45) to H(190,175), I(205,212), O(230,190) -->
+    <line x1="180" y1="45" x2="190" y2="175"/>
+    <line x1="180" y1="45" x2="205" y2="212" stroke="#dc2626"/>
+    <line x1="180" y1="45" x2="230" y2="190"/>
+    <polygon points="190,175 205,212 230,190" stroke="#059669" stroke-width="1.6"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="180" cy="45" r="3.5"/><circle cx="70" cy="285" r="3.5"/><circle cx="390" cy="285" r="3.5"/>
+    <circle cx="190" cy="175" r="3.5"/><circle cx="205" cy="212" r="3.5"/><circle cx="230" cy="190" r="3.5"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">
+    <text x="180" y="34" text-anchor="middle">C</text>
+    <text x="55" y="295">A</text><text x="398" y="295">B</text>
+    <text x="172" y="175">H</text><text x="200" y="230">I</text><text x="240" y="194">O</text>
+  </g>
+</svg>

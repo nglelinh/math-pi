@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200">
+  <rect width="420" height="200" fill="#ffffff"/>
+  <style>
+    .face { fill: #ffffff; stroke: #dc2626; stroke-width: 1.6; }
+    .num { font: bold 11px sans-serif; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .hand { stroke: #dc2626; stroke-width: 2.4; stroke-linecap: round; }
+    .ray { stroke: #0f172a; stroke-width: 1.1; }
+    .cap { font: italic 12px serif; fill: #334155; text-anchor: middle; }
+  </style>
+  <!-- Clock 1: Hình 19 (1 giờ / 2 giờ? Actually hour hand points to 2 -> 2 giờ) -->
+  <!-- Wait: on p-59, Hình 19 points to 2 (with ray labeled 1? No, it points to 2!) and Hình 20 points between 7 and 8 (7 giờ 30 phút) -->
+  <circle cx="105" cy="95" r="65" class="face"/>
+  <text x="105" y="42" class="num">12</text>
+  <text x="131" y="49" class="num">1</text>
+  <text x="150" y="68" class="num">2</text>
+  <text x="157" y="95" class="num">3</text>
+  <text x="150" y="122" class="num">4</text>
+  <text x="131" y="141" class="num">5</text>
+  <text x="105" y="148" class="num">6</text>
+  <text x="79" y="141" class="num">7</text>
+  <text x="60" y="122" class="num">8</text>
+  <text x="53" y="95" class="num">9</text>
+  <text x="60" y="68" class="num">10</text>
+  <text x="79" y="49" class="num">11</text>
+  <line x1="105" y1="95" x2="145" y2="71" class="hand"/>
+  <line x1="145" y1="71" x2="178" y2="51" class="ray"/>
+  <circle cx="105" cy="95" r="3" fill="#eab308"/>
+  <text x="105" y="182" class="cap">Hình 19 (hướng 2 giờ)</text>
+
+  <!-- Clock 2: Hình 20 (hướng 7 giờ 30 phút) -->
+  <circle cx="315" cy="95" r="65" class="face"/>
+  <text x="315" y="42" class="num">12</text>
+  <text x="341" y="49" class="num">1</text>
+  <text x="360" y="68" class="num">2</text>
+  <text x="367" y="95" class="num">3</text>
+  <text x="360" y="122" class="num">4</text>
+  <text x="341" y="141" class="num">5</text>
+  <text x="315" y="148" class="num">6</text>
+  <text x="289" y="141" class="num">7</text>
+  <text x="270" y="122" class="num">8</text>
+  <text x="263" y="95" class="num">9</text>
+  <text x="270" y="68" class="num">10</text>
+  <text x="289" y="49" class="num">11</text>
+  <line x1="315" y1="95" x2="282" y2="128" class="hand"/>
+  <line x1="282" y1="128" x2="255" y2="155" class="ray"/>
+  <circle cx="315" cy="95" r="3" fill="#eab308"/>
+  <text x="315" y="182" class="cap">Hình 20 (hướng 7 giờ 30 phút)</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="320" height="220" fill="#ffffff"/>
+  <g stroke="#222" stroke-width="2" fill="none">
+    <!-- top to center (2 bridges) -->
+    <path d="M 135 35 Q 95 72 135 110"/>
+    <path d="M 135 35 Q 175 72 135 110"/>
+    <!-- bottom to center (2 bridges) -->
+    <path d="M 135 110 Q 95 148 135 185"/>
+    <path d="M 135 110 Q 175 148 135 185"/>
+    <!-- center to right -->
+    <line x1="135" y1="110" x2="270" y2="110"/>
+    <!-- top to right -->
+    <path d="M 135 35 Q 225 45 270 110"/>
+    <!-- bottom to right -->
+    <path d="M 135 185 Q 225 175 270 110"/>
+  </g>
+  <g fill="#6b7280" stroke="#111" stroke-width="1.5">
+    <circle cx="135" cy="35" r="8"/>
+    <circle cx="135" cy="110" r="8"/>
+    <circle cx="135" cy="185" r="8"/>
+    <circle cx="270" cy="110" r="8"/>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 340" width="380" height="340">
+  <rect width="380" height="340" fill="#ffffff"/>
+  <defs>
+    <radialGradient id="redBall" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="60%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </radialGradient>
+    <radialGradient id="greenBall" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#d9f99d"/>
+      <stop offset="60%" stop-color="#65a30d"/>
+      <stop offset="100%" stop-color="#365314"/>
+    </radialGradient>
+  </defs>
+  <!-- Top left: 1+2+3+4+5+6 (n=6) red balls -->
+  <g transform="translate(55, 25)">
+    <!-- row r (0..5): r+1 balls -->
+    <circle cx="0" cy="0" r="8" fill="url(#redBall)"/>
+    <circle cx="0" cy="20" r="8" fill="url(#redBall)"/><circle cx="20" cy="20" r="8" fill="url(#redBall)"/>
+    <circle cx="0" cy="40" r="8" fill="url(#redBall)"/><circle cx="20" cy="40" r="8" fill="url(#redBall)"/><circle cx="40" cy="40" r="8" fill="url(#redBall)"/>
+    <circle cx="0" cy="60" r="8" fill="url(#redBall)"/><circle cx="20" cy="60" r="8" fill="url(#redBall)"/><circle cx="40" cy="60" r="8" fill="url(#redBall)"/><circle cx="60" cy="60" r="8" fill="url(#redBall)"/>
+    <circle cx="0" cy="80" r="8" fill="url(#redBall)"/><circle cx="20" cy="80" r="8" fill="url(#redBall)"/><circle cx="40" cy="80" r="8" fill="url(#redBall)"/><circle cx="60" cy="80" r="8" fill="url(#redBall)"/><circle cx="80" cy="80" r="8" fill="url(#redBall)"/>
+    <circle cx="0" cy="100" r="8" fill="url(#redBall)"/><circle cx="20" cy="100" r="8" fill="url(#redBall)"/><circle cx="40" cy="100" r="8" fill="url(#redBall)"/><circle cx="60" cy="100" r="8" fill="url(#redBall)"/><circle cx="80" cy="100" r="8" fill="url(#redBall)"/><circle cx="100" cy="100" r="8" fill="url(#redBall)"/>
+  </g>
+  <!-- Plus -->
+  <text x="190" y="82" text-anchor="middle" font-family="serif" font-size="22" fill="#1e293b">+</text>
+  <!-- Top right: 6+5+4+3+2+1 green balls -->
+  <g transform="translate(220, 25)">
+    <circle cx="0" cy="0" r="8" fill="url(#greenBall)"/><circle cx="20" cy="0" r="8" fill="url(#greenBall)"/><circle cx="40" cy="0" r="8" fill="url(#greenBall)"/><circle cx="60" cy="0" r="8" fill="url(#greenBall)"/><circle cx="80" cy="0" r="8" fill="url(#greenBall)"/><circle cx="100" cy="0" r="8" fill="url(#greenBall)"/>
+    <circle cx="20" cy="20" r="8" fill="url(#greenBall)"/><circle cx="40" cy="20" r="8" fill="url(#greenBall)"/><circle cx="60" cy="20" r="8" fill="url(#greenBall)"/><circle cx="80" cy="20" r="8" fill="url(#greenBall)"/><circle cx="100" cy="20" r="8" fill="url(#greenBall)"/>
+    <circle cx="40" cy="40" r="8" fill="url(#greenBall)"/><circle cx="60" cy="40" r="8" fill="url(#greenBall)"/><circle cx="80" cy="40" r="8" fill="url(#greenBall)"/><circle cx="100" cy="40" r="8" fill="url(#greenBall)"/>
+    <circle cx="60" cy="60" r="8" fill="url(#greenBall)"/><circle cx="80" cy="60" r="8" fill="url(#greenBall)"/><circle cx="100" cy="60" r="8" fill="url(#greenBall)"/>
+    <circle cx="80" cy="80" r="8" fill="url(#greenBall)"/><circle cx="100" cy="80" r="8" fill="url(#greenBall)"/>
+    <circle cx="100" cy="100" r="8" fill="url(#greenBall)"/>
+  </g>
+  <!-- Down arrow -->
+  <text x="190" y="155" text-anchor="middle" font-family="serif" font-size="22" fill="#1e293b">↓</text>
+  <!-- Bottom left: 6x6 square (diagonal and below red, above green) -->
+  <g transform="translate(55, 175)">
+    <!-- col 0..5, row 0..5: if row <= col? Wait: red has n=6 on bottom row, green has n=6 on top row.
+         In 6x6 square: green on top-right (col >= row), red on bottom-left (row > col), PLUS diagonal of 6 red balls on the right! -->
+    <circle cx="0" cy="0" r="8" fill="url(#greenBall)"/><circle cx="20" cy="0" r="8" fill="url(#greenBall)"/><circle cx="40" cy="0" r="8" fill="url(#greenBall)"/><circle cx="60" cy="0" r="8" fill="url(#greenBall)"/><circle cx="80" cy="0" r="8" fill="url(#greenBall)"/><circle cx="100" cy="0" r="8" fill="url(#greenBall)"/>
+    <circle cx="0" cy="20" r="8" fill="url(#redBall)"/><circle cx="20" cy="20" r="8" fill="url(#greenBall)"/><circle cx="40" cy="20" r="8" fill="url(#greenBall)"/><circle cx="60" cy="20" r="8" fill="url(#greenBall)"/><circle cx="80" cy="20" r="8" fill="url(#greenBall)"/><circle cx="100" cy="20" r="8" fill="url(#greenBall)"/>
+    <circle cx="0" cy="40" r="8" fill="url(#redBall)"/><circle cx="20" cy="40" r="8" fill="url(#redBall)"/><circle cx="40" cy="40" r="8" fill="url(#greenBall)"/><circle cx="60" cy="40" r="8" fill="url(#greenBall)"/><circle cx="80" cy="40" r="8" fill="url(#greenBall)"/><circle cx="100" cy="40" r="8" fill="url(#greenBall)"/>
+    <circle cx="0" cy="60" r="8" fill="url(#redBall)"/><circle cx="20" cy="60" r="8" fill="url(#redBall)"/><circle cx="40" cy="60" r="8" fill="url(#redBall)"/><circle cx="60" cy="60" r="8" fill="url(#greenBall)"/><circle cx="80" cy="60" r="8" fill="url(#greenBall)"/><circle cx="100" cy="60" r="8" fill="url(#greenBall)"/>
+    <circle cx="0" cy="80" r="8" fill="url(#redBall)"/><circle cx="20" cy="80" r="8" fill="url(#redBall)"/><circle cx="40" cy="80" r="8" fill="url(#redBall)"/><circle cx="60" cy="80" r="8" fill="url(#redBall)"/><circle cx="80" cy="80" r="8" fill="url(#greenBall)"/><circle cx="100" cy="80" r="8" fill="url(#greenBall)"/>
+    <circle cx="0" cy="100" r="8" fill="url(#redBall)"/><circle cx="20" cy="100" r="8" fill="url(#redBall)"/><circle cx="40" cy="100" r="8" fill="url(#redBall)"/><circle cx="60" cy="100" r="8" fill="url(#redBall)"/><circle cx="80" cy="100" r="8" fill="url(#redBall)"/><circle cx="100" cy="100" r="8" fill="url(#greenBall)"/>
+  </g>
+  <!-- Plus -->
+  <text x="190" y="232" text-anchor="middle" font-family="serif" font-size="22" fill="#1e293b">+</text>
+  <!-- Bottom right: diagonal of 6 red balls -->
+  <g transform="translate(220, 175)">
+    <circle cx="0" cy="0" r="8" fill="url(#redBall)"/>
+    <circle cx="20" cy="20" r="8" fill="url(#redBall)"/>
+    <circle cx="40" cy="40" r="8" fill="url(#redBall)"/>
+    <circle cx="60" cy="60" r="8" fill="url(#redBall)"/>
+    <circle cx="80" cy="80" r="8" fill="url(#redBall)"/>
+    <circle cx="100" cy="100" r="8" fill="url(#redBall)"/>
+  </g>
+  <!-- Boxed formula -->
+  <rect x="70" y="302" width="240" height="30" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="190" y="322" text-anchor="middle" font-family="serif" font-size="16" fill="#1e293b">1 + 2 + 3 + ⋯ + n = ½ (n² + n)</text>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 294" width="360" height="294">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #111827; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .italic { font-style: italic; }
+    .bold { font-weight: bold; }
+  </style>
+
+  <!-- n0 rows of 1 cell -->
+  <rect x="85" y="20" width="24" height="54" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <line x1="85" y1="38" x2="109" y2="38" stroke="#111827" stroke-width="1"/>
+  <line x1="85" y1="56" x2="109" y2="56" stroke="#111827" stroke-width="1"/>
+  <text x="97" y="51" font-size="12" text-anchor="middle">⋮</text>
+  <text x="72" y="50" font-size="12" text-anchor="end" class="italic">n₀ hàng</text>
+  <!-- n1 rows of p cells -->
+  <rect x="85" y="74" width="76" height="54" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <line x1="85" y1="92" x2="161" y2="92" stroke="#111827" stroke-width="1"/>
+  <line x1="85" y1="110" x2="161" y2="110" stroke="#111827" stroke-width="1"/>
+  <line x1="109" y1="74" x2="109" y2="128" stroke="#111827" stroke-width="1"/>
+  <line x1="137" y1="74" x2="137" y2="128" stroke="#111827" stroke-width="1"/>
+  <text x="123" y="88" font-size="11" text-anchor="middle">…</text>
+  <text x="170" y="92" font-size="12" class="italic">← p ô</text>
+  <text x="72" y="104" font-size="12" text-anchor="end" class="italic">n₁ hàng</text>
+  <!-- n2 rows of p^2 cells -->
+  <rect x="85" y="128" width="128" height="54" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <line x1="85" y1="146" x2="213" y2="146" stroke="#111827" stroke-width="1"/>
+  <line x1="85" y1="164" x2="213" y2="164" stroke="#111827" stroke-width="1"/>
+  <line x1="109" y1="128" x2="109" y2="182" stroke="#111827" stroke-width="1"/>
+  <line x1="189" y1="128" x2="189" y2="182" stroke="#111827" stroke-width="1"/>
+  <text x="149" y="142" font-size="11" text-anchor="middle">…</text>
+  <text x="222" y="146" font-size="12" class="italic">← p² ô</text>
+  <text x="72" y="158" font-size="12" text-anchor="end" class="italic">n₂ hàng</text>
+  <!-- dots -->
+  <rect x="85" y="182" width="160" height="24" fill="none" stroke="#111827" stroke-width="1.2"/>
+  <text x="165" y="198" font-size="12" text-anchor="middle">⋮</text>
+  <!-- nk rows of p^k cells -->
+  <rect x="85" y="206" width="210" height="54" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <line x1="85" y1="224" x2="295" y2="224" stroke="#111827" stroke-width="1"/>
+  <line x1="85" y1="242" x2="295" y2="242" stroke="#111827" stroke-width="1"/>
+  <line x1="109" y1="206" x2="109" y2="260" stroke="#111827" stroke-width="1"/>
+  <line x1="271" y1="206" x2="271" y2="260" stroke="#111827" stroke-width="1"/>
+  <text x="190" y="220" font-size="11" text-anchor="middle">…</text>
+  <text x="304" y="224" font-size="12" class="italic">← pᵏ ô</text>
+  <text x="72" y="236" font-size="12" text-anchor="end" class="italic">nₖ hàng</text>
+  <text x="180" y="282" font-size="13" text-anchor="middle" class="italic">Hình 2.</text>
+
+</svg>

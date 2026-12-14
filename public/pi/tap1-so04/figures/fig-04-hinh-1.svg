@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160" width="340" height="160">
+  <!-- Triangle ABC: A=(120, 28), H=(120, 128), B=(30, 128), C=(293, 128) -->
+  <!-- Check angles: AH=100. Angle B = 45 -> BH = 100 -> B=(20,128). Angle C = 30 -> HC = 100*sqrt(3) = 173.2 -> C=(293.2,128). -->
+  <!-- Wait: Angle A = 45+60 = 105 deg! Exact! -->
+  <!-- Let's scale to fit 340x160 nicely: H=(125, 130), AH=90 -> A=(125, 40), B=(35, 130), C=(281, 130) (90*1.732=155.9 -> 125+156=281) -->
+  <polygon points="125,40 35,130 281,130" fill="none" stroke="#111" stroke-width="1.8"/>
+  <!-- AH perpendicular to BC -->
+  <line x1="125" y1="40" x2="125" y2="130" stroke="#111" stroke-width="1.3"/>
+  <polyline points="125,120 115,120 115,130" fill="none" stroke="#111" stroke-width="1.2"/>
+  <!-- M midpoint of AC: ((125+281)/2, (40+130)/2) = (203, 85) -->
+  <!-- HM -->
+  <line x1="125" y1="130" x2="203" y2="85" stroke="#2d6a4f" stroke-width="1.3"/>
+  <!-- Median BM -->
+  <line x1="35" y1="130" x2="203" y2="85" stroke="#111" stroke-width="1.4"/>
+  <!-- Angle bisector CD: C=(281,130), C=30 deg -> bisector angle 15 deg from CB.
+       Line from C with slope tan(15 deg) = 0.268 going up-left: y - 130 = -0.268*(281 - x) -> y = 130 - 0.268*(281-x).
+       AB is x - 35 = 130 - y -> y = 165 - x.
+       165 - x = 130 - 75.3 + 0.268x -> 1.268x = 110.3 -> x = 87.0, y = 78.0. So D=(87, 78). -->
+  <line x1="281" y1="130" x2="87" y2="78" stroke="#111" stroke-width="1.4"/>
+  <!-- Intersection I of BM and CD:
+       BM: y - 130 = (-45/168)*(x - 35) = -0.2678*(x-35) -> y = 130 - 0.2678x + 9.37 = 139.37 - 0.2678x
+       CD: y = 54.7 + 0.268x -> 0.5358x = 84.67 -> x = 158, y = 97 -->
+  <!-- Labels -->
+  <text x="125" y="30" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">A</text>
+  <text x="24" y="138" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">B</text>
+  <text x="292" y="138" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">C</text>
+  <text x="125" y="148" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">H</text>
+  <text x="76" y="76" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">D</text>
+  <text x="210" y="79" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">M</text>
+  <text x="158" y="88" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">I</text>
+  <!-- Angle numbers -->
+  <text x="131" y="57" font-family="serif" font-size="11" fill="#111">1</text>
+  <text x="116" y="57" font-family="serif" font-size="11" fill="#111">2</text>
+  <text x="68" y="126" font-family="serif" font-size="11" fill="#111">1</text>
+  <text x="240" y="126" font-family="serif" font-size="11" fill="#111">1</text>
+</svg>

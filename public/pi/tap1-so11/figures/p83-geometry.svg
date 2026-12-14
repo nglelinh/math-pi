@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" width="420" height="320">
+  <rect width="420" height="320" fill="#fafafa" rx="8"/>
+  <!-- Circumcircle of ABC -->
+  <circle cx="220" cy="175" r="105" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Circle (A, AI) -->
+  <circle cx="170" cy="83" r="95" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <!-- Triangle ABC -->
+  <polygon points="170,83 128,225 320,206" fill="none" stroke="#0f172a" stroke-width="1.7"/>
+  <!-- MN line -->
+  <line x1="100" y1="184" x2="275" y2="96" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- AI, BI, CI -->
+  <line x1="170" y1="83" x2="195" y2="176" stroke="#16a34a" stroke-width="1.3"/>
+  <line x1="128" y1="225" x2="195" y2="176" stroke="#16a34a" stroke-width="1.3"/>
+  <line x1="128" y1="225" x2="262" y2="103" stroke="#64748b" stroke-width="1.1"/>
+  <!-- Labels -->
+  <circle cx="170" cy="83" r="3" fill="#0f172a"/><text x="165" y="74" font-family="serif" font-style="italic" font-size="14">A</text>
+  <circle cx="128" cy="225" r="3" fill="#0f172a"/><text x="112" y="234" font-family="serif" font-style="italic" font-size="14">B</text>
+  <circle cx="320" cy="206" r="3" fill="#0f172a"/><text x="326" y="212" font-family="serif" font-style="italic" font-size="14">C</text>
+  <circle cx="195" cy="176" r="3" fill="#16a34a"/><text x="199" y="191" font-family="serif" font-style="italic" font-size="14">I</text>
+  <circle cx="116" cy="176" r="3" fill="#dc2626"/><text x="100" y="176" font-family="serif" font-style="italic" font-size="14">M</text>
+  <circle cx="262" cy="103" r="3" fill="#dc2626"/><text x="267" y="96" font-family="serif" font-style="italic" font-size="14">N</text>
+  <circle cx="150" cy="158" r="3" fill="#dc2626"/><text x="155" y="168" font-family="serif" font-style="italic" font-size="14">L</text>
+  <circle cx="222" cy="123" r="3" fill="#dc2626"/><text x="220" y="138" font-family="serif" font-style="italic" font-size="14">K</text>
+  <text x="210" y="304" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hình minh họa bài toán P83 (BLKC nội tiếp và ngoại tiếp)</text>
+</svg>

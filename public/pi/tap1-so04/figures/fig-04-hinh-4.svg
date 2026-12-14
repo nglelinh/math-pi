@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" width="220" height="260">
+  <!-- Right isosceles ABC at A: A=(50, 195), B=(50, 45), C=(200, 195), side=150 -->
+  <!-- D on AB, E on AC with AE = BD = 50 -> D=(50, 95), E=(100, 195) -->
+  <!-- I on ray AB extended past A: AI = AE = 50 -> I=(50, 245) -->
+  <!-- AK perp DE: DE goes from (50,95) to (100,195), slope=2. AK has slope -0.5: y - 195 = -0.5*(x - 50) -> y = 220 - 0.5x.
+       BC: y = x - 5 + 45? BC goes from (50,45) to (200,195), y = x - 5.
+       Intersection K: x - 5 = 220 - 0.5x -> 1.5x = 225 -> x = 150, y = 145 -> K=(150, 145) -->
+  <polygon points="50,45 50,195 200,195" fill="none" stroke="#111" stroke-width="1.8"/>
+  <line x1="50" y1="195" x2="50" y2="245" stroke="#2d6a4f" stroke-width="1.5"/>
+  <line x1="50" y1="95" x2="100" y2="195" stroke="#111" stroke-width="1.5"/>
+  <line x1="50" y1="195" x2="150" y2="145" stroke="#111" stroke-width="1.4"/>
+  <line x1="50" y1="245" x2="100" y2="195" stroke="#2d6a4f" stroke-width="1.4"/>
+  <!-- Right angles at A and on DE -->
+  <polyline points="50,186 59,186 59,195" fill="none" stroke="#111" stroke-width="1.1"/>
+  <!-- Foot on DE: intersection of y=220-0.5x and y=2x-5 -> 2.5x=225 -> x=90, y=175 -->
+  <polyline points="86,168 93,164 97,172" fill="none" stroke="#111" stroke-width="1.1"/>
+  <!-- Labels -->
+  <text x="38" y="198" font-family="serif" font-style="italic" font-size="14" fill="#111">A</text>
+  <text x="50" y="34" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">B</text>
+  <text x="208" y="200" font-family="serif" font-style="italic" font-size="14" fill="#111">C</text>
+  <text x="36" y="98" font-family="serif" font-style="italic" font-size="14" fill="#111">D</text>
+  <text x="100" y="212" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#111">E</text>
+  <text x="36" y="250" font-family="serif" font-style="italic" font-size="14" fill="#111">I</text>
+  <text x="157" y="142" font-family="serif" font-style="italic" font-size="14" fill="#111">K</text>
+  <text x="53" y="114" font-family="serif" font-size="11" fill="#111">1</text>
+  <text x="64" y="192" font-family="serif" font-size="11" fill="#111">1</text>
+  <text x="53" y="182" font-family="serif" font-size="11" fill="#111">2</text>
+</svg>

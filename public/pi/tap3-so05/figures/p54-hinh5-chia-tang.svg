@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240">
+  <rect width="340" height="240" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#111"/>
+    </marker>
+  </defs>
+  <line x1="177.2" y1="158.6" x2="138.4" y2="124.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="216.1" y1="192.8" x2="177.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="91.2" y1="158.6" x2="177.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="91.2" y1="158.6" x2="138.4" y2="124.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="192.8" x2="216.1" y2="192.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="192.8" x2="177.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="192.8" x2="91.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="43.9" y1="192.8" x2="130.0" y2="192.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="43.9" y1="192.8" x2="91.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.2" y1="85.1" x2="91.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.2" y1="85.1" x2="177.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.2" y1="85.1" x2="138.4" y2="124.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="119.2" x2="130.0" y2="192.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="119.2" x2="216.1" y2="192.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="119.2" x2="177.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="119.2" x2="134.2" y2="85.1" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="119.2" x2="43.9" y2="192.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="119.2" x2="130.0" y2="192.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="119.2" x2="91.2" y2="158.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="119.2" x2="173.1" y2="119.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="119.2" x2="134.2" y2="85.1" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="45.8" x2="87.0" y2="119.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="45.8" x2="173.1" y2="119.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="45.8" x2="134.2" y2="85.1" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="138.4" cy="124.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="177.2" cy="158.6" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="216.1" cy="192.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="91.2" cy="158.6" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="130.0" cy="192.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="43.9" cy="192.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="134.2" cy="85.1" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="173.1" cy="119.2" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="87.0" cy="119.2" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="130.0" cy="45.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="130.0" cy="45.8" r="9" fill="#fb8c00" stroke="#111" stroke-width="1.5"/>
+  <line x1="230" y1="45" x2="142.0" y2="45.8" stroke="#111" stroke-width="2" marker-end="url(#arr-5)"/>
+  <text x="236" y="50" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">Tầng 3</text>
+  <line x1="245" y1="100" x2="188.1" y2="119.2" stroke="#111" stroke-width="2" marker-end="url(#arr-5)"/>
+  <text x="251" y="105" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">Tầng 2</text>
+  <line x1="255" y1="150" x2="192.2" y2="158.6" stroke="#111" stroke-width="2" marker-end="url(#arr-5)"/>
+  <text x="261" y="155" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">Tầng 1</text>
+  <text x="170" y="225" font-family="serif" font-size="14" font-style="italic" fill="#111" text-anchor="middle">Hình 5</text>
+</svg>

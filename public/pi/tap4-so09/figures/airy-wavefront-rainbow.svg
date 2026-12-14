@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <rect width="380" height="280" fill="#ffffff"/>
+  <!-- Axes -->
+  <line x1="210" y1="245" x2="210" y2="25" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="45" y1="140" x2="340" y2="140" stroke="#94a3b8" stroke-width="1.2"/>
+  <!-- Caustic ray & angle theta ray -->
+  <line x1="210" y1="140" x2="50" y2="140" stroke="#dc2626" stroke-width="2"/>
+  <line x1="210" y1="140" x2="55" y2="95" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="175" y1="82" x2="55" y2="47" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Wavefront y = -cx^3 -->
+  <path d="M 275.0,235.0 L 270.2,232.6 L 265.7,230.2 L 261.4,227.9 L 257.4,225.5 L 253.5,223.1 L 249.9,220.8 L 246.5,218.4 L 243.3,216.0 L 240.3,213.6 L 237.4,211.2 L 234.8,208.9 L 232.3,206.5 L 230.0,204.1 L 227.9,201.8 L 225.9,199.4 L 224.0,197.0 L 222.4,194.6 L 220.8,192.2 L 219.4,189.9 L 218.1,187.5 L 217.0,185.1 L 215.9,182.8 L 215.0,180.4 L 214.2,178.0 L 213.4,175.6 L 212.8,173.2 L 212.2,170.9 L 211.8,168.5 L 211.4,166.1 L 211.0,163.8 L 210.7,161.4 L 210.5,159.0 L 210.3,156.6 L 210.2,154.2 L 210.1,151.9 L 210.1,149.5 L 210.0,147.1 L 210.0,144.8 L 210.0,142.4 L 210.0,140.0 L 210.0,137.6 L 210.0,135.2 L 210.0,132.9 L 209.9,130.5 L 209.9,128.1 L 209.8,125.8 L 209.7,123.4 L 209.5,121.0 L 209.3,118.6 L 209.0,116.2 L 208.6,113.9 L 208.2,111.5 L 207.8,109.1 L 207.2,106.8 L 206.6,104.4 L 205.8,102.0 L 205.0,99.6 L 204.1,97.2 L 203.0,94.9 L 201.9,92.5 L 200.6,90.1 L 199.2,87.8 L 197.6,85.4 L 196.0,83.0 L 194.1,80.6 L 192.1,78.2 L 190.0,75.9 L 187.7,73.5 L 185.2,71.1 L 182.6,68.8 L 179.7,66.4 L 176.7,64.0 L 173.5,61.6 L 170.1,59.2 L 166.5,56.9 L 162.6,54.5 L 158.6,52.1 L 154.3,49.8 L 149.8,47.4 L 145.0,45.0" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="210" cy="140" r="3.5" fill="#0f172a"/>
+  <circle cx="175" cy="82" r="3.5" fill="#0f766e"/>
+  <text x="165" y="133" font-family="serif" font-style="italic" font-size="14" fill="#0284c7">θ</text>
+  <text x="218" y="155" font-family="serif" font-size="13" fill="#0f172a">(0, 0)</text>
+  <text x="183" y="80" font-family="serif" font-size="13" fill="#0f766e">(x, y)</text>
+  <text x="245" y="218" font-family="serif" font-style="italic" font-size="14" fill="#0f766e">y = −cx³ (c &gt; 0)</text>
+  <text x="65" y="157" font-family="sans-serif" font-size="12" fill="#dc2626">Tia tụ quang</text>
+  <text x="190" y="266" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#475569">Mặt sóng hiệu dụng của Airy và góc lệch θ</text>
+</svg>

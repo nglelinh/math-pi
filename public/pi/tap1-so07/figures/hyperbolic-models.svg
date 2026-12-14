@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <rect width="720" height="320" fill="#fafafa" rx="8"/>
+  <defs>
+    <clipPath id="diskClip">
+      <circle cx="540" cy="150" r="105"/>
+    </clipPath>
+    <clipPath id="uhpClip">
+      <rect x="40" y="45" width="300" height="210"/>
+    </clipPath>
+  </defs>
+  <!-- Model A: Upper Half Plane -->
+  <rect x="40" y="45" width="300" height="210" fill="#f3e8ff" stroke="#a855f7" stroke-width="1.2"/>
+  <g clip-path="url(#uhpClip)">
+    <!-- Vertical geodesics -->
+    <line x1="190" y1="255" x2="190" y2="45" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="120" y1="255" x2="120" y2="45" stroke="#6b21a8" stroke-width="1.2"/>
+    <!-- Semicircle geodesics orthogonal to real axis y=255 -->
+    <circle cx="190" cy="255" r="95" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="145" cy="255" r="105" fill="none" stroke="#6b21a8" stroke-width="1.2"/>
+    <circle cx="235" cy="255" r="105" fill="none" stroke="#6b21a8" stroke-width="1.2"/>
+    <path d="M 168 163 A 25 25 0 0 0 190 185" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+  </g>
+  <line x1="30" y1="255" x2="350" y2="255" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="190" cy="160" r="4.5" fill="#dc2626"/>
+  <text x="198" y="154" font-family="serif" font-style="italic" font-size="16" fill="#0f172a">i</text>
+  <text x="172" y="182" font-family="serif" font-style="italic" font-size="14" fill="#dc2626">π</text>
+  <text x="275" y="272" font-family="sans-serif" font-size="12" fill="#334155">Trục thực</text>
+  <text x="190" y="28" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#1e293b">Mô hình A: Nửa mặt phẳng trên</text>
+
+  <!-- Model B: Poincare Disk -->
+  <circle cx="540" cy="150" r="105" fill="#f3e8ff" stroke="#0f172a" stroke-width="2"/>
+  <g clip-path="url(#diskClip)">
+    <!-- Diameters -->
+    <line x1="540" y1="35" x2="540" y2="265" stroke="#1e293b" stroke-width="1.4"/>
+    <line x1="425" y1="150" x2="655" y2="150" stroke="#1e293b" stroke-width="1.4"/>
+    <line x1="485" y1="55" x2="595" y2="245" stroke="#6b21a8" stroke-width="1.2"/>
+    <!-- Orthogonal circular arcs -->
+    <circle cx="435" cy="150" r="74" fill="none" stroke="#6b21a8" stroke-width="1.3"/>
+    <circle cx="620" cy="230" r="82" fill="none" stroke="#6b21a8" stroke-width="1.3"/>
+  </g>
+  <text x="546" y="40" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">i</text>
+  <text x="650" y="155" font-family="sans-serif" font-size="14" fill="#0f172a">1</text>
+  <text x="540" y="28" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#1e293b">Mô hình B: Đĩa Poincaré (x² + y² &lt; 1)</text>
+  <text x="360" y="302" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hình 5: Hai biểu diễn bảo toàn góc của mặt hyperbolic</text>
+</svg>

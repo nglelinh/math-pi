@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140">
+  <rect width="280" height="140" fill="#ffffff"/>
+  <circle cx="75" cy="60" r="42" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="75" cy="60" r="22" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="75" cy="60" r="1.8" fill="#1e293b"/>
+  <circle cx="205" cy="60" r="42" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="205" cy="60" r="22" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="205" cy="60" r="1.8" fill="#1e293b"/>
+  <line x1="20" y1="82" x2="260" y2="82" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="20" y1="102" x2="260" y2="102" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="71" y="79" font-family="serif" font-size="12" font-style="italic">C</text>
+  <text x="201" y="79" font-family="serif" font-size="12" font-style="italic">D</text>
+  <text x="71" y="114" font-family="serif" font-size="12" font-style="italic">A</text>
+  <text x="201" y="114" font-family="serif" font-size="12" font-style="italic">B</text>
+  <text x="140" y="132" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">Hình 7</text>
+</svg>

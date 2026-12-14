@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <rect width="360" height="300" fill="#ffffff"/>
+  <!-- Triangle ABC -->
+  <polygon points="170,35 55,245 305,245" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <!-- N=(200,175), M=(140,145) -->
+  <!-- NA=(170-200, 35-175)=(-30,-140), NB=(-145,70), NC=(105,70) -->
+  <!-- D on BC: y=245 -> from M(140,145) + t*(-30,-140) => t=-100/140 -> x=140 + 30*100/140 = 161.4 -->
+  <!-- E on CA: param, approx (238, 140); F on AB: approx (115, 136) -->
+  <polygon points="161,245 238,140 115,136" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+  <line x1="140" y1="145" x2="161" y2="245" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="140" y1="145" x2="238" y2="140" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="140" y1="145" x2="115" y2="136" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="200" y1="175" x2="170" y2="35" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="200" y1="175" x2="55" y2="245" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="200" y1="175" x2="305" y2="245" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <g fill="#0f172a">
+    <circle cx="170" cy="35" r="3.5"/><circle cx="55" cy="245" r="3.5"/><circle cx="305" cy="245" r="3.5"/>
+    <circle cx="140" cy="145" r="4" fill="#dc2626"/><circle cx="200" cy="175" r="4" fill="#0f766e"/>
+    <circle cx="161" cy="245" r="3.5" fill="#0284c7"/><circle cx="238" cy="140" r="3.5" fill="#0284c7"/><circle cx="115" cy="136" r="3.5" fill="#0284c7"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="166" y="25">A</text><text x="38" y="255">B</text><text x="312" y="255">C</text>
+    <text x="157" y="263" fill="#0284c7">D</text><text x="245" y="140" fill="#0284c7">E</text><text x="98" y="136" fill="#0284c7">F</text>
+    <text x="128" y="162" fill="#dc2626">M</text><text x="206" y="182" fill="#0f766e">N</text>
+  </g>
+  <text x="180" y="286" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#475569">Bài toán 3: S(DEF) ≤ ¼ S(ABC) với MD∥NA, ME∥NB, MF∥NC</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280">
+<rect width="280" height="280" fill="#fff"/>
+<rect x="30" y="20" width="224" height="224" fill="none" stroke="#222" stroke-width="1.5"/>
+<rect x="58" y="20" width="28" height="28" fill="#d1d5db"/>
+<rect x="114" y="20" width="28" height="28" fill="#d1d5db"/>
+<rect x="170" y="20" width="28" height="28" fill="#d1d5db"/>
+<rect x="226" y="20" width="28" height="28" fill="#d1d5db"/>
+<rect x="30" y="48" width="28" height="28" fill="#d1d5db"/>
+<rect x="86" y="48" width="28" height="28" fill="#d1d5db"/>
+<rect x="142" y="48" width="28" height="28" fill="#d1d5db"/>
+<rect x="198" y="48" width="28" height="28" fill="#d1d5db"/>
+<rect x="58" y="76" width="28" height="28" fill="#d1d5db"/>
+<rect x="114" y="76" width="28" height="28" fill="#d1d5db"/>
+<rect x="170" y="76" width="28" height="28" fill="#d1d5db"/>
+<rect x="226" y="76" width="28" height="28" fill="#d1d5db"/>
+<rect x="30" y="104" width="28" height="28" fill="#d1d5db"/>
+<rect x="86" y="104" width="28" height="28" fill="#d1d5db"/>
+<rect x="142" y="104" width="28" height="28" fill="#d1d5db"/>
+<rect x="198" y="104" width="28" height="28" fill="#d1d5db"/>
+<rect x="58" y="132" width="28" height="28" fill="#d1d5db"/>
+<rect x="114" y="132" width="28" height="28" fill="#d1d5db"/>
+<rect x="170" y="132" width="28" height="28" fill="#d1d5db"/>
+<rect x="226" y="132" width="28" height="28" fill="#d1d5db"/>
+<rect x="30" y="160" width="28" height="28" fill="#d1d5db"/>
+<rect x="86" y="160" width="28" height="28" fill="#d1d5db"/>
+<rect x="142" y="160" width="28" height="28" fill="#d1d5db"/>
+<rect x="198" y="160" width="28" height="28" fill="#d1d5db"/>
+<rect x="58" y="188" width="28" height="28" fill="#d1d5db"/>
+<rect x="114" y="188" width="28" height="28" fill="#d1d5db"/>
+<rect x="170" y="188" width="28" height="28" fill="#d1d5db"/>
+<rect x="226" y="188" width="28" height="28" fill="#d1d5db"/>
+<rect x="30" y="216" width="28" height="28" fill="#d1d5db"/>
+<rect x="86" y="216" width="28" height="28" fill="#d1d5db"/>
+<rect x="142" y="216" width="28" height="28" fill="#d1d5db"/>
+<rect x="198" y="216" width="28" height="28" fill="#d1d5db"/>
+<text x="20" y="38" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">8</text>
+<text x="44" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">a</text>
+<text x="20" y="66" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">7</text>
+<text x="72" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">b</text>
+<text x="20" y="94" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">6</text>
+<text x="100" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">c</text>
+<text x="20" y="122" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">5</text>
+<text x="128" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">d</text>
+<text x="20" y="150" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">4</text>
+<text x="156" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">e</text>
+<text x="20" y="178" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">3</text>
+<text x="184" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">f</text>
+<text x="20" y="206" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">2</text>
+<text x="212" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">g</text>
+<text x="20" y="234" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">1</text>
+<text x="240" y="260" font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">h</text>
+<text x="44" y="41" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♜</text>
+<text x="72" y="41" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♞</text>
+<text x="156" y="41" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♚</text>
+<text x="184" y="41" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♝</text>
+<text x="240" y="41" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♜</text>
+<text x="72" y="69" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♝</text>
+<text x="100" y="69" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♛</text>
+<text x="128" y="69" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♟</text>
+<text x="156" y="69" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♞</text>
+<text x="184" y="69" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♟</text>
+<text x="212" y="69" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♟</text>
+<text x="240" y="69" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♟</text>
+<text x="44" y="97" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♟</text>
+<text x="156" y="97" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♟</text>
+<text x="72" y="125" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♟</text>
+<text x="128" y="153" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♘</text>
+<text x="156" y="153" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♙</text>
+<text x="100" y="181" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♘</text>
+<text x="128" y="181" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♗</text>
+<text x="44" y="209" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♙</text>
+<text x="72" y="209" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♙</text>
+<text x="100" y="209" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♙</text>
+<text x="156" y="209" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♕</text>
+<text x="184" y="209" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♙</text>
+<text x="212" y="209" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♙</text>
+<text x="240" y="209" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♙</text>
+<text x="44" y="237" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♖</text>
+<text x="100" y="237" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♗</text>
+<text x="184" y="237" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♖</text>
+<text x="212" y="237" font-family="serif" font-size="19" text-anchor="middle" fill="#111">♔</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="300" height="280">
+  <rect width="300" height="280" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.5" fill="none">
+    <!-- Outer circle (O): center (150, 140), r=112 -->
+    <circle cx="150" cy="140" r="112" stroke-width="1.8"/>
+    <!-- B(126, 31), A(64, 212), C(248, 194) -->
+    <polygon points="126,31 64,212 248,194"/>
+    <!-- Circle (AOC): passes through A(64,212), O(150,140), C(248,194) -> center ~(150, 224), r=87 -->
+    <circle cx="150" cy="224" r="87" stroke-width="1.4"/>
+    <!-- Segments AO, OC, AE, CF, AF, CE, OM -->
+    <line x1="64" y1="212" x2="150" y2="140"/>
+    <line x1="248" y1="194" x2="150" y2="140"/>
+    <line x1="150" y1="140" x2="80" y2="165"/>
+    <line x1="64" y1="212" x2="210" y2="147"/>
+    <line x1="248" y1="194" x2="80" y2="165"/>
+    <line x1="150" y1="140" x2="95" y2="122" stroke-width="1.2"/>
+    <polyline points="99,113 108,116 105,125" stroke-width="1.1"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="150" cy="140" r="2.4"/>
+    <circle cx="126" cy="31" r="2.5"/>
+    <circle cx="64" cy="212" r="2.5"/>
+    <circle cx="248" cy="194" r="2.5"/>
+    <circle cx="80" cy="165" r="2.4"/>
+    <circle cx="210" cy="147" r="2.4"/>
+    <circle cx="95" cy="122" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#111111">
+    <text x="122" y="22">B</text>
+    <text x="48" y="218">A</text>
+    <text x="252" y="200">C</text>
+    <text x="148" y="132">O</text>
+    <text x="64" y="165">E</text>
+    <text x="215" y="142">F</text>
+    <text x="79" y="118">M</text>
+  </g>
+</svg>

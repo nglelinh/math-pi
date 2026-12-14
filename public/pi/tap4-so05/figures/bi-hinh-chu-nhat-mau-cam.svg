@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <!-- Blue outer rectangle 15m x 11m: (40,34) width 180, height 132 -->
+  <rect x="40" y="34" width="180" height="132" fill="#1d56a5" stroke="#111111" stroke-width="1.4"/>
+  <!-- Orange cross: vertical strip width 4m -> 48px at x=88, horizontal strip height 5m -> 60px at y=70 -->
+  <rect x="88" y="34" width="48" height="132" fill="#f58220"/>
+  <rect x="40" y="70" width="180" height="60" fill="#f58220"/>
+  <!-- Dimension labels -->
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">
+    <text x="112" y="22">4 m</text>
+    <text x="130" y="188">15 m</text>
+    <text x="20" y="104">5 m</text>
+    <text x="246" y="104">11 m</text>
+  </g>
+</svg>

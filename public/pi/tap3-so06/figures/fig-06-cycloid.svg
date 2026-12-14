@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 155" width="310" height="155">
+  <rect width="310" height="155" fill="#fff"/>
+  <line x1="20" y1="115" x2="290" y2="115" stroke="#111" stroke-width="1.5"/>
+  <polyline points="35.0,115.0 35.0,114.8 35.0,114.3 35.1,113.5 35.4,112.3 35.7,110.9 36.2,109.1 36.8,107.1 37.7,104.7 38.9,102.2 40.3,99.4 41.9,96.5 43.9,93.4 46.2,90.2 48.8,86.8 51.7,83.4 55.0,80.0 58.6,76.6 62.5,73.2 66.8,69.8 71.4,66.6 76.3,63.5 81.5,60.6 87.0,57.8 92.7,55.3 98.7,52.9 104.9,50.9 111.3,49.1 117.8,47.7 124.5,46.5 131.3,45.7 138.1,45.2 145.0,45.0 151.8,45.2 158.7,45.7 165.4,46.5 172.1,47.7 178.6,49.1 185.0,50.9 191.2,52.9 197.2,55.3 202.9,57.8 208.4,60.6 213.6,63.5 218.5,66.6 223.1,69.8 227.4,73.2 231.3,76.6 234.9,80.0 238.2,83.4 241.1,86.8 243.7,90.2 246.0,93.4 248.0,96.5 249.7,99.4 251.0,102.2 252.2,104.7 253.1,107.1 253.7,109.1 254.2,110.9 254.6,112.3 254.8,113.5 254.9,114.3 254.9,114.8 254.9,115.0" fill="none" stroke="#c62828" stroke-width="2"/>
+  <!-- Rolling circle at t = 2.2 rad -->
+  <circle cx="112.0" cy="80.0" r="35" fill="none" stroke="#1e56a0" stroke-width="1.4"/>
+  <!-- C = (35+r*2.2, 115), C' = (35+r*2.2, 115-2r), P = (35+r*(2.2-sin(2.2)), 115-r*(1-cos(2.2))) -->
+  <line x1="112.0" y1="115" x2="112.0" y2="45.0" stroke="#666" stroke-dasharray="3,2"/>
+  <line x1="112.0" y1="115" x2="83.7" y2="59.4" stroke="#2e7d32" stroke-width="1.4"/>
+  <line x1="112.0" y1="45.0" x2="83.7" y2="59.4" stroke="#2e7d32" stroke-width="1.4"/>
+  <circle cx="83.7" cy="59.4" r="3.5" fill="#c62828"/>
+  <text x="112.0" y="128" text-anchor="middle" font-family="serif" font-size="12" font-style="italic">C</text>
+  <text x="112.0" y="39.0" text-anchor="middle" font-family="serif" font-size="12" font-style="italic">C'</text>
+  <text x="71.7" y="55.4" font-family="serif" font-size="12" font-style="italic">P</text>
+  <text x="155" y="146" text-anchor="middle" font-family="sans-serif" font-size="12" font-style="italic" fill="#333">Hình 4 &amp; 5: Đường cycloid và tâm quay tức thời C</text>
+</svg>

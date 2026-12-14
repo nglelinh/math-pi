@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" width="300" height="320">
+  <rect width="300" height="320" fill="#ffffff"/>
+  <style>
+    .line { stroke: #0f172a; stroke-width: 1.2; fill: none; }
+    .circ { stroke: #0f172a; stroke-width: 1.3; fill: none; }
+    .dot { fill: #0f172a; }
+    .lbl { font: italic 12px serif; fill: #0f172a; }
+  </style>
+  <!-- Outer circle (O): center (150, 145), R=100 -->
+  <circle cx="150" cy="145" r="100" class="circ"/>
+  <!-- Square ABCD inscribed in (O): A=(79.3,74.3), B=(220.7,74.3), C=(220.7,215.7), D=(79.3,215.7) -->
+  <polygon points="79.3,74.3 220.7,74.3 220.7,215.7 79.3,215.7" class="line"/>
+  <!-- Diagonals AC and BD -->
+  <line x1="79.3" y1="74.3" x2="220.7" y2="215.7" class="line"/>
+  <line x1="220.7" y1="74.3" x2="79.3" y2="215.7" class="line"/>
+  <!-- Point P on minor arc CD: angle 65 deg -> (150+42.3, 145+90.6) = (192.3, 235.6) -->
+  <!-- Lines AP, BP, OP, DQ, CR, J -->
+  <line x1="79.3" y1="74.3" x2="192.3" y2="235.6" class="line"/>
+  <line x1="220.7" y1="74.3" x2="192.3" y2="235.6" class="line"/>
+  <line x1="150" y1="145" x2="180" y2="275" class="line"/>
+  <!-- Circles (DMS) and (CNT) -->
+  <circle cx="122" cy="208" r="44" class="circ"/>
+  <circle cx="187" cy="204" r="36" class="circ"/>
+  <!-- Chords DQ and CR meeting at J -->
+  <line x1="79.3" y1="215.7" x2="180" y2="262" class="line"/>
+  <line x1="220.7" y1="215.7" x2="155" y2="262" class="line"/>
+  <!-- Dots and labels -->
+  <circle cx="79.3" cy="74.3" r="2.2" class="dot"/><text x="66" y="72" class="lbl">A</text>
+  <circle cx="220.7" cy="74.3" r="2.2" class="dot"/><text x="226" y="72" class="lbl">B</text>
+  <circle cx="220.7" cy="215.7" r="2.2" class="dot"/><text x="226" y="224" class="lbl">C</text>
+  <circle cx="79.3" cy="215.7" r="2.2" class="dot"/><text x="64" y="224" class="lbl">D</text>
+  <circle cx="150" cy="145" r="2.2" class="dot"/><text x="155" y="142" class="lbl">O</text>
+  <circle cx="192.3" cy="235.6" r="2.2" class="dot"/><text x="197" y="246" class="lbl">P</text>
+  <text x="125" y="142" class="lbl">M</text>
+  <text x="178" y="142" class="lbl">N</text>
+  <text x="163" y="229" class="lbl">S</text>
+  <text x="188" y="229" class="lbl">T</text>
+  <text x="172" y="212" class="lbl">I</text>
+  <text x="66" y="195" class="lbl">E</text>
+  <text x="226" y="195" class="lbl">F</text>
+  <text x="115" y="256" class="lbl">Q</text>
+  <text x="212" y="250" class="lbl">R</text>
+  <text x="170" y="280" class="lbl">J</text>
+</svg>

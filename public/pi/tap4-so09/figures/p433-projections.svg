@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <rect width="360" height="300" fill="#ffffff"/>
+  <!-- d1 and d2 -->
+  <line x1="70" y1="265" x2="105" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="185" y1="30" x2="295" y2="265" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- A on d1, B on d2, P between -->
+  <!-- A=(84, 173), B=(270, 211) -->
+  <line x1="84" y1="173" x2="270" y2="211" stroke="#0284c7" stroke-width="2"/>
+  <!-- H = proj of A onto d2, K = proj of B onto d1 -->
+  <!-- H approx (210, 84), K approx (75, 232) -->
+  <line x1="84" y1="173" x2="210" y2="84" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="270" y1="211" x2="75" y2="232" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="210" y1="84" x2="75" y2="232" stroke="#dc2626" stroke-width="2.2"/>
+  <g fill="#0f172a">
+    <circle cx="84" cy="173" r="3.5"/><circle cx="270" cy="211" r="3.5"/>
+    <circle cx="168" cy="190" r="4" fill="#0284c7"/>
+    <circle cx="210" cy="84" r="3.5" fill="#dc2626"/>
+    <circle cx="75" cy="232" r="3.5" fill="#dc2626"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="108" y="45">d₁</text><text x="168" y="42">d₂</text>
+    <text x="66" y="176">A</text><text x="278" y="216">B</text>
+    <text x="164" y="208" fill="#0284c7">P</text>
+    <text x="218" y="84" fill="#dc2626">H</text>
+    <text x="57" y="236" fill="#dc2626">K</text>
+  </g>
+  <text x="180" y="286" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#475569">P433: Đường thẳng HK luôn đi qua một điểm cố định</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 335" width="640" height="335">
+  <rect width="100%" height="100%" fill="#ffffff" rx="6"/>
+  <polygon points="90.0,25.0 25.0,138.0 155.0,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <text x="90" y="158" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Tam giác Sierpinski (n = 0)</text>
+  <polygon points="245.0,25.0 212.5,81.5 277.5,81.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="212.5,81.5 180.0,138.0 245.0,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="277.5,81.5 245.0,138.0 310.0,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <text x="245" y="158" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Tam giác Sierpinski (n = 1)</text>
+  <polygon points="400.0,25.0 383.8,53.2 416.2,53.2" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="383.8,53.2 367.5,81.5 400.0,81.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="416.2,53.2 400.0,81.5 432.5,81.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="367.5,81.5 351.2,109.8 383.8,109.8" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="351.2,109.8 335.0,138.0 367.5,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="383.8,109.8 367.5,138.0 400.0,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="432.5,81.5 416.2,109.8 448.8,109.8" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="416.2,109.8 400.0,138.0 432.5,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="448.8,109.8 432.5,138.0 465.0,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <text x="400" y="158" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Tam giác Sierpinski (n = 2)</text>
+  <polygon points="555.0,25.0 546.9,39.1 563.1,39.1" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="546.9,39.1 538.8,53.2 555.0,53.2" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="563.1,39.1 555.0,53.2 571.2,53.2" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="538.8,53.2 530.6,67.4 546.9,67.4" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="530.6,67.4 522.5,81.5 538.8,81.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="546.9,67.4 538.8,81.5 555.0,81.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="571.2,53.2 563.1,67.4 579.4,67.4" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="563.1,67.4 555.0,81.5 571.2,81.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="579.4,67.4 571.2,81.5 587.5,81.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="522.5,81.5 514.4,95.6 530.6,95.6" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="514.4,95.6 506.2,109.8 522.5,109.8" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="530.6,95.6 522.5,109.8 538.8,109.8" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="506.2,109.8 498.1,123.9 514.4,123.9" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="498.1,123.9 490.0,138.0 506.2,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="514.4,123.9 506.2,138.0 522.5,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="538.8,109.8 530.6,123.9 546.9,123.9" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="530.6,123.9 522.5,138.0 538.8,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="546.9,123.9 538.8,138.0 555.0,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="587.5,81.5 579.4,95.6 595.6,95.6" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="579.4,95.6 571.2,109.8 587.5,109.8" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="595.6,95.6 587.5,109.8 603.8,109.8" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="571.2,109.8 563.1,123.9 579.4,123.9" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="563.1,123.9 555.0,138.0 571.2,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="579.4,123.9 571.2,138.0 587.5,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="603.8,109.8 595.6,123.9 611.9,123.9" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="595.6,123.9 587.5,138.0 603.8,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <polygon points="611.9,123.9 603.8,138.0 620.0,138.0" fill="#0f766e" stroke="#0f766e" stroke-width="0.5"/>
+  <text x="555" y="158" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Tam giác Sierpinski (n = 3)</text>
+  <path d="M 230.0,295.0 L 241.5,295.0 L 247.2,285.0 L 241.5,275.1 L 247.2,265.1 L 258.8,265.1 L 264.5,275.1 L 258.8,285.0 L 264.5,295.0 L 276.0,295.0 L 281.8,285.0 L 293.2,285.0 L 299.0,295.0 L 310.5,295.0 L 316.2,285.0 L 310.5,275.1 L 299.0,275.1 L 293.2,265.1 L 299.0,255.2 L 293.2,245.2 L 281.8,245.2 L 276.0,255.2 L 264.5,255.2 L 258.8,245.2 L 264.5,235.2 L 276.0,235.2 L 281.8,225.3 L 276.0,215.3 L 281.8,205.4 L 293.2,205.4 L 299.0,215.3 L 310.5,215.3 L 316.2,205.4 L 310.5,195.4 L 299.0,195.4 L 293.2,185.4 L 299.0,175.5 L 310.5,175.5 L 316.2,165.5 L 310.5,155.6 L 316.2,145.6 L 327.8,145.6 L 333.5,155.6 L 327.8,165.5 L 333.5,175.5 L 345.0,175.5 L 350.8,185.4 L 345.0,195.4 L 333.5,195.4 L 327.8,205.4 L 333.5,215.3 L 345.0,215.3 L 350.8,205.4 L 362.2,205.4 L 368.0,215.3 L 362.2,225.3 L 368.0,235.2 L 379.5,235.2 L 385.2,245.2 L 379.5,255.2 L 368.0,255.2 L 362.2,245.2 L 350.8,245.2 L 345.0,255.2 L 350.8,265.1 L 345.0,275.1 L 333.5,275.1 L 327.8,285.0 L 333.5,295.0 L 345.0,295.0 L 350.8,285.0 L 362.2,285.0 L 368.0,295.0 L 379.5,295.0 L 385.2,285.0 L 379.5,275.1 L 385.2,265.1 L 396.8,265.1 L 402.5,275.1 L 396.8,285.0 L 402.5,295.0 L 414.0,295.0" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="320" y="318" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Đường cong mũi tên Sierpinski (Hình 18)</text>
+</svg>

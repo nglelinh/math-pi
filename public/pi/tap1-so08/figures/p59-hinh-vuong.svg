@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270">
+  <rect width="320" height="270" fill="#ffffff"/>
+  <defs><marker id="arr59" markerWidth="6" markerHeight="5" refX="5" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="#111"/></marker></defs>
+  <!-- Axes -->
+  <line x1="35" y1="230" x2="295" y2="230" stroke="#111" stroke-width="1.2" marker-end="url(#arr59)"/>
+  <line x1="70" y1="255" x2="70" y2="18" stroke="#111" stroke-width="1.2" marker-end="url(#arr59)"/>
+  <text x="292" y="244" font-family="serif" font-size="12" font-style="italic" fill="#111">x</text>
+  <text x="58" y="24" font-family="serif" font-size="12" font-style="italic" fill="#111">y</text>
+
+  <!-- Square ABCD -->
+  <rect x="70" y="50" width="180" height="180" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="58" y="244" font-family="serif" font-size="12" font-style="italic" fill="#111">A</text>
+  <text x="58" y="54" font-family="serif" font-size="12" font-style="italic" fill="#111">B</text>
+  <text x="256" y="54" font-family="serif" font-size="12" font-style="italic" fill="#111">C</text>
+  <text x="256" y="244" font-family="serif" font-size="12" font-style="italic" fill="#111">D</text>
+
+  <!-- Triangle XYZ -->
+  <polygon points="91.6,82.4 239.2,165.2 120.4,185.0" fill="none" stroke="#2563eb" stroke-width="1.3"/>
+  <!-- Symmetry segments through G -->
+  <g stroke="#475569" stroke-width="1.1">
+    <line x1="91.6" y1="82.4" x2="209.2" y2="206.0"/>
+    <line x1="239.2" y1="165.2" x2="61.6" y2="123.2"/>
+    <line x1="120.4" y1="185.0" x2="180.4" y2="103.4"/>
+  </g>
+  <!-- Points -->
+  <g fill="#111">
+    <circle cx="91.6" cy="82.4" r="2.5"/>
+    <circle cx="239.2" cy="165.2" r="2.5"/>
+    <circle cx="120.4" cy="185.0" r="2.5"/>
+    <circle cx="150.4" cy="144.2" r="2.5"/>
+    <circle cx="209.2" cy="206.0" r="2.5"/>
+    <circle cx="61.6" cy="123.2" r="2.5"/>
+    <circle cx="180.4" cy="103.4" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="12" font-style="italic" fill="#111">
+    <text x="95.6" y="76.4">X</text>
+    <text x="244.2" y="177.2">Y</text>
+    <text x="108.4" y="197.0">Z</text>
+    <text x="137.4" y="157.2">G</text>
+    <text x="215.2" y="216.0">T</text>
+    <text x="48.6" y="117.2">U</text>
+    <text x="186.4" y="98.4">V</text>
+  </g>
+</svg>

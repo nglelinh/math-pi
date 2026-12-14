@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <!-- Top Earth-Moon system -->
+  <circle cx="65" cy="58" r="36" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <circle cx="65" cy="58" r="14" fill="#3a86ff" stroke="#111" stroke-width="1.2"/>
+  <text x="65" y="55" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#fff">Trái</text>
+  <text x="65" y="64" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#fff">Đất</text>
+  <!-- New moon -->
+  <circle cx="101" cy="58" r="6" fill="#444" stroke="#111" stroke-width="1"/>
+  <text x="112" y="54" font-family="sans-serif" font-size="9" font-weight="bold" fill="#111">Trăng</text>
+  <text x="112" y="65" font-family="sans-serif" font-size="9" font-weight="bold" fill="#111">non</text>
+  <!-- Sun on right -->
+  <circle cx="290" cy="58" r="15" fill="#ffb703" stroke="#d97706" stroke-width="1.5"/>
+  <text x="290" y="56" text-anchor="middle" font-family="sans-serif" font-size="7" font-weight="bold" fill="#111">Mặt</text>
+  <text x="290" y="65" text-anchor="middle" font-family="sans-serif" font-size="7" font-weight="bold" fill="#111">Trời</text>
+  <!-- Sight line to distant star -->
+  <line x1="80" y1="58" x2="395" y2="58" stroke="#666" stroke-width="1" stroke-dasharray="3,3"/>
+  <polygon points="402,51 404,56 409,56 405,59 407,64 402,61 397,64 399,59 395,56 400,56" fill="#ffd166" stroke="#d97706" stroke-width="0.8"/>
+  <text x="348" y="34" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#111">Tới một sao làm</text>
+  <text x="348" y="44" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#111">mốc trên thiên cầu</text>
+  <text x="348" y="53" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#555">(coi như ở xa vô cùng)</text>
+
+  <!-- Orbit arc of Earth -->
+  <path d="M65,58 Q70,115 95,162" fill="none" stroke="#888" stroke-width="1.2"/>
+  <polygon points="95,162 88,157 94,154" fill="#888"/>
+  <text x="8" y="114" font-family="sans-serif" font-size="7.5" fill="#333">Sau khoảng 1</text>
+  <text x="8" y="124" font-family="sans-serif" font-size="7.5" fill="#333">tháng, Trái Đất</text>
+  <text x="8" y="134" font-family="sans-serif" font-size="7.5" fill="#333">di chuyển trên</text>
+  <text x="8" y="144" font-family="sans-serif" font-size="7.5" fill="#333">quỹ đạo của mình</text>
+
+  <!-- Bottom Earth-Moon system -->
+  <circle cx="95" cy="162" r="36" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <circle cx="95" cy="162" r="14" fill="#3a86ff" stroke="#111" stroke-width="1.2"/>
+  <text x="95" y="159" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#fff">Trái</text>
+  <text x="95" y="168" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#fff">Đất</text>
+  <!-- Moon at 1 sidereal month (horizontal) -->
+  <circle cx="131" cy="162" r="5" fill="#444" stroke="#111" stroke-width="1"/>
+  <line x1="110" y1="162" x2="395" y2="162" stroke="#666" stroke-width="1" stroke-dasharray="3,3"/>
+  <polygon points="402,155 404,160 409,160 405,163 407,168 402,165 397,168 399,163 395,160 400,160" fill="#ffd166" stroke="#d97706" stroke-width="0.8"/>
+  <text x="358" y="156" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#111">Tới sao làm mốc cũ</text>
+
+  <!-- Moon at 1 synodic month (pointing toward Sun) -->
+  <line x1="95" y1="162" x2="290" y2="58" stroke="#d97706" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="127" cy="145" r="5.5" fill="#222" stroke="#111" stroke-width="1"/>
+  <text x="155" y="100" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#111">Trăng non sau 1 tuần trăng</text>
+  <text x="186" y="148" font-family="sans-serif" font-size="7.5" fill="#111">Phải quay thêm hơn 2 ngày để về pha trăng non</text>
+  <text x="172" y="182" font-family="sans-serif" font-size="7.5" fill="#111">Trăng quay trọn một vòng hết 1 tháng sao</text>
+</svg>

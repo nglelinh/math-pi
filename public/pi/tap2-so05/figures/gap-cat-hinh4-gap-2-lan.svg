@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+  <rect width="560" height="320" fill="#ffffff"/>
+  <!-- Top: folding sequence -->
+  <rect x="20" y="15" width="75" height="60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="57" y1="15" x2="57" y2="75" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="3,3"/>
+  <text x="108" y="50" font-size="18" fill="#0f172a">→</text>
+  <rect x="135" y="15" width="38" height="60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="188" y="50" font-size="18" fill="#0f172a">→</text>
+  <rect x="215" y="15" width="38" height="60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="215" y1="45" x2="253" y2="45" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="3,3"/>
+  <text x="268" y="50" font-size="18" fill="#0f172a">→</text>
+  <rect x="295" y="30" width="38" height="30" fill="#93c5fd" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="348" y="50" font-size="18" fill="#0f172a">→</text>
+  <polygon points="375,45 390,30 413,30 413,60 375,60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.6"/>
+
+  <!-- Part a) A..E -->
+  <text x="20" y="105" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">a) Mở ra 1 lần:</text>
+  <g transform="translate(20,120)">
+    <polygon points="0,15 15,0 45,0 45,60 0,60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="0" y1="30" x2="45" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="22" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(A)</text>
+  </g>
+  <g transform="translate(95,120)">
+    <polygon points="0,15 15,0 45,0 45,60 15,60 0,45" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="0" y1="30" x2="45" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="22" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(B)</text>
+  </g>
+  <g transform="translate(170,120)">
+    <polygon points="0,15 15,0 45,0 45,45 30,60 0,60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="0" y1="30" x2="45" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="22" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(C)</text>
+  </g>
+  <g transform="translate(245,120)">
+    <polygon points="0,15 22,0 45,15 45,60 0,60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="0" y1="30" x2="45" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="22" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(D)</text>
+  </g>
+  <g transform="translate(320,120)">
+    <polygon points="0,0 45,0 45,60 0,60 20,30" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="20" y1="30" x2="45" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="22" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(E)</text>
+  </g>
+
+  <!-- Part b) A..D -->
+  <text x="20" y="222" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">b) Mở ra 2 lần:</text>
+  <g transform="translate(20,235)">
+    <polygon points="15,0 60,0 75,15 75,45 60,60 15,60 0,45 0,15" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="37.5" y1="0" x2="37.5" y2="60" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <line x1="0" y1="30" x2="75" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="37" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(A)</text>
+  </g>
+  <g transform="translate(135,235)">
+    <polygon points="15,0 60,0 75,15 75,60 0,60 0,15" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="37.5" y1="0" x2="37.5" y2="60" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <line x1="0" y1="30" x2="75" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="37" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(B)</text>
+  </g>
+  <g transform="translate(250,235)">
+    <polygon points="0,0 25,0 37.5,20 50,0 75,0 75,60 50,60 37.5,40 25,60 0,60" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="37.5" y1="0" x2="37.5" y2="60" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <line x1="0" y1="30" x2="75" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="37" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(C)</text>
+  </g>
+  <g transform="translate(365,235)">
+    <polygon points="15,0 75,0 75,45 60,60 0,60 0,15" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="37.5" y1="0" x2="37.5" y2="60" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <line x1="0" y1="30" x2="75" y2="30" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <text x="37" y="78" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">(D)</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <rect width="360" height="320" fill="#ffffff"/>
+  <!-- Circle (PAB) centered at (165,115), r=70 -->
+  <circle cx="165" cy="115" r="70" fill="none" stroke="#1565c0" stroke-width="1.6"/>
+  <!-- A=(100,140), B=(232,96), P=(170,184) -> actually let's place A, B, P on circle -->
+  <!-- Wait: let's compute exact points on circle (165, 115), r=70 -->
+  <!-- A at 165 deg: (97.4, 133.1), B at 340 deg: (230.8, 91.1), P at 85 deg (bottom): (171.1, 184.7) -->
+  <!-- Let's place D=(65, 290), C=(305, 290) so AC passes through P and BD passes through P -->
+  <!-- Line AP: A(97,133) -> P(171,185) -> C(305, 279) -->
+  <!-- Line BP: B(231,91) -> P(171,185) -> D(98, 299) -->
+  <polygon points="97,133 231,91 305,279 98,299" fill="none" stroke="#111" stroke-width="1.8"/>
+  <line x1="97" y1="133" x2="305" y2="279" stroke="#111" stroke-width="1.4"/>
+  <line x1="231" y1="91" x2="98" y2="299" stroke="#111" stroke-width="1.4"/>
+  <!-- Midpoints & perp bisectors intersecting at K -->
+  <line x1="201" y1="206" x2="180" y2="236" stroke="#555" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="164" y1="195" x2="180" y2="236" stroke="#555" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Line d through K(180,236) cutting circle at Q(198,177) and R(217,70) -->
+  <line x1="176" y1="255" x2="222" y2="55" stroke="#c62828" stroke-width="1.5"/>
+  <!-- Triangle PQR & orthocenter H -->
+  <line x1="171" y1="185" x2="217" y2="70" stroke="#2e7d32" stroke-width="1.2"/>
+  <line x1="171" y1="185" x2="255" y2="178" stroke="#2e7d32" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="217" y1="70" x2="242" y2="195" stroke="#2e7d32" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Points -->
+  <circle cx="97" cy="133" r="3" fill="#111"/><text x="83" y="132" font-family="serif" font-size="14" font-style="italic">A</text>
+  <circle cx="231" cy="91" r="3" fill="#111"/><text x="238" y="92" font-family="serif" font-size="14" font-style="italic">B</text>
+  <circle cx="305" cy="279" r="3" fill="#111"/><text x="312" y="284" font-family="serif" font-size="14" font-style="italic">C</text>
+  <circle cx="98" cy="299" r="3" fill="#111"/><text x="82" y="304" font-family="serif" font-size="14" font-style="italic">D</text>
+  <circle cx="171" cy="185" r="3" fill="#111"/><text x="155" y="182" font-family="serif" font-size="14" font-style="italic">P</text>
+  <circle cx="180" cy="236" r="3" fill="#111"/><text x="186" y="248" font-family="serif" font-size="14" font-style="italic">K</text>
+  <circle cx="195" cy="178" r="3" fill="#c62828"/><text x="200" y="176" font-family="serif" font-size="14" font-style="italic" fill="#c62828">Q</text>
+  <circle cx="217" cy="70" r="3" fill="#c62828"/><text x="220" y="62" font-family="serif" font-size="14" font-style="italic" fill="#c62828">R</text>
+  <circle cx="237" cy="179" r="3" fill="#2e7d32"/><text x="243" y="188" font-family="serif" font-size="14" font-style="italic" fill="#2e7d32">H</text>
+</svg>

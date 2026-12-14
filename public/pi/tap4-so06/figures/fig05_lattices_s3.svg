@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 225" width="560" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111827; }
+    .lbl-sm { font-family: "Times New Roman", serif; font-size: 11px; fill: #374151; }
+    .lbl-it { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #111827; }
+    .lbl-b { font-family: "Times New Roman", serif; font-weight: bold; font-size: 14px; fill: #111827; }
+    .axis { stroke: #374151; stroke-width: 1.2; }
+    .grid { stroke: #e5e7eb; stroke-width: 0.8; stroke-dasharray: 2,2; }
+    .curve { fill: none; stroke: #2563eb; stroke-width: 2; }
+    .curve2 { fill: none; stroke: #dc2626; stroke-width: 2; }
+    .geom { fill: none; stroke: #111827; stroke-width: 1.5; }
+    .geom-red { fill: none; stroke: #991b1b; stroke-width: 1.6; }
+  </style>
+<line x1="145" y1="30" x2="35" y2="135" stroke="#374151" stroke-width="1.2"/>
+<line x1="145" y1="30" x2="80" y2="100" stroke="#374151" stroke-width="1.2"/>
+<line x1="145" y1="30" x2="145" y2="100" stroke="#374151" stroke-width="1.2"/>
+<line x1="145" y1="30" x2="210" y2="100" stroke="#374151" stroke-width="1.2"/>
+<line x1="35" y1="135" x2="145" y2="195" stroke="#374151" stroke-width="1.2"/>
+<line x1="80" y1="100" x2="145" y2="195" stroke="#374151" stroke-width="1.2"/>
+<line x1="145" y1="100" x2="145" y2="195" stroke="#374151" stroke-width="1.2"/>
+<line x1="210" y1="100" x2="145" y2="195" stroke="#374151" stroke-width="1.2"/>
+<rect x="115" y="19" width="60" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="145" y="34" text-anchor="middle" class="lbl-sm">ℚ(∛2, ζ)</text>
+<rect x="50" y="89" width="60" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="80" y="104" text-anchor="middle" class="lbl-sm">ℚ(ζ²∛2)</text>
+<rect x="115" y="89" width="60" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="145" y="104" text-anchor="middle" class="lbl-sm">ℚ(ζ∛2)</text>
+<rect x="180" y="89" width="60" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="210" y="104" text-anchor="middle" class="lbl-sm">ℚ(∛2)</text>
+<rect x="5" y="124" width="60" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="35" y="139" text-anchor="middle" class="lbl-sm">ℚ(ζ)</text>
+<rect x="115" y="184" width="60" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="145" y="199" text-anchor="middle" class="lbl-sm">ℚ</text>
+<line x1="435" y1="30" x2="335" y2="135" stroke="#374151" stroke-width="1.2"/>
+<line x1="435" y1="30" x2="385" y2="100" stroke="#374151" stroke-width="1.2"/>
+<line x1="435" y1="30" x2="445" y2="100" stroke="#374151" stroke-width="1.2"/>
+<line x1="435" y1="30" x2="505" y2="100" stroke="#374151" stroke-width="1.2"/>
+<line x1="335" y1="135" x2="435" y2="195" stroke="#374151" stroke-width="1.2"/>
+<line x1="385" y1="100" x2="435" y2="195" stroke="#374151" stroke-width="1.2"/>
+<line x1="445" y1="100" x2="435" y2="195" stroke="#374151" stroke-width="1.2"/>
+<line x1="505" y1="100" x2="435" y2="195" stroke="#374151" stroke-width="1.2"/>
+<rect x="413" y="19" width="44" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="435" y="34" text-anchor="middle" class="lbl-sm">{e}</text>
+<rect x="363" y="89" width="44" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="385" y="104" text-anchor="middle" class="lbl-sm">⟨f⟩</text>
+<rect x="423" y="89" width="44" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="445" y="104" text-anchor="middle" class="lbl-sm">⟨rf⟩</text>
+<rect x="483" y="89" width="44" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="505" y="104" text-anchor="middle" class="lbl-sm">⟨r²f⟩</text>
+<rect x="313" y="124" width="44" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="335" y="139" text-anchor="middle" class="lbl-sm">A₃</text>
+<rect x="413" y="184" width="44" height="22" rx="4" fill="#fff" stroke="#d1d5db"/>
+<text x="435" y="199" text-anchor="middle" class="lbl-sm">S₃</text>
+</svg>

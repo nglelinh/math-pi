@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="260" height="220" fill="#ffffff"/>
+  <!-- A=(110,25), B=(40,185), C=(220,185), D=(130,185) -->
+  <!-- P on AD at t=0.35: (117, 81); Q on AD at t=0.68: (123.6, 133.8) -->
+  <!-- BP meets AC: B(40,185)+u(77,-104) = A(110,25)+v(110,160) -> u=0.733, K=(143.6, 73.9) -->
+  <!-- CP meets AB: C(220,185)+u(-103,-104) = A(110,25)+v(-70,160) -> L=(84.5, 83.2) -->
+  <!-- BQ meets AC: E=(172.0, 115.1) -->
+  <!-- CQ meets AB: F=(63.2, 132.0) -->
+  <g stroke="#1e293b" stroke-width="1.2" fill="none">
+    <polygon points="110,25 40,185 220,185"/>
+    <line x1="110" y1="25" x2="130" y2="185"/>
+    <line x1="40" y1="185" x2="143.6" y2="73.9"/>
+    <line x1="220" y1="185" x2="84.5" y2="83.2"/>
+    <line x1="40" y1="185" x2="172.0" y2="115.1"/>
+    <line x1="220" y1="185" x2="63.2" y2="132.0"/>
+    <line x1="84.5" y1="83.2" x2="143.6" y2="73.9" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="63.2" y1="132.0" x2="172.0" y2="115.1" stroke="#2563eb" stroke-width="1.4"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="110" cy="25" r="2.5"/>
+    <circle cx="40" cy="185" r="2.5"/>
+    <circle cx="220" cy="185" r="2.5"/>
+    <circle cx="130" cy="185" r="2.5"/>
+    <circle cx="117" cy="81" r="2.5"/>
+    <circle cx="123.6" cy="133.8" r="2.5"/>
+    <circle cx="143.6" cy="73.9" r="2.5"/>
+    <circle cx="84.5" cy="83.2" r="2.5"/>
+    <circle cx="172.0" cy="115.1" r="2.5"/>
+    <circle cx="63.2" cy="132.0" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="12" font-style="italic" fill="#0f172a">
+    <text x="110" y="18" text-anchor="middle">A</text>
+    <text x="32" y="192" text-anchor="end">B</text>
+    <text x="226" y="192">C</text>
+    <text x="130" y="200" text-anchor="middle">D</text>
+    <text x="123" y="76">P</text>
+    <text x="129" y="146">Q</text>
+    <text x="150" y="72">K</text>
+    <text x="76" y="82" text-anchor="end">L</text>
+    <text x="179" y="114">E</text>
+    <text x="55" y="132" text-anchor="end">F</text>
+  </g>
+</svg>

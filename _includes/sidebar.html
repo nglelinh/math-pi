@@ -36,6 +36,32 @@
       {% if page_chapter_key == "" and chapters_cache %}{{ chapters_cache }}{% else %}{% include sidebar-chapters.html %}{% endif %}
     </div>
 
+
+    {% if site.data.pi_issues.issues.size > 0 %}
+    <div class="sidebar-section sidebar-section-thtt">
+      <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}Pi Magazine{% else %}Tạp chí Pi{% endif %}</h4>
+      <a class="sidebar-nav-item{% if page.url == '/pi/' %} active{% endif %}" href="{{ '/pi/' | relative_url }}">
+        <span class="sidebar-nav-label">{% if current_lang == 'en' %}All issues{% else %}Tất cả các số{% endif %}</span>
+      </a>
+      {% assign pi_all = site.data.pi_sidebar.all %}
+      {% assign page_pi_key = page.issue_slug | append: "" %}
+      {% assign pi_pos = site.data.pi_sidebar.offsets[page_pi_key] %}
+      {% if pi_all == nil %}
+        {% for issue in site.data.pi_issues.issues %}
+          {% assign issue_key = issue.slug | append: "" %}
+          {% assign in_issue = false %}
+          {% if page.url contains '/pi/' and page_pi_key == issue_key %}{% assign in_issue = true %}{% endif %}
+          {% include sidebar-pi-issue.html issue=issue in_issue=in_issue %}
+        {% endfor %}
+      {% elsif page.url contains '/pi/' and pi_pos %}
+        {% assign pi_issue = site.data.pi_issues_by_issue[page_pi_key] %}
+        {% assign pi_end = pi_pos[0] | plus: pi_pos[1] %}
+        {{ pi_all | slice: 0, pi_pos[0] }}{% include sidebar-pi-issue.html issue=pi_issue in_issue=true %}{{ pi_all | slice: pi_end, 1000000000 }}
+      {% else %}
+        {{ pi_all }}
+      {% endif %}
+    </div>
+    {% endif %}
   </nav>
 
   <div class="sidebar-item">

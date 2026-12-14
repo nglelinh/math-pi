@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <rect width="280" height="220" fill="#fff"/>
+  <g stroke="#111" stroke-width="1.6">
+    <!-- Back/mid spheres -->
+    <circle cx="95" cy="155" r="18" fill="#e5e7eb"/>
+    <circle cx="131" cy="155" r="18" fill="#e5e7eb"/>
+    <circle cx="167" cy="155" r="18" fill="#e5e7eb"/>
+    <circle cx="203" cy="155" r="18" fill="#e5e7eb"/>
+    <!-- Front bottom row -->
+    <circle cx="77" cy="170" r="18" fill="#f8fafc"/>
+    <circle cx="113" cy="170" r="18" fill="#f8fafc"/>
+    <circle cx="149" cy="170" r="18" fill="#f8fafc"/>
+    <circle cx="185" cy="170" r="18" fill="#dbeafe"/>
+    <!-- Layer 2 -->
+    <circle cx="105" cy="128" r="18" fill="#e5e7eb"/>
+    <circle cx="141" cy="128" r="18" fill="#e5e7eb"/>
+    <circle cx="177" cy="128" r="18" fill="#e5e7eb"/>
+    <circle cx="95" cy="140" r="18" fill="#f8fafc"/>
+    <circle cx="131" cy="140" r="18" fill="#f8fafc"/>
+    <circle cx="167" cy="140" r="18" fill="#dbeafe"/>
+    <!-- Layer 3 -->
+    <circle cx="122" cy="100" r="18" fill="#e5e7eb"/>
+    <circle cx="158" cy="100" r="18" fill="#e5e7eb"/>
+    <circle cx="113" cy="110" r="18" fill="#f8fafc"/>
+    <circle cx="149" cy="110" r="18" fill="#dbeafe"/>
+    <!-- Layer 4 -->
+    <circle cx="140" cy="72" r="18" fill="#e5e7eb"/>
+    <circle cx="131" cy="80" r="18" fill="#f8fafc"/>
+    <!-- Top -->
+    <circle cx="140" cy="48" r="18" fill="#dbeafe"/>
+  </g>
+</svg>

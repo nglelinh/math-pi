@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 95" width="460" height="95">
+  <rect width="460" height="95" fill="#ffffff"/>
+  <!-- Straight segment -->
+  <line x1="20" y1="48" x2="115" y2="48" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Trefoil segment -->
+  <path d="M 155 48 C 175 48, 185 20, 205 22 C 222 24, 215 62, 195 62 C 178 62, 175 38, 190 32" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 197 31 C 218 28, 232 48, 250 48" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Figure-8 segment -->
+  <path d="M 295 48 C 315 48, 322 22, 342 22 C 358 22, 362 55, 346 65 C 330 74, 318 45, 336 34 C 350 26, 372 48, 392 48" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 392 48 L 435 48" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

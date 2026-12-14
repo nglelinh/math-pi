@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <rect width="260" height="200" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.4" fill="none">
+    <line x1="20" y1="90" x2="244" y2="90"/>
+    <line x1="116" y1="184" x2="116" y2="14"/>
+    <polyline points="239,86 244,90 239,94"/>
+    <polyline points="112,19 116,14 120,19"/>
+    <!-- Parametric loop -->
+    <path d="M 164 90 C 170 40, 82 34, 82 88 C 82 148, 148 164, 198 134" stroke-width="1.7"/>
+    <!-- Secant through (f(a),g(a)) and (f(b),g(b)) -->
+    <line x1="136" y1="36" x2="206" y2="148" stroke="#8b2626" stroke-width="1.2"/>
+    <!-- Parallel tangent at (f(c),g(c)) -->
+    <line x1="48" y1="44" x2="128" y2="172" stroke-width="1.2"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="164" cy="90" r="2.2"/>
+    <circle cx="198" cy="134" r="2.2"/>
+    <circle cx="84" cy="102" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="12" fill="#111111">
+    <text x="236" y="104">x</text>
+    <text x="102" y="20">y</text>
+    <text x="122" y="106">(f(a), g(a))</text>
+    <text x="202" y="142">(f(b), g(b))</text>
+    <text x="34" y="114">(f(c), g(c))</text>
+  </g>
+</svg>

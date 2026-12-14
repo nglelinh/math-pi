@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" width="420" height="440">
+  <rect width="420" height="440" fill="#ffffff"/>
+  <text x="210" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Hình 1: F. Yates – V. Marin y Llovet (1930)</text>
+  <g transform="translate(50,40)">
+    <!-- Board border -->
+    <rect x="0" y="0" width="320" height="320" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <!-- Dark squares -->
+    <g fill="#cbd5e1">
+      <!-- Row 8 (y=0) -->
+      <rect x="40" y="0" width="40" height="40"/><rect x="120" y="0" width="40" height="40"/><rect x="200" y="0" width="40" height="40"/><rect x="280" y="0" width="40" height="40"/>
+      <!-- Row 7 (y=40) -->
+      <rect x="0" y="40" width="40" height="40"/><rect x="80" y="40" width="40" height="40"/><rect x="160" y="40" width="40" height="40"/><rect x="240" y="40" width="40" height="40"/>
+      <!-- Row 6 (y=80) -->
+      <rect x="40" y="80" width="40" height="40"/><rect x="120" y="80" width="40" height="40"/><rect x="200" y="80" width="40" height="40"/><rect x="280" y="80" width="40" height="40"/>
+      <!-- Row 5 (y=120) -->
+      <rect x="0" y="120" width="40" height="40"/><rect x="80" y="120" width="40" height="40"/><rect x="160" y="120" width="40" height="40"/><rect x="240" y="120" width="40" height="40"/>
+      <!-- Row 4 (y=160) -->
+      <rect x="40" y="160" width="40" height="40"/><rect x="120" y="160" width="40" height="40"/><rect x="200" y="160" width="40" height="40"/><rect x="280" y="160" width="40" height="40"/>
+      <!-- Row 3 (y=200) -->
+      <rect x="0" y="200" width="40" height="40"/><rect x="80" y="200" width="40" height="40"/><rect x="160" y="200" width="40" height="40"/><rect x="240" y="200" width="40" height="40"/>
+      <!-- Row 2 (y=240) -->
+      <rect x="40" y="240" width="40" height="40"/><rect x="120" y="240" width="40" height="40"/><rect x="200" y="240" width="40" height="40"/><rect x="280" y="240" width="40" height="40"/>
+      <!-- Row 1 (y=280) -->
+      <rect x="0" y="280" width="40" height="40"/><rect x="80" y="280" width="40" height="40"/><rect x="160" y="280" width="40" height="40"/><rect x="240" y="280" width="40" height="40"/>
+    </g>
+
+    <!-- Attack arrow Td3 -> h7 -->
+    <line x1="140" y1="220" x2="294" y2="66" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="5,4"/>
+    <circle cx="300" cy="60" r="16" fill="none" stroke="#ef4444" stroke-width="2"/>
+
+    <!-- Rank & File labels -->
+    <g font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">
+      <text x="-14" y="25">8</text><text x="-14" y="65">7</text><text x="-14" y="105">6</text><text x="-14" y="145">5</text>
+      <text x="-14" y="185">4</text><text x="-14" y="225">3</text><text x=" -14" y="265">2</text><text x="-14" y="305">1</text>
+      <text x="20" y="338">a</text><text x="60" y="338">b</text><text x="100" y="338">c</text><text x="140" y="338">d</text>
+      <text x="180" y="338">e</text><text x="220" y="338">f</text><text x="260" y="338">g</text><text x="300" y="338">h</text>
+    </g>
+
+    <!-- Pieces (Unicode chess symbols) -->
+    <g font-family="serif" font-size="28" text-anchor="middle" dominant-baseline="central">
+      <!-- Black pieces -->
+      <text x="20" y="20" fill="#0f172a">♜</text><text x="60" y="20" fill="#0f172a">♞</text><text x="100" y="20" fill="#0f172a">♝</text><text x="220" y="20" fill="#0f172a">♜</text><text x="260" y="20" fill="#0f172a">♚</text>
+      <text x="20" y="60" fill="#0f172a">♟</text><text x="60" y="60" fill="#0f172a">♟</text><text x="180" y="60" fill="#0f172a">♛</text><text x="220" y="60" fill="#0f172a">♟</text><text x="260" y="60" fill="#0f172a">♟</text><text x="300" y="60" fill="#0f172a">♟</text>
+      <text x="180" y="100" fill="#0f172a">♟</text>
+      <text x="140" y="140" fill="#0f172a">♟</text>
+      <text x="100" y="180" fill="#0f172a">♟</text>
+      <!-- White pieces -->
+      <text x="180" y="140" fill="#1d4ed8">♙</text>
+      <text x="140" y="180" fill="#1d4ed8">♙</text><text x="260" y="180" fill="#1d4ed8">♕</text>
+      <text x="100" y="220" fill="#1d4ed8">♙</text><text x="140" y="220" fill="#1d4ed8">♗</text><text x="220" y="220" fill="#1d4ed8">♘</text>
+      <text x="20" y="260" fill="#1d4ed8">♙</text><text x="100" y="260" fill="#1d4ed8">♙</text><text x="220" y="260" fill="#1d4ed8">♙</text><text x="260" y="260" fill="#1d4ed8">♙</text><text x="300" y="260" fill="#1d4ed8">♙</text>
+      <text x="20" y="300" fill="#1d4ed8">♖</text><text x="180" y="300" fill="#1d4ed8">♔</text><text x="300" y="300" fill="#1d4ed8">♖</text>
+    </g>
+  </g>
+  <text x="210" y="410" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Đòn thí tượng phá mặt thành: 1. Txh7+! Vxh7 2. Hh5+ Vg8 3. Mg5</text>
+</svg>
