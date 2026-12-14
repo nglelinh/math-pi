@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 230" width="350" height="230">
+  <defs>
+    <style>
+      text { font-family: "Times New Roman", serif; font-size: 14px; fill: #1e293b; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .sm { font-size: 12px; }
+      .xs { font-size: 10px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    
+  </defs>
+  <rect width="350" height="230" fill="#ffffff"/>
+<rect x="15" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 23,29 L 23,20 L 32,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="31,16 37,20 31,24" fill="#ffffff"/><rect x="47" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 55,29 L 55,20 L 64,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="63,16 69,20 63,24" fill="#ffffff"/><rect x="79" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 87,29 L 87,20 L 96,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="95,16 101,20 95,24" fill="#ffffff"/><rect x="111" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 119,29 L 119,20 L 128,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="127,16 133,20 127,24" fill="#ffffff"/><rect x="143" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 161,29 L 161,20 L 152,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="153,16 147,20 153,24" fill="#ffffff"/><rect x="175" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 193,29 L 193,20 L 184,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="185,16 179,20 185,24" fill="#ffffff"/><rect x="207" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 215,29 L 215,20 L 224,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="223,16 229,20 223,24" fill="#ffffff"/><rect x="239" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 247,29 L 247,20 L 256,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="255,16 261,20 255,24" fill="#ffffff"/><rect x="271" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 279,29 L 279,20 L 288,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="287,16 293,20 287,24" fill="#ffffff"/><rect x="303" y="12" width="26" height="22" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/><path d="M 321,29 L 321,20 L 312,20" fill="none" stroke="#ffffff" stroke-width="2.5"/><polygon points="313,16 307,20 313,24" fill="#ffffff"/>
+  <g transform="translate(175,135)">
+    <line x1="0" y1="-65" x2="0" y2="65" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="-65" y1="0" x2="65" y2="0" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="-45" y1="-45" x2="45" y2="45" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="-45" y1="45" x2="45" y2="-45" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <polygon points="0,-58 6,-10 0,-18 -6,-10" fill="#1e293b"/>
+    <text x="0" y="-72" text-anchor="middle" class="bold sans sm">Bắc</text>
+    <text x="0" y="82" text-anchor="middle" class="bold sans sm">Nam</text>
+    <text x="74" y="4" text-anchor="start" class="bold sans sm">Đông</text>
+    <text x="-74" y="4" text-anchor="end" class="bold sans sm">Tây</text>
+    <text x="50" y="-48" class="sans xs">Đông Bắc</text>
+    <text x="-50" y="-48" text-anchor="end" class="sans xs">Tây Bắc</text>
+    <text x="50" y="55" class="sans xs">Đông Nam</text>
+    <text x="-50" y="55" text-anchor="end" class="sans xs">Tây Nam</text>
+  </g>
+
+</svg>

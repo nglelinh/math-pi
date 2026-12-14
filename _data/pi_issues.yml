@@ -3399,3 +3399,318 @@ issues:
     title: Ưu thế hai tượng
     pages: 60-64
     url: /pi/tap4-so10/uu-the-hai-tuong/
+- slug: tap5-so03
+  volume: 5
+  issue: '3'
+  year: 2021
+  label: Tập 5 · Số 3
+  title: Tạp chí Pi — Tập 5 · Số 3 (Tháng 3/2021)
+  pages: '68'
+  cover: /public/pi/tap5-so03/photos/cover.webp
+  url: /pi/tap5-so03/
+  articles:
+  - slug: 01-phep-lat-penrose
+    section: Đường vào Toán học
+    title: 'Phép lát Penrose: Những miếng lát "thần giao cách cảm"'
+    pages: 2–11
+    url: /pi/tap5-so03/01-phep-lat-penrose/
+  - slug: 02-mot-vu-tru-hai-hoa
+    section: Quán Toán
+    title: Một vũ trụ hài hòa khơi nguồn bao sáng tạo!
+    pages: 12–15
+    url: /pi/tap5-so03/02-mot-vu-tru-hai-hoa/
+  - slug: 03-toan-cua-bi
+    section: Toán của Bi
+    title: Toán của Bi — Phi vụ Triệu đô, Các bài toán cho học sinh nhỏ tuổi và Lời giải số 11/2020
+    pages: 16–20
+    url: /pi/tap5-so03/03-toan-cua-bi/
+  - slug: 04-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học (P481–P490 và Giải bài kỳ trước P451–P460)
+    pages: 21–33
+    url: /pi/tap5-so03/04-thach-thuc-toan-hoc/
+  - slug: 05-xung-quanh-bai-toan-canh-dong-thanh-long
+    section: Học cùng Pi
+    title: Xung quanh bài toán Cánh đồng Thanh long
+    pages: 34–40
+    url: /pi/tap5-so03/05-xung-quanh-bai-toan-canh-dong-thanh-long/
+  - slug: 06-ve-cac-bai-toan-hsg-toan-quoc-gia-2020-2021
+    section: Các kỳ thi Toán
+    title: Về các bài toán trong kỳ thi HSG Toán quốc gia năm 2020-2021
+    pages: 41–51
+    url: /pi/tap5-so03/06-ve-cac-bai-toan-hsg-toan-quoc-gia-2020-2021/
+  - slug: 07-loi-giai-mon-toan-tu-tai-phap-2019-phan-2
+    section: Các kỳ thi Toán
+    title: Lời giải bài thi môn Toán dành cho học sinh phân ban Khoa học trong kỳ thi Tú tài nước Pháp năm 2019 (Phần II)
+    pages: 52–57
+    url: /pi/tap5-so03/07-loi-giai-mon-toan-tu-tai-phap-2019-phan-2/
+  - slug: 08-muoi-du-doan-vi-dai-nhat-trong-nganh-vat-ly-phan-1
+    section: Tìm hiểu Khoa học
+    title: Mười dự đoán vĩ đại nhất trong ngành Vật lý (Phần I)
+    pages: 58–61
+    url: /pi/tap5-so03/08-muoi-du-doan-vi-dai-nhat-trong-nganh-vat-ly-phan-1/
+  - slug: 09-mot-so-bay-co-ban-trong-co-vua-phan-1
+    section: Góc cờ
+    title: Một số bẫy cơ bản trong cờ Vua (Phần I)
+    pages: 62–63
+    url: /pi/tap5-so03/09-mot-so-bay-co-ban-trong-co-vua-phan-1/
+  - slug: 10-do-vui-va-ban-bien-tap
+    section: Tòa soạn
+    title: Đố vui, Tìm đọc trong số này và Ban biên tập
+    pages: '64'
+    url: /pi/tap5-so03/10-do-vui-va-ban-bien-tap/
+- slug: tap5-so04
+  volume: 5
+  issue: '4'
+  year: 2021
+  label: Tập 5 · Số 4
+  title: Tạp chí Pi — Tập 5 · Số 4 (Tháng 4/2021)
+  pages: '68'
+  cover: /public/pi/tap5-so04/photos/cover.webp
+  url: /pi/tap5-so04/
+  articles:
+  - slug: 01-mo-hinh-sir-ve-su-lan-truyen-cua-dich-benh
+    section: Toán học và Cuộc sống
+    title: Mô hình SIR về sự lan truyền của dịch bệnh
+    pages: 2-5
+    url: /pi/tap5-so04/mo-hinh-sir-ve-su-lan-truyen-cua-dich-benh/
+  - slug: 02-phuong-an-tinh-tien-cat-toc
+    section: Quán Toán
+    title: Phương án tính tiền cắt tóc
+    pages: '6'
+    url: /pi/tap5-so04/phuong-an-tinh-tien-cat-toc/
+  - slug: 03-meo-dem-hinh-dem-hinh-lap-phuong
+    section: Toán của Bi
+    title: “Mẹo” đếm hình, đếm hình lập phương
+    pages: 8-12
+    url: /pi/tap5-so04/meo-dem-hinh-dem-hinh-lap-phuong/
+  - slug: 04-van-bai-cung-tham-tu
+    section: Toán của Bi
+    title: Ván bài cùng thám tử
+    pages: '13'
+    url: /pi/tap5-so04/van-bai-cung-tham-tu/
+  - slug: 05-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 13-14
+    url: /pi/tap5-so04/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 06-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 12 năm 2020)
+    pages: 14-16
+    url: /pi/tap5-so04/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-thach-thuc-toan-hoc-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Thách thức kỳ này (P491–P500)
+    pages: 17-18
+    url: /pi/tap5-so04/thach-thuc-toan-hoc-de-ra-ky-nay/
+  - slug: 08-thach-thuc-toan-hoc-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P461–P470)
+    pages: 19-29
+    url: /pi/tap5-so04/thach-thuc-toan-hoc-giai-bai-ky-truoc/
+  - slug: 09-mot-so-bai-toan-dung-hinh-va-quy-tich-lien-quan-den-cac-duong-conic-cua-van-schooten
+    section: Học cùng Pi
+    title: Một số bài toán dựng hình và quỹ tích liên quan đến các đường conic của Van Schooten
+    pages: 30-34
+    url: /pi/tap5-so04/mot-so-bai-toan-dung-hinh-va-quy-tich-lien-quan-den-cac-duong-conic-cua-van-schooten/
+  - slug: 10-phong-trao-olympic-toan-o-singapore
+    section: Các kỳ thi toán
+    title: Phong trào Olympic toán ở Singapore
+    pages: 35-38
+    url: /pi/tap5-so04/phong-trao-olympic-toan-o-singapore/
+  - slug: 11-nuoc-my-chon-va-luyen-doi-tuyen-thi-toan-quoc-te-imo-the-nao
+    section: Diễn đàn dạy và học Toán
+    title: Nước Mỹ chọn và luyện đội tuyển thi toán quốc tế (IMO) thế nào?
+    pages: 39-44
+    url: /pi/tap5-so04/nuoc-my-chon-va-luyen-doi-tuyen-thi-toan-quoc-te-imo-the-nao/
+  - slug: 12-nguoi-thay-dan-dat-doi-tuyen-toan-cua-my-tro-lai-dinh-cao
+    section: Diễn đàn dạy và học Toán
+    title: Người thầy dẫn dắt đội tuyển toán của Mỹ trở lại đỉnh cao
+    pages: 45-49
+    url: /pi/tap5-so04/nguoi-thay-dan-dat-doi-tuyen-toan-cua-my-tro-lai-dinh-cao/
+  - slug: 13-cong-thuc-nghiem-phuong-trinh-bac-ba-so-phuc-va-ly-thuyet-galois
+    section: Lịch sử Toán học
+    title: Công thức nghiệm phương trình bậc ba, số phức và lý thuyết Galois
+    pages: 50-57
+    url: /pi/tap5-so04/cong-thuc-nghiem-phuong-trinh-bac-ba-so-phuc-va-ly-thuyet-galois/
+  - slug: 14-muoi-du-doan-vi-dai-nhat-trong-nganh-vat-ly-phan-ii
+    section: Tìm hiểu Khoa học
+    title: Mười dự đoán vĩ đại nhất trong ngành Vật lý (Phần II)
+    pages: 58-61
+    url: /pi/tap5-so04/muoi-du-doan-vi-dai-nhat-trong-nganh-vat-ly-phan-ii/
+  - slug: 15-quan-tuong-cho-voi-xem-thuong
+    section: Góc Cờ
+    title: Quân tượng chớ vội xem thường
+    pages: 62-64
+    url: /pi/tap5-so04/quan-tuong-cho-voi-xem-thuong/
+- slug: tap5-so05
+  volume: 5
+  issue: '5'
+  year: 2021
+  label: Tập 5 · Số 5
+  title: Tạp chí Pi — Tập 5 · Số 5 (Tháng 5/2021)
+  pages: '68'
+  cover: /public/pi/tap5-so05/photos/cover.webp
+  url: /pi/tap5-so05/
+  articles:
+  - slug: 01-tim-kiem-con-ngua-mot-sung
+    section: Toán học và Cuộc sống
+    title: Tìm kiếm con ngựa một sừng
+    pages: 2–4
+    url: /pi/tap5-so05/tim-kiem-con-ngua-mot-sung/
+  - slug: 02-tiep-tuyen-cua-cac-duong-conic-trong-mot-so-bai-toan-vat-ly-phan-1
+    section: Toán học và Cuộc sống
+    title: Tiếp tuyến của các đường conic trong một số bài toán vật lý (Phần 1)
+    pages: 5–9
+    url: /pi/tap5-so05/tiep-tuyen-cua-cac-duong-conic-trong-mot-so-bai-toan-vat-ly-phan-1/
+  - slug: 03-nghien-cuu-sinh-giai-bai-toan-hang-thap-ky-cua-conway-trong-ly-thuyet-nut
+    section: Đường vào Toán học
+    title: Nghiên cứu sinh giải bài toán hàng thập kỷ của Conway trong lý thuyết nút
+    pages: 10–15
+    url: /pi/tap5-so05/nghien-cuu-sinh-giai-bai-toan-hang-thap-ky-cua-conway-trong-ly-thuyet-nut/
+  - slug: 04-nhung-kho-bau-toan-hoc-cua-sid-sackson-phan-1
+    section: Quán Toán
+    title: Những kho báu toán học của Sid Sackson (Phần 1)
+    pages: 16–19
+    url: /pi/tap5-so05/nhung-kho-bau-toan-hoc-cua-sid-sackson-phan-1/
+  - slug: 05-giai-dap-bai-do-tim-mat-khau
+    section: Quán Toán
+    title: Giải đáp bài Dò tìm mật khẩu (Pi số tháng 3/2019)
+    pages: 20–21
+    url: /pi/tap5-so05/giai-dap-bai-do-tim-mat-khau/
+  - slug: 06-choi-cung-toan-voi-funny-math
+    section: Toán của Bi
+    title: Chơi cùng toán với Funny Math
+    pages: 22–25
+    url: /pi/tap5-so05/choi-cung-toan-voi-funny-math/
+  - slug: 07-vi-tham-tu-an-danh
+    section: Toán của Bi
+    title: Vị thám tử ẩn danh
+    pages: '26'
+    url: /pi/tap5-so05/vi-tham-tu-an-danh/
+  - slug: 08-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: '27'
+    url: /pi/tap5-so05/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 09-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (số 1-2/2021)
+    pages: 28–29
+    url: /pi/tap5-so05/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 10-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 30–43
+    url: /pi/tap5-so05/thach-thuc-toan-hoc/
+  - slug: 11-ve-ky-thi-olympic-toan-titan
+    section: Các kỳ thi Toán
+    title: Về kỳ thi Olympic Toán Titan
+    pages: 44–46
+    url: /pi/tap5-so05/ve-ky-thi-olympic-toan-titan/
+  - slug: 12-ba-duong-conic-voi-toan-pho-thong
+    section: Diễn đàn Dạy và Học Toán
+    title: Ba đường conic với toán phổ thông
+    pages: 47–52
+    url: /pi/tap5-so05/ba-duong-conic-voi-toan-pho-thong/
+  - slug: 13-bai-toan-basel
+    section: Lịch sử Toán học
+    title: Bài toán Basel
+    pages: 53–56
+    url: /pi/tap5-so05/bai-toan-basel/
+  - slug: 14-truyen-dong-cac-dang
+    section: Tìm hiểu khoa học
+    title: Truyền động các đăng
+    pages: 57–60
+    url: /pi/tap5-so05/truyen-dong-cac-dang/
+  - slug: 15-mot-so-bay-co-ban-trong-co-vua-phan-2
+    section: Góc Cờ
+    title: Một số bẫy cơ bản trong cờ vua (Phần 2)
+    pages: 61–63
+    url: /pi/tap5-so05/mot-so-bay-co-ban-trong-co-vua-phan-2/
+  - slug: 16-do-vui
+    section: Đố vui
+    title: Đố vui
+    pages: '64'
+    url: /pi/tap5-so05/do-vui/
+- slug: tap5-so06
+  volume: 5
+  issue: '6'
+  year: 2021
+  label: Tập 5 · Số 6
+  title: Tạp chí Pi — Tập 5 · Số 6 (Tháng 6/2021)
+  pages: '68'
+  cover: /public/pi/tap5-so06/photos/cover.webp
+  url: /pi/tap5-so06/
+  articles:
+  - slug: 01-tiep-tuyen-cua-cac-duong-conic-phan-ii
+    section: Toán học và Cuộc sống
+    title: 'Tiếp tuyến của các đường conic trong một số bài toán vật lý (Phần II: Tiếp tuyến của đường ellipse)'
+    pages: 2-7
+    url: /pi/tap5-so06/tiep-tuyen-cua-cac-duong-conic-phan-ii/
+  - slug: 02-bai-toan-cat-da-hoa-cuong-malfatti
+    section: Đường vào Toán học
+    title: Bài toán cắt đá hoa cương Malfatti
+    pages: 8-14
+    url: /pi/tap5-so06/bai-toan-cat-da-hoa-cuong-malfatti/
+  - slug: 03-nhung-kho-bau-toan-hoc-cua-sid-sackson-phan-ii
+    section: Quán Toán
+    title: 'Những kho báu toán học của Sid Sackson (Phần II: Các trò chơi Springerle, Bowling Solitaire và Lời kết)'
+    pages: 16-20
+    url: /pi/tap5-so06/nhung-kho-bau-toan-hoc-cua-sid-sackson-phan-ii/
+  - slug: 04-nguyen-ly-dirichlet
+    section: Toán của Bi
+    title: Nguyên lý Dirichlet
+    pages: 21-26
+    url: /pi/tap5-so06/nguyen-ly-dirichlet/
+  - slug: 05-ao-thuat-gia-xp
+    section: Toán của Bi
+    title: Ảo thuật gia XP
+    pages: '27'
+    url: /pi/tap5-so06/ao-thuat-gia-xp/
+  - slug: 06-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: '28'
+    url: /pi/tap5-so06/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 3 năm 2021)
+    pages: 29-31
+    url: /pi/tap5-so06/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 08-thach-thuc-toan-hoc-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P511–P520)
+    pages: 32-33
+    url: /pi/tap5-so06/thach-thuc-toan-hoc-de-ra-ky-nay/
+  - slug: 09-thach-thuc-toan-hoc-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P481–P490)
+    pages: 34-42
+    url: /pi/tap5-so06/thach-thuc-toan-hoc-giai-bai-ky-truoc/
+  - slug: 10-mot-vai-tinh-chat-so-hoc-cua-cac-he-so-to-hop
+    section: Học cùng Pi
+    title: Một vài tính chất số học của hệ số tổ hợp
+    pages: 43-49
+    url: /pi/tap5-so06/mot-vai-tinh-chat-so-hoc-cua-cac-he-so-to-hop/
+  - slug: 11-einstein-ban-ve-giao-duc-tu-duy-doc-lap-de-thanh-cong
+    section: Diễn đàn Dạy và Học toán
+    title: 'Einstein bàn về giáo dục: Tư duy độc lập để thành công'
+    pages: 50-55
+    url: /pi/tap5-so06/einstein-ban-ve-giao-duc-tu-duy-doc-lap-de-thanh-cong/
+  - slug: 12-giao-duc-stem-o-vung-cao-trai-nghiem-tai-huyen-bao-thang
+    section: Đời sống Toán học
+    title: 'Giáo dục STEM ở vùng cao: Trải nghiệm tại huyện Bảo Thắng'
+    pages: 56-60
+    url: /pi/tap5-so06/giao-duc-stem-o-vung-cao-trai-nghiem-tai-huyen-bao-thang/
+  - slug: 13-dung-ma-tung-hoanh-doat-giang-san
+    section: Góc Cờ
+    title: Dụng mã tung hoành đoạt giang san
+    pages: 61-63
+    url: /pi/tap5-so06/dung-ma-tung-hoanh-doat-giang-san/
+  - slug: 14-do-vui
+    section: Đố vui
+    title: Đố vui
+    pages: '64'
+    url: /pi/tap5-so06/do-vui/

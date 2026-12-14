@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195" width="300" height="195">
+  <defs>
+    <style>
+      text { font-family: "Times New Roman", serif; font-size: 14px; fill: #1e293b; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .sm { font-size: 12px; }
+      .xs { font-size: 10px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    
+  </defs>
+  <rect width="300" height="195" fill="#ffffff"/>
+
+  <line x1="40" y1="40" x2="100" y2="40" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="40" y1="40" x2="40" y2="100" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="40" y1="100" x2="100" y2="100" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="97" y1="40" x2="97" y2="100" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="103" y1="40" x2="103" y2="100" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="40" cy="40" r="14" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="40" y="45" text-anchor="middle" class="bold">2</text>
+  <circle cx="100" cy="40" r="14" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="100" y="45" text-anchor="middle" class="bold">3</text>
+  <circle cx="40" cy="100" r="14" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="40" y="105" text-anchor="middle" class="bold">2</text>
+  <circle cx="100" cy="100" r="14" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="100" y="105" text-anchor="middle" class="bold">3</text>
+  <text x="70" y="135" text-anchor="middle" class="sans sm bold">đúng</text>
+
+  <line x1="190" y1="30" x2="250" y2="75" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="250" y1="30" x2="190" y2="75" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="246" y1="120" x2="246" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="250" y1="120" x2="250" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="254" y1="120" x2="254" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="190" cy="30" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="190" y="35" text-anchor="middle" class="bold">2</text>
+  <circle cx="250" cy="30" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="250" y="35" text-anchor="middle" class="bold">3</text>
+  <circle cx="190" cy="75" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="190" y="80" text-anchor="middle" class="bold">2</text>
+  <circle cx="250" cy="75" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="250" y="80" text-anchor="middle" class="bold">3</text>
+  <circle cx="190" cy="120" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="190" y="125" text-anchor="middle" class="bold">2</text>
+  <circle cx="250" cy="120" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="250" y="125" text-anchor="middle" class="bold">3</text>
+  <circle cx="190" cy="165" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="190" y="170" text-anchor="middle" class="bold">2</text>
+  <circle cx="250" cy="165" r="13" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><text x="250" y="170" text-anchor="middle" class="bold">3</text>
+  <line x1="170" y1="15" x2="270" y2="180" stroke="#dc2626" stroke-width="2"/>
+  <line x1="270" y1="15" x2="170" y2="180" stroke="#dc2626" stroke-width="2"/>
+  <text x="220" y="102" text-anchor="middle" class="sans sm bold" fill="#dc2626">sai</text>
+
+</svg>

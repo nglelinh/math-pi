@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" fill="#ffffff"/>
+  <text x="170" y="24" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">Các mặt đa giác đều (60°, 90°, 108°)</text>
+  <!-- Triangle -->
+  <polygon points="75,52 40,115 110,115" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="75" y="138" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Tam giác đều (60°)</text>
+  <!-- Square -->
+  <rect x="145" y="55" width="60" height="60" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="175" y="138" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Hình vuông (90°)</text>
+  <!-- Pentagon -->
+  <polygon points="285.0,56.0 317.3,79.5 305.0,117.5 265.0,117.5 252.7,79.5" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="285" y="138" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Ngũ giác đều (108°)</text>
+  <!-- T-shaped Cube Net -->
+  <text x="465" y="24" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">Lưới (net) hình lập phương</text>
+  <g transform="translate(415, 42)">
+    <rect x="0" y="0" width="32" height="32" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="32" y="0" width="32" height="32" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="64" y="0" width="32" height="32" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="32" y="32" width="32" height="32" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="32" y="64" width="32" height="32" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="32" y="96" width="32" height="32" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/>
+  </g>
+</svg>

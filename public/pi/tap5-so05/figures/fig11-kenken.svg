@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 255" width="255" height="255">
+  <defs>
+    <style>
+      text { font-family: "Times New Roman", serif; font-size: 14px; fill: #1e293b; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .sm { font-size: 12px; }
+      .xs { font-size: 10px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    
+  </defs>
+  <rect width="255" height="255" fill="#ffffff"/>
+<rect x="15" y="15" width="225" height="225" fill="#fff" stroke="#1e293b" stroke-width="2.5"/><line x1="60" y1="15" x2="60" y2="240" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="15" y1="60" x2="240" y2="60" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="105" y1="15" x2="105" y2="240" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="15" y1="105" x2="240" y2="105" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="150" y1="15" x2="150" y2="240" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="15" y1="150" x2="240" y2="150" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="195" y1="15" x2="195" y2="240" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="15" y1="195" x2="240" y2="195" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/><line x1="15" y1="60" x2="60" y2="60" stroke="#1e293b" stroke-width="2.3"/><line x1="60" y1="60" x2="60" y2="15" stroke="#1e293b" stroke-width="2.3"/><line x1="15" y1="60" x2="105" y2="60" stroke="#1e293b" stroke-width="2.3"/><line x1="105" y1="60" x2="105" y2="105" stroke="#1e293b" stroke-width="2.3"/><line x1="150" y1="15" x2="150" y2="60" stroke="#1e293b" stroke-width="2.3"/><line x1="150" y1="60" x2="195" y2="60" stroke="#1e293b" stroke-width="2.3"/><line x1="195" y1="60" x2="195" y2="105" stroke="#1e293b" stroke-width="2.3"/><line x1="195" y1="105" x2="240" y2="105" stroke="#1e293b" stroke-width="2.3"/><line x1="15" y1="105" x2="60" y2="105" stroke="#1e293b" stroke-width="2.3"/><line x1="60" y1="60" x2="60" y2="150" stroke="#1e293b" stroke-width="2.3"/><line x1="105" y1="60" x2="150" y2="60" stroke="#1e293b" stroke-width="2.3"/><line x1="195" y1="60" x2="195" y2="105" stroke="#1e293b" stroke-width="2.3"/><line x1="15" y1="150" x2="60" y2="150" stroke="#1e293b" stroke-width="2.3"/><line x1="60" y1="150" x2="105" y2="150" stroke="#1e293b" stroke-width="2.3"/><line x1="105" y1="105" x2="105" y2="150" stroke="#1e293b" stroke-width="2.3"/><line x1="150" y1="105" x2="150" y2="195" stroke="#1e293b" stroke-width="2.3"/><line x1="150" y1="150" x2="195" y2="150" stroke="#1e293b" stroke-width="2.3"/><line x1="195" y1="105" x2="195" y2="195" stroke="#1e293b" stroke-width="2.3"/><line x1="15" y1="195" x2="105" y2="195" stroke="#1e293b" stroke-width="2.3"/><line x1="105" y1="150" x2="105" y2="240" stroke="#1e293b" stroke-width="2.3"/><line x1="60" y1="195" x2="60" y2="240" stroke="#1e293b" stroke-width="2.3"/><line x1="150" y1="195" x2="195" y2="195" stroke="#1e293b" stroke-width="2.3"/><line x1="195" y1="195" x2="195" y2="240" stroke="#1e293b" stroke-width="2.3"/><line x1="195" y1="150" x2="240" y2="150" stroke="#1e293b" stroke-width="2.3"/><text x="20" y="30" class="sans sm bold">40×</text><text x="155" y="30" class="sans sm bold">8+</text><text x="20" y="75" class="sans sm bold">10+</text><text x="110" y="75" class="sans sm bold">60×</text><text x="20" y="120" class="sans sm bold">4÷</text><text x="200" y="120" class="sans sm bold">1−</text><text x="65" y="165" class="sans sm bold">11+</text><text x="200" y="165" class="sans sm bold">12+</text><text x="37" y="48" text-anchor="middle" class="sans bold">5</text><text x="82" y="93" text-anchor="middle" class="sans bold">3</text><text x="127" y="138" text-anchor="middle" class="sans bold">4</text><text x="172" y="138" text-anchor="middle" class="sans bold">A</text><text x="172" y="183" text-anchor="middle" class="sans bold">1</text><text x="82" y="228" text-anchor="middle" class="sans bold">B</text><text x="217" y="228" text-anchor="middle" class="sans bold">2</text>
+</svg>

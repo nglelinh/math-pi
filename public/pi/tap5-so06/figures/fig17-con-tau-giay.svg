@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="92" y1="15" x2="268" y2="15" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="31" x2="268" y2="31" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="47" x2="268" y2="47" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="63" x2="268" y2="63" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="79" x2="268" y2="79" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="95" x2="268" y2="95" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="111" x2="268" y2="111" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="127" x2="268" y2="127" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="143" x2="268" y2="143" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="159" x2="268" y2="159" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="175" x2="268" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="92" y1="15" x2="92" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="108" y1="15" x2="108" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="124" y1="15" x2="124" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="140" y1="15" x2="140" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="156" y1="15" x2="156" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="172" y1="15" x2="172" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="188" y1="15" x2="188" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="204" y1="15" x2="204" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="220" y1="15" x2="220" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="236" y1="15" x2="236" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="252" y1="15" x2="252" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+<line x1="268" y1="15" x2="268" y2="175" stroke="#cbd5e1" stroke-width="0.8"/>
+
+<rect x="92" y="15" width="176" height="160" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+<polygon points="172,15 188,15 188,31 204,31 204,47 220,47 220,63 236,63 236,79 252,79 252,95 268,95 268,111 188,111 188,127 268,127 268,143 252,143 252,159 220,159 220,175 124,175 124,159 108,159 108,143 92,143 92,127 172,127 172,111 108,111 108,95 172,95 172,15" fill="#f8fafc" fill-opacity="0.4" stroke="#1e293b" stroke-width="1.8"/>
+</svg>

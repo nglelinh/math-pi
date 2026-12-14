@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 182" width="360" height="182">
+  <defs>
+    <style>
+      text { font-family: "Times New Roman", serif; font-size: 14px; fill: #1e293b; }
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .sm { font-size: 12px; }
+      .xs { font-size: 10px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    
+  </defs>
+  <rect width="360" height="182" fill="#ffffff"/>
+
+    <rect x="52" y="52" width="76" height="62" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" rx="4"/>
+    <path d="M 52,65 C 22,65 22,22 90,22 C 158,22 158,65 128,65" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M 52,102 C 22,102 22,145 90,145 C 158,145 158,102 128,102" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M 72,52 C 72,34 108,34 108,52" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M 72,114 C 72,132 108,132 108,114" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    
+        <path d="M 52,65 Q 90,83 128,102" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <path d="M 52,102 Q 90,83 128,65" fill="none" stroke="#ffffff" stroke-width="6"/>
+        <path d="M 52,102 Q 90,83 128,65" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <path d="M 72,52 Q 90,83 108,114" fill="none" stroke="#ffffff" stroke-width="6"/>
+        <path d="M 72,52 Q 90,83 108,114" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <path d="M 108,52 Q 90,83 72,114" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <text x="90" y="168" text-anchor="middle" class="bold sans sm">Nút Conway</text>
+    <rect x="232" y="52" width="76" height="62" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" rx="4"/>
+    <path d="M 232,65 C 202,65 202,22 270,22 C 338,22 338,65 308,65" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M 232,102 C 202,102 202,145 270,145 C 338,145 338,102 308,102" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M 252,52 C 252,34 288,34 288,52" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M 252,114 C 252,132 288,132 288,114" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    
+        <path d="M 232,102 Q 270,83 308,65" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <path d="M 232,65 Q 270,83 308,102" fill="none" stroke="#ffffff" stroke-width="6"/>
+        <path d="M 232,65 Q 270,83 308,102" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <path d="M 288,52 Q 270,83 252,114" fill="none" stroke="#ffffff" stroke-width="6"/>
+        <path d="M 288,52 Q 270,83 252,114" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <path d="M 252,52 Q 270,83 288,114" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+        <text x="270" y="168" text-anchor="middle" class="bold sans sm">Nút Kinoshita–Terasaka</text>
+</svg>
