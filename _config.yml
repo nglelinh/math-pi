@@ -1,14 +1,13 @@
 # ─────────────────────────────────────────────────────────────────────
-# New course? Change the lines marked CHANGE ME (see README.md checklist).
+# Tạp chí Pi (math-pi)
 # ─────────────────────────────────────────────────────────────────────
 
 # Setup
 title:               "Tạp chí Pi"
-description:         "Kho số hóa Tạp chí Pi (Hội Toán học Việt Nam): đầy đủ bài viết, công thức LaTeX và hình vẽ vector SVG."
-url:                 https://nglelinh.github.io               # CHANGE ME if the repo is not under nglelinh
-baseurl:             '/math-pi'
-imgurl:              https://nglelinh.github.io/math-pi/img
-repository:          nglelinh/math-pi
+description:         "Kho số hoá Tạp chí Pi: các bài viết toán học có công thức LaTeX và hình vẽ."
+url:                 "https://math-pi.pages.dev"
+baseurl:             ""
+imgurl:              /img
 paginate:            5
 permalink:           pretty
 
@@ -22,7 +21,7 @@ parallel_localization: true
 t:
   en:
     title: "Pi Magazine"
-    description: "Digitized archive of Pi Magazine (Vietnam Mathematical Society)."
+    description: "Digitized articles of Pi magazine, with LaTeX formulas and figures."
     home: "Home"
     chapters: "Chapters"
     language: "Language"
@@ -40,7 +39,7 @@ t:
     open_interactive: "Open the interactive in a new window"
   vi:
     title: "Tạp chí Pi"
-    description: "Kho số hóa Tạp chí Pi (Hội Toán học Việt Nam)."
+    description: "Kho số hoá Tạp chí Pi: các bài viết toán học có công thức LaTeX và hình vẽ."
     home: "Trang chủ"
     chapters: "Các chương"
     language: "Ngôn ngữ"
@@ -101,7 +100,9 @@ exclude:
   - functions
   - tests
   - MEZON_LOGIN.md
-  - scripts/mezon
+  - scripts
+  - LICENSE.md
+  - tools
 
 # Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
 # _config.cloudflare.yml turns it on for the Cloudflare build.
