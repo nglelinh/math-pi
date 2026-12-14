@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" role="img" aria-label="Tam giác ABC với hình chiếu b' và c'">
+  <rect width="280" height="185" fill="#ffffff"/>
+  <polygon points="105,30 45,155 245,155" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="105" y1="30" x2="105" y2="155" stroke="#1e293b" stroke-width="1.2"/>
+  <polyline points="105,147 113,147 113,155" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="105" y="22" text-anchor="middle">A</text>
+    <text x="32" y="160">B</text>
+    <text x="252" y="160">C</text>
+    <text x="105" y="170" text-anchor="middle">H</text>
+    <text x="66" y="88">c</text>
+    <text x="180" y="88">b</text>
+    <text x="112" y="100">h</text>
+    <text x="75" y="150" text-anchor="middle">c′</text>
+    <text x="175" y="150" text-anchor="middle">b′</text>
+    <text x="145" y="170" text-anchor="middle">a</text>
+  </g>
+</svg>

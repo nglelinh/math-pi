@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<rect x="30" y="30" width="240" height="240" fill="#fde68a" stroke="#111" stroke-width="1.5"/>
+<line x1="30" y1="70" x2="270" y2="70" stroke="#333" stroke-width="1"/>
+<line x1="70" y1="30" x2="70" y2="270" stroke="#333" stroke-width="1"/>
+<line x1="30" y1="110" x2="270" y2="110" stroke="#333" stroke-width="1"/>
+<line x1="110" y1="30" x2="110" y2="270" stroke="#333" stroke-width="1"/>
+<line x1="30" y1="150" x2="270" y2="150" stroke="#333" stroke-width="1"/>
+<line x1="150" y1="30" x2="150" y2="270" stroke="#333" stroke-width="1"/>
+<line x1="30" y1="190" x2="270" y2="190" stroke="#333" stroke-width="1"/>
+<line x1="190" y1="30" x2="190" y2="270" stroke="#333" stroke-width="1"/>
+<line x1="30" y1="230" x2="270" y2="230" stroke="#333" stroke-width="1"/>
+<line x1="230" y1="30" x2="230" y2="270" stroke="#333" stroke-width="1"/>
+<defs>
+  <marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+    <path d="M0,1.5 L9,5 L0,8.5 z" fill="#111"/>
+  </marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+    <path d="M0,1.5 L9,5 L0,8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<line x1="150" y1="150" x2="110" y2="70" stroke="#111" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="110" y="64" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">✓</text>
+<line x1="150" y1="150" x2="190" y2="70" stroke="#111" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="190" y="64" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">✓</text>
+<line x1="150" y1="150" x2="230" y2="110" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="238" y="115" font-size="16" font-weight="bold" fill="#dc2626" text-anchor="middle">✗</text>
+<line x1="150" y1="150" x2="230" y2="190" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="238" y="195" font-size="16" font-weight="bold" fill="#dc2626" text-anchor="middle">✗</text>
+<line x1="150" y1="150" x2="190" y2="230" stroke="#111" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="190" y="224" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">✓</text>
+<line x1="150" y1="150" x2="110" y2="230" stroke="#111" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="110" y="224" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">✓</text>
+<line x1="150" y1="150" x2="70" y2="190" stroke="#111" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="70" y="184" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">✓</text>
+<line x1="150" y1="150" x2="70" y2="110" stroke="#111" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="70" y="104" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">✓</text>
+<circle cx="150" cy="150" r="16" fill="#fef3c7" stroke="#451a03" stroke-width="1.8"/>
+<circle cx="150" cy="150" r="13.5" fill="none" stroke="#111" stroke-width="0.9"/>
+<text x="150" y="156" font-size="17" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">馬</text>
+<circle cx="150" cy="70" r="16" fill="#fef3c7" stroke="#451a03" stroke-width="1.8"/>
+<circle cx="150" cy="70" r="13.5" fill="none" stroke="#b91c1c" stroke-width="0.9"/>
+<text x="150" y="76" font-size="17" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">兵</text>
+<circle cx="190" cy="150" r="16" fill="#fef3c7" stroke="#451a03" stroke-width="1.8"/>
+<circle cx="190" cy="150" r="13.5" fill="none" stroke="#b91c1c" stroke-width="0.9"/>
+<text x="190" y="156" font-size="17" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">兵</text>
+<circle cx="110" cy="190" r="16" fill="#fef3c7" stroke="#451a03" stroke-width="1.8"/>
+<circle cx="110" cy="190" r="13.5" fill="none" stroke="#b91c1c" stroke-width="0.9"/>
+<text x="110" y="196" font-size="17" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">兵</text>
+</svg>

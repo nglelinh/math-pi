@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" font-family="system-ui, sans-serif">
+  <rect width="320" height="210" fill="#ffffff" rx="8"/>
+  <!-- Top-left triangle (1, 1) -->
+  <polygon points="55,20 55,90 125,90" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Height dimension 1 -->
+  <line x1="40" y1="20" x2="40" y2="90" stroke="#475569" stroke-width="1"/>
+  <line x1="35" y1="20" x2="45" y2="20" stroke="#475569" stroke-width="1"/>
+  <line x1="35" y1="90" x2="45" y2="90" stroke="#475569" stroke-width="1"/>
+  <text x="30" y="60" text-anchor="middle" font-size="12" fill="#1e293b">1</text>
+  <!-- Width dimension 1 -->
+  <line x1="55" y1="104" x2="125" y2="104" stroke="#475569" stroke-width="1"/>
+  <line x1="55" y1="99" x2="55" y2="109" stroke="#475569" stroke-width="1"/>
+  <line x1="125" y1="99" x2="125" y2="109" stroke="#475569" stroke-width="1"/>
+  <text x="90" y="108" text-anchor="middle" font-size="12" fill="#1e293b" dy="11">1</text>
+
+  <!-- Top-right triangle (1) -->
+  <polygon points="180,20 180,90 250,90" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="180" y1="104" x2="250" y2="104" stroke="#475569" stroke-width="1"/>
+  <line x1="180" y1="99" x2="180" y2="109" stroke="#475569" stroke-width="1"/>
+  <line x1="250" y1="99" x2="250" y2="109" stroke="#475569" stroke-width="1"/>
+  <text x="215" y="108" text-anchor="middle" font-size="12" fill="#1e293b" dy="11">1</text>
+
+  <!-- Bottom-left triangle -->
+  <polygon points="55,125 125,125 55,195" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" font-family="system-ui, sans-serif">
+<rect width="220" height="210" fill="#ffffff" rx="8"/>
+<defs><marker id="v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker></defs>
+<line x1="26" y1="20" x2="194" y2="20" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="26" y1="20" x2="26" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="26" y1="48" x2="194" y2="48" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="54" y1="20" x2="54" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="26" y1="76" x2="194" y2="76" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="82" y1="20" x2="82" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="26" y1="104" x2="194" y2="104" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="110" y1="20" x2="110" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="26" y1="132" x2="194" y2="132" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="138" y1="20" x2="138" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="26" y1="160" x2="194" y2="160" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="166" y1="20" x2="166" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="26" y1="188" x2="194" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="194" y1="20" x2="194" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="54" y1="104" x2="110" y2="132" stroke="#0f172a" stroke-width="1.8" marker-end="url(#v)"/>
+<line x1="54" y1="104" x2="138" y2="76" stroke="#0f172a" stroke-width="1.8" marker-end="url(#v)"/>
+<line x1="166" y1="76" x2="166" y2="48" stroke="#0f172a" stroke-width="1.8" marker-end="url(#v)"/>
+<text x="76.4" y="130.6" font-size="13" font-style="italic" fill="#0f172a">a⃗</text>
+<text x="87.6" y="85.8" font-size="13" font-style="italic" fill="#0f172a">b⃗</text>
+<text x="173.0" y="66.2" font-size="13" font-style="italic" fill="#0f172a">c⃗</text>
+</svg>

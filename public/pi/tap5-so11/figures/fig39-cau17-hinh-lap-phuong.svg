@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 220" role="img" aria-label="Hình lập phương ABCD.A1B1C1D1">
+  <rect width="265" height="220" fill="#ffffff"/>
+  <line x1="60" y1="185" x2="110" y2="145" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="205" y1="145" x2="110" y2="145" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="110" y1="50" x2="110" y2="145" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="107.5" y1="90.0" x2="110" y2="145" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="60,185 155,185 155,90 60,90" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="155,185 205,145 205,50 155,90" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="60,90 155,90 205,50 110,50" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="85.0" y1="70.0" x2="180.0" y2="70.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="180.0" y1="70.0" x2="205" y2="145" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="107.5" y1="90.0" x2="180.0" y2="70.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="107.5" y1="90.0" x2="205" y2="145" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <text x="48" y="197" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">A</text>
+  <text x="161" y="197" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">B</text>
+  <text x="213" y="151" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">C</text>
+  <text x="96" y="149" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">D</text>
+  <text x="44" y="90" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">A₁</text>
+  <text x="161" y="94" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">B₁</text>
+  <text x="213" y="46" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">C₁</text>
+  <text x="104" y="42" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">D₁</text>
+  <text x="77.0" y="62.0" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">E</text>
+  <text x="186.0" y="64.0" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">F</text>
+  <text x="103.5" y="104.0" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">M</text>
+</svg>

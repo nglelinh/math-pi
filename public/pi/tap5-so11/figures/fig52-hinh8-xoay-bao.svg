@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="380" height="190">
+  <defs>
+    <marker id="arr8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="380" height="190" fill="#ffffff"/>
+  <!-- Left: Northern hemisphere (CCW) -->
+  <circle cx="95" cy="88" r="65" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+  <circle cx="95" cy="88" r="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M 145 78 C 145 40, 105 30, 82 46 C 64 58, 66 85, 82 90" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr8)"/>
+  <path d="M 45 98 C 45 136, 85 146, 108 130 C 126 118, 124 91, 108 86" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr8)"/>
+  <text x="95" y="174" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Bán cầu Bắc (ngược kim đồng hồ)</text>
+  <!-- Right: Southern hemisphere (CW) -->
+  <circle cx="285" cy="88" r="65" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+  <circle cx="285" cy="88" r="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M 235 78 C 235 40, 275 30, 298 46 C 316 58, 314 85, 298 90" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr8)"/>
+  <path d="M 335 98 C 335 136, 295 146, 272 130 C 254 118, 256 91, 272 86" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr8)"/>
+  <text x="285" y="174" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Bán cầu Nam (cùng kim đồng hồ)</text>
+</svg>

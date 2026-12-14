@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" width="340" height="310">
+  <defs>
+    <marker id="arr7-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr7-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="340" height="310" fill="#ffffff"/>
+  <circle cx="170" cy="155" r="95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Latitude dividers -->
+  <line x1="75" y1="155" x2="265" y2="155" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="88" y1="107" x2="252" y2="107" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="122" y1="73" x2="218" y2="73" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="88" y1="203" x2="252" y2="203" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="122" y1="237" x2="218" y2="237" stroke="#94a3b8" stroke-width="1"/>
+  <!-- Trade winds (0-30 N/S) -->
+  <path d="M 115 118 Q 105 135 95 148" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <path d="M 155 118 Q 145 135 135 148" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <path d="M 195 118 Q 185 135 175 148" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <path d="M 235 118 Q 225 135 215 148" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <path d="M 115 192 Q 105 175 95 162" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <path d="M 155 192 Q 145 175 135 162" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <path d="M 195 192 Q 185 175 175 162" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <path d="M 235 192 Q 225 175 215 162" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr7-r)"/>
+  <!-- Westerlies (30-60 N/S) -->
+  <path d="M 115 98 Q 130 85 145 78" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr7-b)"/>
+  <path d="M 160 98 Q 175 85 190 78" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr7-b)"/>
+  <path d="M 115 212 Q 130 225 145 232" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr7-b)"/>
+  <path d="M 160 212 Q 175 225 190 232" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr7-b)"/>
+  <!-- Outer convection cells (right & left) -->
+  <path d="M 268 152 Q 288 128 260 105" fill="none" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr7-r)"/>
+  <path d="M 260 103 Q 280 82 230 70" fill="none" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr7-b)"/>
+  <path d="M 268 158 Q 288 182 260 205" fill="none" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr7-r)"/>
+  <path d="M 260 207 Q 280 228 230 240" fill="none" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr7-b)"/>
+  <path d="M 72 152 Q 52 128 80 105" fill="none" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr7-r)"/>
+  <path d="M 80 103 Q 60 82 110 70" fill="none" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr7-b)"/>
+  <path d="M 72 158 Q 52 182 80 205" fill="none" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr7-r)"/>
+  <path d="M 80 207 Q 60 228 110 240" fill="none" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr7-b)"/>
+  <text x="170" y="25" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1e293b">Cực Bắc (90° N)</text>
+  <text x="170" y="295" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1e293b">Cực Nam (90° S)</text>
+  <text x="305" y="159" font-family="sans-serif" font-size="10" fill="#475569">0°</text>
+  <text x="295" y="108" font-family="sans-serif" font-size="10" fill="#475569">30° N</text>
+  <text x="295" y="206" font-family="sans-serif" font-size="10" fill="#475569">30° S</text>
+</svg>

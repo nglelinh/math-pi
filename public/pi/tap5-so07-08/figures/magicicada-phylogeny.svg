@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="320" fill="#fafbfc" rx="8"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Cây phát sinh chủng loại các loài ve Magicicada (chu kỳ 13 và 17 năm)</text>
+
+  <!-- Timeline arrow -->
+  <line x1="60" y1="278" x2="700" y2="278" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="700,274 710,278 700,282" fill="#64748b"/>
+  <text x="85" y="298" text-anchor="middle" font-size="12" fill="#475569">~3 triệu năm trước (tổ tiên chung)</text>
+  <text x="680" y="298" text-anchor="middle" font-size="12" fill="#475569">Hiện tại</text>
+
+  <!-- Tree branches -->
+  <line x1="85" y1="160" x2="210" y2="160" stroke="#334155" stroke-width="3"/>
+  <circle cx="85" cy="160" r="5" fill="#0f172a"/>
+
+  <!-- Split into Decula, Cassini, Decim -->
+  <polyline points="210,160 210,72 370,72" fill="none" stroke="#0284c7" stroke-width="2.5"/>
+  <line x1="210" y1="160" x2="370" y2="160" stroke="#059669" stroke-width="2.5"/>
+  <polyline points="210,160 210,232 370,232" fill="none" stroke="#d97706" stroke-width="2.5"/>
+
+  <!-- Decula -->
+  <polyline points="370,72 370,54 510,54" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <polyline points="370,72 370,90 510,90" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <text x="520" y="58" font-size="13" font-weight="600" fill="#0369a1">M. tredecula (13 năm)</text>
+  <text x="520" y="94" font-size="13" font-weight="600" fill="#0369a1">M. septendecula (17 năm)</text>
+  <text x="290" y="64" text-anchor="middle" font-size="12" font-style="italic" fill="#0284c7">Nhóm Decula</text>
+
+  <!-- Cassini -->
+  <polyline points="370,160 370,142 510,142" fill="none" stroke="#059669" stroke-width="2"/>
+  <polyline points="370,160 370,178 510,178" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="520" y="146" font-size="13" font-weight="600" fill="#047857">M. tredecassini (13 năm)</text>
+  <text x="520" y="182" font-size="13" font-weight="600" fill="#047857">M. cassini (17 năm)</text>
+  <text x="290" y="152" text-anchor="middle" font-size="12" font-style="italic" fill="#059669">Nhóm Cassini</text>
+
+  <!-- Decim -->
+  <polyline points="370,232 370,210 510,210" fill="none" stroke="#d97706" stroke-width="2"/>
+  <line x1="370" y1="232" x2="510" y2="232" stroke="#d97706" stroke-width="2"/>
+  <polyline points="370,232 370,254 510,254" fill="none" stroke="#d97706" stroke-width="2"/>
+  <text x="520" y="214" font-size="13" font-weight="600" fill="#b45309">M. neotredecim (13 năm)</text>
+  <text x="520" y="236" font-size="13" font-weight="600" fill="#b45309">M. tredecim (13 năm)</text>
+  <text x="520" y="258" font-size="13" font-weight="600" fill="#b45309">M. septendecim (17 năm)</text>
+  <text x="290" y="224" text-anchor="middle" font-size="12" font-style="italic" fill="#d97706">Nhóm Decim</text>
+</svg>

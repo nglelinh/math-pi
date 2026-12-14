@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="320" height="260" fill="#ffffff"/>
+  <!-- Pivot -->
+  <circle cx="155" cy="22" r="3" fill="#1e293b"/>
+  <line x1="115" y1="22" x2="195" y2="22" stroke="#1e293b" stroke-width="2"/>
+  <!-- Vertical dashed line -->
+  <line x1="155" y1="22" x2="155" y2="205" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Pendulum wire -->
+  <line x1="155" y1="22" x2="112" y2="178" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Bob -->
+  <circle cx="112" cy="182" r="7" fill="#d97706" stroke="#1e293b" stroke-width="1.3"/>
+  <!-- Floor dial ellipse -->
+  <ellipse cx="155" cy="205" rx="95" ry="32" fill="#f8fafc" fill-opacity="0.7" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Swing planes -->
+  <line x1="65" y1="214" x2="245" y2="196" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="78" y1="190" x2="232" y2="220" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="100" y1="178" x2="210" y2="232" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="132" y1="174" x2="178" y2="236" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <!-- Precession curved arrow -->
+  <path d="M 195 170 A 75 26 0 0 1 255 202" fill="none" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr3)"/>
+  <text x="195" y="164" font-family="sans-serif" font-size="11" fill="#1e293b">1</text>
+  <text x="225" y="172" font-family="sans-serif" font-size="11" fill="#1e293b">2</text>
+  <text x="247" y="186" font-family="sans-serif" font-size="11" fill="#1e293b">3</text>
+  <text x="262" y="205" font-family="sans-serif" font-size="11" fill="#1e293b">6 giờ</text>
+  <!-- Swing arc -->
+  <path d="M 96 168 Q 155 196 212 170" fill="none" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,2" marker-start="url(#arr3)" marker-end="url(#arr3)"/>
+</svg>

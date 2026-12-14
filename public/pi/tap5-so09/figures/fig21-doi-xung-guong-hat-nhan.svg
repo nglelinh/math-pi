@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <radialGradient id="sph" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </radialGradient>
+    <radialGradient id="elec" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="65%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1.5 L9,5 L0,8.5 z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="420" height="260" fill="#fff"/>
+  <!-- Mirror plane -->
+  <polygon points="150,28 340,18 340,185 150,210" fill="#94a3b8" fill-opacity="0.45" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Left (real world) nucleus -->
+  <line x1="110" y1="230" x2="110" y2="112" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+  <circle cx="110" cy="175" r="24" fill="url(#sph)" stroke="#0c4a6e" stroke-width="1"/>
+  <path d="M 74,174 C 74,186 146,186 146,174" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#arr)"/>
+  <!-- Emitted electron (top-left) -->
+  <circle cx="72" cy="128" r="6" fill="url(#elec)" stroke="#14532d" stroke-width="1"/>
+  <line x1="88" y1="145" x2="78" y2="134" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <!-- Right (mirror image) nucleus -->
+  <line x1="255" y1="80" x2="255" y2="188" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+  <circle cx="255" cy="128" r="24" fill="url(#sph)" stroke="#0c4a6e" stroke-width="1"/>
+  <path d="M 291,127 C 291,139 219,139 219,127" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#arr)"/>
+  <!-- Mirror electron -->
+  <circle cx="222" cy="82" r="6" fill="url(#elec)" stroke="#14532d" stroke-width="1"/>
+  <line x1="238" y1="100" x2="228" y2="88" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
+</svg>

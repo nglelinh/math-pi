@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="320" height="150" fill="#ffffff" rx="8"/>
+  <rect x="45" y="34" width="160" height="88" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="125" y="24" text-anchor="middle" font-size="15" font-style="italic" fill="#1e293b">y</text>
+  <text x="30" y="83" text-anchor="middle" font-size="15" font-style="italic" fill="#1e293b">x</text>
+  <text x="222" y="70" text-anchor="start" font-size="14" font-style="italic" fill="#1e293b">x · y = a</text>
+  <text x="222" y="95" text-anchor="start" font-size="14" font-style="italic" fill="#1e293b">x + y = b</text>
+</svg>

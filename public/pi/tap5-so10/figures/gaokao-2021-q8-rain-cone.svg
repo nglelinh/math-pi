@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" font-family="system-ui, sans-serif">
+  <rect width="280" height="230" fill="#ffffff" rx="8"/>
+  <!-- Top diameter dimension 200 mm -->
+  <line x1="85" y1="24" x2="195" y2="24" stroke="#475569" stroke-width="1"/>
+  <line x1="85" y1="19" x2="85" y2="29" stroke="#475569" stroke-width="1"/>
+  <line x1="195" y1="19" x2="195" y2="29" stroke="#475569" stroke-width="1"/>
+  <rect x="116" y="14" width="48" height="16" fill="#ffffff"/>
+  <text x="140" y="27" text-anchor="middle" font-size="11" fill="#1e293b">200 mm</text>
+
+  <!-- Water cone (bottom half) -->
+  <polygon points="112.5,128 167.5,128 140,208" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+  <ellipse cx="140" cy="128" rx="27.5" ry="7" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="140" y="156" text-anchor="middle" font-size="11" fill="#0f172a">Nước</text>
+  <text x="140" y="169" text-anchor="middle" font-size="11" fill="#0f172a">mưa</text>
+
+  <!-- Outer cone -->
+  <ellipse cx="140" cy="48" rx="55" ry="13" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="85" y1="48" x2="140" y2="208" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="195" y1="48" x2="140" y2="208" stroke="#1e293b" stroke-width="1.4"/>
+
+  <!-- Left height 300 mm -->
+  <line x1="58" y1="48" x2="58" y2="208" stroke="#475569" stroke-width="1"/>
+  <line x1="53" y1="48" x2="80" y2="48" stroke="#475569" stroke-width="1"/>
+  <line x1="53" y1="208" x2="132" y2="208" stroke="#475569" stroke-width="1"/>
+  <rect x="30" y="120" width="46" height="16" fill="#ffffff"/>
+  <text x="53" y="132" text-anchor="middle" font-size="11" fill="#1e293b">300 mm</text>
+
+  <!-- Right height 150 mm -->
+  <line x1="215" y1="128" x2="215" y2="208" stroke="#475569" stroke-width="1"/>
+  <line x1="175" y1="128" x2="220" y2="128" stroke="#475569" stroke-width="1"/>
+  <line x1="148" y1="208" x2="220" y2="208" stroke="#475569" stroke-width="1"/>
+  <rect x="195" y="160" width="46" height="16" fill="#ffffff"/>
+  <text x="218" y="172" text-anchor="middle" font-size="11" fill="#1e293b">150 mm</text>
+</svg>

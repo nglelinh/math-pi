@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="340" fill="#fafbfc" rx="8"/>
+  <!-- Left: P496 -->
+  <text x="190" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Bài P496: BK, CH và DE đồng quy</text>
+  <circle cx="190" cy="175" r="100" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <polygon points="155,82 98,215 272,215" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="190" cy="175" r="3" fill="#1e293b"/>
+  <!-- D midpoint AC, E midpoint AB -->
+  <circle cx="213.5" cy="148.5" r="3" fill="#0284c7"/>
+  <circle cx="126.5" cy="148.5" r="3" fill="#0284c7"/>
+  <!-- DE -->
+  <line x1="126.5" y1="148.5" x2="213.5" y2="148.5" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- H, K orthocenters of OAB, OCA -->
+  <circle cx="105" cy="135" r="3.5" fill="#dc2626"/>
+  <circle cx="242" cy="128" r="3.5" fill="#dc2626"/>
+  <line x1="98" y1="215" x2="242" y2="128" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="272" y1="215" x2="105" y2="135" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="126.5" y1="148.5" x2="240" y2="148.5" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="152" y="72" font-size="12.5" font-weight="700" fill="#1e293b">A</text>
+  <text x="84" y="224" font-size="12.5" font-weight="700" fill="#1e293b">B</text>
+  <text x="278" y="224" font-size="12.5" font-weight="700" fill="#1e293b">C</text>
+  <text x="195" y="186" font-size="12.5" font-weight="700" fill="#1e293b">O</text>
+  <text x="220" y="145" font-size="12" font-weight="700" fill="#0284c7">D</text>
+  <text x="112" y="145" font-size="12" font-weight="700" fill="#0284c7">E</text>
+  <text x="92" y="132" font-size="12" font-weight="700" fill="#dc2626">H</text>
+  <text x="248" y="124" font-size="12" font-weight="700" fill="#dc2626">K</text>
+
+  <!-- Right: P500 -->
+  <text x="570" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Bài P500: Đường tròn (ω_a) đi qua M</text>
+  <polygon points="530,76 465,245 665,245" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <!-- D foot of altitude from A, M midpoint BC -->
+  <line x1="530" y1="76" x2="530" y2="245" stroke="#64748b" stroke-width="1.4"/>
+  <circle cx="530" cy="245" r="3" fill="#1e293b"/>
+  <circle cx="565" cy="245" r="3.5" fill="#dc2626"/>
+  <!-- N midpoint AC, P midpoint AB -->
+  <circle cx="597.5" cy="160.5" r="3" fill="#059669"/>
+  <circle cx="497.5" cy="160.5" r="3" fill="#059669"/>
+  <!-- E, F feet -->
+  <circle cx="608" cy="171" r="3" fill="#1e293b"/>
+  <circle cx="493" cy="173" r="3" fill="#1e293b"/>
+  <!-- X sym of F over N, Y sym of E over P -->
+  <circle cx="702" cy="148" r="3" fill="#2563eb"/>
+  <circle cx="387" cy="150" r="3" fill="#2563eb"/>
+  <line x1="493" y1="173" x2="702" y2="148" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="608" y1="171" x2="387" y2="150" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- Circle (omega_a) through D, M, X, Y -->
+  <circle cx="547" cy="112" r="134" fill="#2563eb" fill-opacity="0.06" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="530" y="66" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">A</text>
+  <text x="452" y="254" font-size="12.5" font-weight="700" fill="#1e293b">B</text>
+  <text x="672" y="254" font-size="12.5" font-weight="700" fill="#1e293b">C</text>
+  <text x="530" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">D</text>
+  <text x="565" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">M</text>
+  <text x="708" y="148" font-size="12" font-weight="700" fill="#2563eb">X</text>
+  <text x="374" y="150" font-size="12" font-weight="700" fill="#2563eb">Y</text>
+  <text x="615" y="182" font-size="11.5" fill="#1e293b">E</text>
+  <text x="480" y="182" font-size="11.5" fill="#1e293b">F</text>
+</svg>

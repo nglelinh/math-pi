@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" font-family="system-ui, sans-serif">
+  <rect width="280" height="230" fill="#ffffff" rx="8"/>
+  <!-- Hidden edges -->
+  <line x1="105" y1="155" x2="55" y2="195" stroke="#475569" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="105" y1="155" x2="225" y2="155" stroke="#475569" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="105" y1="155" x2="105" y2="35" stroke="#475569" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="105" y1="155" x2="80.0" y2="55.0" stroke="#475569" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="105.4" y1="75.0" x2="225" y2="155" stroke="#475569" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <!-- Visible edges -->
+  <polygon points="55,195 175,195 175,75 55,75" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <polyline points="175,195 225,155 225,35 175,75" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <polyline points="55,75 105,35 225,35" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- Section / extra lines -->
+  <line x1="80.0" y1="55.0" x2="200.0" y2="55.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="200.0" y1="55.0" x2="225" y2="155" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="105.4" y1="75.0" x2="200.0" y2="55.0" stroke="#1e293b" stroke-width="1.2"/>
+  <g font-size="12" font-style="italic" fill="#0f172a">
+    <text x="43" y="209">A</text>
+    <text x="179" y="209">B</text>
+    <text x="231" y="159">C</text>
+    <text x="93" y="151">D</text>
+    <text x="39" y="79">A₁</text>
+    <text x="179" y="87">B₁</text>
+    <text x="231" y="33">C₁</text>
+    <text x="97" y="29">D₁</text>
+    <text x="68.0" y="51.0">E</text>
+    <text x="206.0" y="61.0">F</text>
+    <text x="101.4" y="89.0">M</text>
+  </g>
+</svg>
