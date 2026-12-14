@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" fill="#ffffff"/>
+  <!-- Left: Non-optimal -->
+  <text x="140" y="22" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#dc2626">Lời giải không tối ưu (cắt nhau)</text>
+  <line x1="285" y1="30" x2="285" y2="195" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Points A1..A4 (red) and B1..B4 (blue) -->
+  <!-- A1(90,120), A2(160,170), A3(175,65), A4(85,75) -->
+  <!-- B1(135,115), B2(220,130), B3(235,45), B4(45,175) -->
+  <line x1="90" y1="120" x2="235" y2="45" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="160" y1="170" x2="220" y2="130" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="175" y1="65" x2="135" y2="115" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="85" y1="75" x2="45" y2="175" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <circle cx="90" cy="120" r="4" fill="#991b1b"/><text x="72" y="124" font-family="serif" font-size="12" font-style="italic">A₁</text>
+  <circle cx="160" cy="170" r="4" fill="#991b1b"/><text x="165" y="182" font-family="serif" font-size="12" font-style="italic">A₂</text>
+  <circle cx="175" cy="65" r="4" fill="#991b1b"/><text x="178" y="60" font-family="serif" font-size="12" font-style="italic">A₃</text>
+  <circle cx="85" cy="75" r="4" fill="#991b1b"/><text x="68" y="74" font-family="serif" font-size="12" font-style="italic">A₄</text>
+  <circle cx="135" cy="115" r="4" fill="#1d4ed8"/><text x="138" y="128" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₁</text>
+  <circle cx="220" cy="130" r="4" fill="#1d4ed8"/><text x="228" y="134" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₂</text>
+  <circle cx="235" cy="45" r="4" fill="#1d4ed8"/><text x="242" y="48" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₃</text>
+  <circle cx="45" cy="175" r="4" fill="#1d4ed8"/><text x="30" y="185" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₄</text>
+
+  <!-- Right: Optimal -->
+  <text x="435" y="22" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">Lời giải tối ưu (tổng độ dài nhỏ nhất)</text>
+  <g transform="translate(295,0)">
+    <line x1="90" y1="120" x2="45" y2="175" stroke="#059669" stroke-width="2"/>
+    <line x1="160" y1="170" x2="220" y2="130" stroke="#059669" stroke-width="2"/>
+    <line x1="175" y1="65" x2="235" y2="45" stroke="#059669" stroke-width="2"/>
+    <line x1="85" y1="75" x2="135" y2="115" stroke="#059669" stroke-width="2"/>
+    <circle cx="90" cy="120" r="4" fill="#991b1b"/><text x="72" y="124" font-family="serif" font-size="12" font-style="italic">A₁</text>
+    <circle cx="160" cy="170" r="4" fill="#991b1b"/><text x="165" y="182" font-family="serif" font-size="12" font-style="italic">A₂</text>
+    <circle cx="175" cy="65" r="4" fill="#991b1b"/><text x="178" y="60" font-family="serif" font-size="12" font-style="italic">A₃</text>
+    <circle cx="85" cy="75" r="4" fill="#991b1b"/><text x="68" y="74" font-family="serif" font-size="12" font-style="italic">A₄</text>
+    <circle cx="135" cy="115" r="4" fill="#1d4ed8"/><text x="138" y="128" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₁</text>
+    <circle cx="220" cy="130" r="4" fill="#1d4ed8"/><text x="228" y="134" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₂</text>
+    <circle cx="235" cy="45" r="4" fill="#1d4ed8"/><text x="242" y="48" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₃</text>
+    <circle cx="45" cy="175" r="4" fill="#1d4ed8"/><text x="30" y="185" font-family="serif" font-size="12" font-style="italic" fill="#1d4ed8">B₄</text>
+  </g>
+</svg>

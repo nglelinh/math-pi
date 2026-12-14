@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280">
+  <rect width="560" height="280" fill="#ffffff"/>
+  <!-- Folded shape -->
+  <path d="M 220 15 L 320 15 L 320 32 A 24 24 0 0 0 320 78 L 320 95 L 220 95 L 220 75 L 270 75 L 270 35 L 220 35 Z" fill="#d96b9e" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- Options A..D -->
+  <!-- (A) -->
+  <g transform="translate(40,120)">
+    <rect x="0" y="0" width="180" height="55" fill="#d96b9e" stroke="#0f172a" stroke-width="1.8"/>
+    <path d="M 40 12 A 15 15 0 0 0 40 43 L 160 43 A 18 18 0 0 1 160 12 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="90" y1="0" x2="90" y2="55" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="3,3"/>
+    <text x="90" y="74" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" fill="#0f172a">(A)</text>
+  </g>
+  <!-- (B) -->
+  <g transform="translate(310,120)">
+    <rect x="0" y="0" width="180" height="55" fill="#d96b9e" stroke="#0f172a" stroke-width="1.8"/>
+    <path d="M 25 12 A 18 18 0 0 1 25 43 L 155 43 A 18 18 0 0 1 155 12 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="90" y1="0" x2="90" y2="55" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="3,3"/>
+    <text x="90" y="74" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" fill="#0f172a">(B)</text>
+  </g>
+  <!-- (C) -->
+  <g transform="translate(40,205)">
+    <rect x="0" y="0" width="180" height="55" fill="#d96b9e" stroke="#0f172a" stroke-width="1.8"/>
+    <path d="M 25 12 L 75 12 A 15 15 0 0 1 75 43 L 25 43 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <path d="M 155 12 L 105 12 A 15 15 0 0 0 105 43 L 155 43 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="90" y1="0" x2="90" y2="55" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="3,3"/>
+    <text x="90" y="74" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" fill="#0f172a">(C)</text>
+  </g>
+  <!-- (D) -->
+  <g transform="translate(310,205)">
+    <rect x="0" y="0" width="180" height="55" fill="#d96b9e" stroke="#0f172a" stroke-width="1.8"/>
+    <path d="M 25 12 L 155 12 A 18 18 0 0 1 155 43 L 25 43 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="90" y1="0" x2="90" y2="55" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="3,3"/>
+    <text x="90" y="74" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" fill="#0f172a">(D)</text>
+  </g>
+</svg>

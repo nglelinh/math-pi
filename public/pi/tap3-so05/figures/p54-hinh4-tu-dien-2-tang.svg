@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 240" width="500" height="240">
+  <rect width="500" height="240" fill="#ffffff"/>
+  <line x1="179.5" y1="159.8" x2="138.8" y2="124.0" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="220.2" y1="195.5" x2="179.5" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="89.3" y1="159.8" x2="179.5" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="89.3" y1="159.8" x2="138.8" y2="124.0" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="195.5" x2="220.2" y2="195.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="195.5" x2="179.5" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="195.5" x2="89.3" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="39.8" y1="195.5" x2="130.0" y2="195.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="39.8" y1="195.5" x2="89.3" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.4" y1="82.8" x2="89.3" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.4" y1="82.8" x2="179.5" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.4" y1="82.8" x2="138.8" y2="124.0" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="175.1" y1="118.5" x2="130.0" y2="195.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="175.1" y1="118.5" x2="220.2" y2="195.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="175.1" y1="118.5" x2="179.5" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="175.1" y1="118.5" x2="134.4" y2="82.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="84.9" y1="118.5" x2="39.8" y2="195.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="84.9" y1="118.5" x2="130.0" y2="195.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="84.9" y1="118.5" x2="89.3" y2="159.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="84.9" y1="118.5" x2="175.1" y2="118.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="84.9" y1="118.5" x2="134.4" y2="82.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="41.5" x2="84.9" y2="118.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="41.5" x2="175.1" y2="118.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="41.5" x2="134.4" y2="82.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="138.8" cy="124.0" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="179.5" cy="159.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="220.2" cy="195.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="89.3" cy="159.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="130.0" cy="195.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="39.8" cy="195.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="134.4" cy="82.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="175.1" cy="118.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="84.9" cy="118.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="130.0" cy="41.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <g transform="translate(240,0)">
+    <line x1="177.2" y1="143.6" x2="138.4" y2="109.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="216.1" y1="177.8" x2="177.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="91.2" y1="143.6" x2="177.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="91.2" y1="143.6" x2="138.4" y2="109.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="177.8" x2="216.1" y2="177.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="177.8" x2="177.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="177.8" x2="91.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="43.9" y1="177.8" x2="130.0" y2="177.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="43.9" y1="177.8" x2="91.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.2" y1="70.1" x2="91.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.2" y1="70.1" x2="177.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="134.2" y1="70.1" x2="138.4" y2="109.5" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="104.2" x2="130.0" y2="177.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="104.2" x2="216.1" y2="177.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="104.2" x2="177.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="104.2" x2="134.2" y2="70.1" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="104.2" x2="43.9" y2="177.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="104.2" x2="130.0" y2="177.8" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="104.2" x2="91.2" y2="143.6" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="104.2" x2="173.1" y2="104.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="87.0" y1="104.2" x2="134.2" y2="70.1" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="30.8" x2="87.0" y2="104.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="30.8" x2="173.1" y2="104.2" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="130.0" y1="30.8" x2="134.2" y2="70.1" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="138.4" cy="109.5" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="177.2" cy="143.6" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="216.1" cy="177.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="91.2" cy="143.6" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="130.0" cy="177.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="43.9" cy="177.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="134.2" cy="70.1" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="173.1" cy="104.2" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="87.0" cy="104.2" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  <circle cx="130.0" cy="30.8" r="5" fill="#37474f" stroke="#111" stroke-width="1"/>
+  </g>
+  <text x="250" y="225" font-family="serif" font-size="14" font-style="italic" fill="#111" text-anchor="middle">Hình 4: Hai góc nhìn của khối kim tự tháp 3 tầng</text>
+</svg>

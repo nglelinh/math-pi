@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" fill="#fafafa" rx="8"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <radialGradient id="sph" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="55%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+  </defs>
+  <!-- Box 1: E-W -->
+  <rect x="24" y="30" width="130" height="130" fill="#e9d5ff" stroke="#a855f7" stroke-width="1.5" rx="4"/>
+  <line x1="54" y1="95" x2="124" y2="95" stroke="#1e293b" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="89" y="182" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1e293b">Tịnh tiến Đông - Tây</text>
+  <!-- Box 2: N-S -->
+  <rect x="184" y="30" width="130" height="130" fill="#e9d5ff" stroke="#a855f7" stroke-width="1.5" rx="4"/>
+  <line x1="249" y1="130" x2="249" y2="60" stroke="#1e293b" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="249" y="182" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1e293b">Tịnh tiến Bắc - Nam</text>
+  <!-- Box 3: Rotation -->
+  <rect x="344" y="30" width="130" height="130" fill="#e9d5ff" stroke="#a855f7" stroke-width="1.5" rx="4"/>
+  <circle cx="409" cy="95" r="3" fill="#1e293b"/>
+  <path d="M 409 58 A 37 37 0 0 1 446 95" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="409" y="182" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1e293b">Phép quay</text>
+  <!-- Sphere -->
+  <line x1="528" y1="205" x2="668" y2="25" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="598" cy="115" r="72" fill="url(#sph)" stroke="#166534" stroke-width="1.5"/>
+  <ellipse cx="598" cy="115" rx="72" ry="22" fill="none" stroke="#14532d" stroke-width="1.2" stroke-dasharray="4 3" transform="rotate(-35 598 115)"/>
+  <path d="M 642 36 A 24 14 0 0 1 672 52" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="598" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1e293b">Quay quanh đường kính mặt cầu</text>
+  <text x="360" y="246" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hình 4: Ba tham số đối xứng trong mặt phẳng Euclid và trên mặt cầu</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <rect width="360" height="250" fill="#ffffff"/>
+  <!-- Axes -->
+  <line x1="30" y1="200" x2="330" y2="200" stroke="#334155" stroke-width="1.5"/>
+  <line x1="180" y1="20" x2="180" y2="230" stroke="#334155" stroke-width="1.5"/>
+  <text x="334" y="204" font-family="sans-serif" font-size="13" fill="#334155">x</text>
+  <text x="186" y="28" font-family="sans-serif" font-size="13" fill="#334155">y</text>
+  <!-- Triangle with vertices (-1,0), (1,0), (0, sqrt(3)) -->
+  <!-- Scale: 1 unit = 90px; (-1,0)->(90,200), (1,0)->(270,200), (0,1.732)->(180,44) -->
+  <polygon points="90,200 270,200 180,44" fill="#dbeafe" fill-opacity="0.35" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Root points & critical point u = i/sqrt(3) -> y = 200 - 90/1.732 = 148 -->
+  <circle cx="90" cy="200" r="4" fill="#0f172a"/>
+  <circle cx="270" cy="200" r="4" fill="#0f172a"/>
+  <circle cx="180" cy="44" r="4" fill="#0f172a"/>
+  <circle cx="180" cy="148" r="4.5" fill="#dc2626"/>
+  <g font-family="serif" font-size="14" fill="#0f172a">
+    <text x="82" y="218">-1</text><text x="166" y="218">0</text><text x="266" y="218">1</text>
+    <text x="190" y="46">i√3</text>
+    <text x="190" y="152" fill="#dc2626" font-weight="bold">u = i/√3</text>
+  </g>
+  <text x="180" y="242" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Nghiệm của P'(z) nằm trong bao lồi các nghiệm của P(z)</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c62828"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1565c0"/>
+    </marker>
+  </defs>
+  <!-- Shoreline / Beach -->
+  <rect x="20" y="20" width="90" height="300" fill="#f3e5ab" stroke="#c8b575" stroke-width="1.5"/>
+  <text x="65" y="170" font-family="sans-serif" font-size="14" font-weight="bold" fill="#5d4037" text-anchor="middle" transform="rotate(-90 65 170)">ĐƯỜNG BỜ (SHORELINE)</text>
+
+  <!-- Ocean background -->
+  <rect x="110" y="20" width="510" height="300" fill="#b3e5fc" stroke="#81d4fa" stroke-width="1.5"/>
+
+  <!-- Sandbars (Breaker Region) -->
+  <path d="M240,20 Q290,75 260,125 L160,135 Q150,75 180,20 Z" fill="#e0f7fa" opacity="0.85" stroke="#4dd0e1" stroke-width="1.5"/>
+  <path d="M240,320 Q290,265 260,215 L160,205 Q150,265 180,320 Z" fill="#e0f7fa" opacity="0.85" stroke="#4dd0e1" stroke-width="1.5"/>
+
+  <!-- Rip current channel & head -->
+  <path d="M125,140 C190,145 270,148 330,145 C370,110 460,90 520,130 C560,160 550,215 500,235 C440,255 370,230 330,195 C270,192 190,195 125,200 Z" fill="#0277bd" opacity="0.35"/>
+
+  <!-- Feeder currents -->
+  <path d="M135,55 Q138,110 175,155" fill="none" stroke="#c62828" stroke-width="3" marker-end="url(#arr-red)"/>
+  <path d="M135,285 Q138,230 175,185" fill="none" stroke="#c62828" stroke-width="3" marker-end="url(#arr-red)"/>
+
+  <!-- Rip Neck -->
+  <line x1="190" y1="170" x2="345" y2="170" stroke="#c62828" stroke-width="4" marker-end="url(#arr-red)"/>
+
+  <!-- Rip Head spreading -->
+  <path d="M365,170 Q420,140 480,145" fill="none" stroke="#c62828" stroke-width="2.5" marker-end="url(#arr-red)"/>
+  <path d="M365,170 Q435,170 495,175" fill="none" stroke="#c62828" stroke-width="2.5" marker-end="url(#arr-red)"/>
+  <path d="M365,170 Q420,205 475,205" fill="none" stroke="#c62828" stroke-width="2.5" marker-end="url(#arr-red)"/>
+
+  <!-- Onshore Flow / Breakers -->
+  <line x1="450" y1="60" x2="320" y2="60" stroke="#1565c0" stroke-width="3" marker-end="url(#arr-blue)"/>
+  <line x1="450" y1="95" x2="320" y2="95" stroke="#1565c0" stroke-width="3" marker-end="url(#arr-blue)"/>
+  <line x1="450" y1="245" x2="320" y2="245" stroke="#1565c0" stroke-width="3" marker-end="url(#arr-blue)"/>
+  <line x1="450" y1="280" x2="320" y2="280" stroke="#1565c0" stroke-width="3" marker-end="url(#arr-blue)"/>
+
+  <!-- Labels -->
+  <text x="195" y="45" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b71c1c">1. Dòng nuôi dọc bờ</text>
+  <text x="195" y="61" font-family="sans-serif" font-size="11" fill="#37474f">(Feeder Currents)</text>
+
+  <text x="265" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b71c1c" text-anchor="middle">2. Cổ Rip (Rip Neck)</text>
+
+  <text x="440" y="122" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b71c1c" text-anchor="middle">3. Đầu Rip (Rip Head)</text>
+
+  <text x="460" y="55" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0d47a1">4. Dòng vào bờ</text>
+  <text x="460" y="70" font-family="sans-serif" font-size="11" fill="#0d47a1">(Onshore Flow)</text>
+
+  <text x="235" y="295" font-family="sans-serif" font-size="12" font-weight="bold" fill="#006064" text-anchor="middle">5. Đới sóng đổ nhào</text>
+  <text x="235" y="310" font-family="sans-serif" font-size="11" fill="#006064" text-anchor="middle">(Breaker Region)</text>
+</svg>

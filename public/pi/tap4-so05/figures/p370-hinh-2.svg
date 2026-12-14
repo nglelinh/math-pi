@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="320" height="260" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.4" fill="none">
+    <circle cx="160" cy="130" r="110" stroke-width="1.7"/>
+    <polygon points="56,162 232,46 248,196"/>
+    <line x1="56" y1="162" x2="270" y2="128"/>
+    <line x1="270" y1="128" x2="232" y2="46"/>
+    <line x1="270" y1="128" x2="248" y2="196"/>
+    <!-- Line LK -->
+    <line x1="154" y1="68" x2="234" y2="196" stroke="#8b2626" stroke-width="1.4"/>
+    <!-- Circles (ACD), (BEF), (BCE), (ADF) -->
+    <circle cx="152" cy="158" r="56" stroke-width="1.1"/>
+    <circle cx="170" cy="108" r="46" stroke-width="1.1"/>
+    <circle cx="150" cy="144" r="34" stroke-width="1.1"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="56" cy="162" r="2.4"/>
+    <circle cx="232" cy="46" r="2.4"/>
+    <circle cx="248" cy="196" r="2.4"/>
+    <circle cx="270" cy="128" r="2.4"/>
+    <circle cx="154" cy="68" r="2.4"/>
+    <circle cx="234" cy="196" r="2.4"/>
+    <circle cx="122" cy="120" r="2.4"/>
+    <circle cx="152" cy="179" r="2.4"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111111">
+    <text x="40" y="166">C</text>
+    <text x="232" y="36">B</text>
+    <text x="252" y="210">A</text>
+    <text x="275" y="132">P</text>
+    <text x="148" y="61">L</text>
+    <text x="232" y="212">K</text>
+    <text x="110" y="116">I</text>
+    <text x="148" y="194">J</text>
+  </g>
+</svg>

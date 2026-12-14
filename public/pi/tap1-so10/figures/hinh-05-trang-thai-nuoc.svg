@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 238" width="330" height="238" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="330" height="238" fill="#ffffff"/>
+
+  <rect x="60" y="25" width="240" height="165" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="12" y="38" font-size="12" fill="#0f172a">Áp suất</text>
+  <text x="45" y="88" font-size="12" fill="#0f172a">1</text>
+  <text x="130" y="208" font-size="12" fill="#0f172a">0</text>
+  <text x="212" y="208" font-size="12" fill="#0f172a">100</text>
+  <text x="180" y="226" text-anchor="middle" font-size="12" fill="#0f172a">Nhiệt độ (°C)</text>
+  <path d="M 110 190 Q 130 150 142 132" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <path d="M 142 132 L 130 25" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <path d="M 142 132 Q 190 115 245 25" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="60" y1="84" x2="222" y2="84" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="135" y1="84" x2="135" y2="190" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="222" y1="84" x2="222" y2="190" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="92" y="65" font-size="13" font-weight="bold" fill="#0f172a">Đá</text>
+  <text x="165" y="60" font-size="13" font-weight="bold" fill="#0f172a">Nước</text>
+  <text x="232" y="145" font-size="13" font-weight="bold" fill="#0f172a">Hơi nước</text>
+
+</svg>

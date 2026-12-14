@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <rect width="240" height="200" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.4" fill="none">
+    <line x1="20" y1="116" x2="224" y2="116"/>
+    <line x1="110" y1="190" x2="110" y2="16"/>
+    <polyline points="219,112 224,116 219,120"/>
+    <polyline points="106,21 110,16 114,21"/>
+    <!-- y = x^3 -->
+    <path d="M 62 186 Q 94 116 110 116 Q 126 116 158 32" stroke="#8b2626" stroke-width="1.8"/>
+    <!-- Arrows for Tiếp tuyến and Điểm dừng -->
+    <line x1="176" y1="102" x2="176" y2="114" stroke-width="1.1"/>
+    <line x1="138" y1="138" x2="112" y2="118" stroke-width="1.1"/>
+  </g>
+  <circle cx="110" cy="116" r="2.5" fill="#111111"/>
+  <g font-family="serif" font-size="13" fill="#111111">
+    <text x="218" y="130" font-style="italic">x</text>
+    <text x="96" y="22" font-style="italic">y</text>
+    <text x="94" y="130" font-style="italic">O</text>
+    <text x="164" y="44" font-style="italic">y = x³</text>
+    <text x="150" y="94">Tiếp tuyến</text>
+    <text x="138" y="148">Điểm dừng</text>
+  </g>
+</svg>

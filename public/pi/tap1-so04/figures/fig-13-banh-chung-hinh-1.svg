@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" width="360" height="110">
+  <!-- Square 1: 6 vertical strips -->
+  <g transform="translate(20, 15)">
+    <rect x="0" y="0" width="80" height="80" fill="#70c143" stroke="#fff" stroke-width="1"/>
+    <line x1="13.3" y1="0" x2="13.3" y2="80" stroke="#fff" stroke-width="2"/>
+    <line x1="26.7" y1="0" x2="26.7" y2="80" stroke="#fff" stroke-width="2"/>
+    <line x1="40" y1="0" x2="40" y2="80" stroke="#fff" stroke-width="2"/>
+    <line x1="53.3" y1="0" x2="53.3" y2="80" stroke="#fff" stroke-width="2"/>
+    <line x1="66.7" y1="0" x2="66.7" y2="80" stroke="#fff" stroke-width="2"/>
+  </g>
+  <!-- Square 2: 3 cols x 2 rows -->
+  <g transform="translate(140, 15)">
+    <rect x="0" y="0" width="80" height="80" fill="#70c143" stroke="#fff" stroke-width="1"/>
+    <line x1="26.7" y1="0" x2="26.7" y2="80" stroke="#fff" stroke-width="2"/>
+    <line x1="53.3" y1="0" x2="53.3" y2="80" stroke="#fff" stroke-width="2"/>
+    <line x1="0" y1="40" x2="80" y2="40" stroke="#fff" stroke-width="2"/>
+  </g>
+  <!-- Square 3: 2 cols x 3 rows -->
+  <g transform="translate(260, 15)">
+    <rect x="0" y="0" width="80" height="80" fill="#70c143" stroke="#fff" stroke-width="1"/>
+    <line x1="40" y1="0" x2="40" y2="80" stroke="#fff" stroke-width="2"/>
+    <line x1="0" y1="26.7" x2="80" y2="26.7" stroke="#fff" stroke-width="2"/>
+    <line x1="0" y1="53.3" x2="80" y2="53.3" stroke="#fff" stroke-width="2"/>
+  </g>
+</svg>

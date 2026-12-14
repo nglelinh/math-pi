@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 170" width="600" height="170">
+  <rect width="600" height="170" fill="#ffffff"/>
+  <!-- n = 3 -->
+  <polygon points="30,120 75,35 120,120" fill="none" stroke="#7f1d1d" stroke-width="2"/>
+  <text x="75" y="150" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">n = 3 (1 tam giác)</text>
+  <!-- n = 4 -->
+  <polygon points="165,45 165,120 265,45 265,120" fill="none" stroke="#7f1d1d" stroke-width="2"/>
+  <text x="215" y="150" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">n = 4 (2 tam giác)</text>
+  <!-- n = 5 (star) -->
+  <polygon points="355,30 385,125 305,65 405,65 325,125" fill="none" stroke="#7f1d1d" stroke-width="1.8"/>
+  <text x="355" y="150" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">n = 5 (5 tam giác)</text>
+  <!-- n = 6 (star + horizontal line) -->
+  <polygon points="505,30 535,125 455,65 555,65 475,125" fill="none" stroke="#7f1d1d" stroke-width="1.8"/>
+  <line x1="450" y1="88" x2="560" y2="88" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="505" y="150" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">n = 6 (7 tam giác)</text>
+</svg>

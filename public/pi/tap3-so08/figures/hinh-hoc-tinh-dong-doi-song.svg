@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <!-- Circle (O) with chord AB, CD? No, O, A, D, C, B for antisimilarity -->
+  <circle cx="195" cy="130" r="65" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Rays from O(45, 110) -->
+  <line x1="45" y1="110" x2="295" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="45" y1="110" x2="285" y2="205" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Chords AB and CD -->
+  <line x1="138" y1="97" x2="225" y2="181" stroke="#ca8a04" stroke-width="1.5"/>
+  <line x1="138" y1="147" x2="225" y2="85" stroke="#1e293b" stroke-width="1.5"/>
+  <g fill="#1e293b">
+    <circle cx="45" cy="110" r="2.5"/>
+    <circle cx="138" cy="97" r="2.5"/>
+    <circle cx="225" cy="85" r="2.5"/>
+    <circle cx="138" cy="147" r="2.5"/>
+    <circle cx="225" cy="181" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="30" y="114">O</text>
+    <text x="132" y="88">A</text>
+    <text x="225" y="76">C</text>
+    <text x="128" y="162">D</text>
+    <text x="230" y="192">B</text>
+  </g>
+</svg>

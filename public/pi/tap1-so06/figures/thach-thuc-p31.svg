@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" width="320" height="340">
+  <rect width="320" height="340" fill="#ffffff"/>
+  <!-- Outer circle (O) -->
+  <circle cx="160" cy="145" r="105" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Triangle ABC -->
+  <polygon points="118,64 78,210 256,210" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- D on (O) with AD || BC -->
+  <line x1="118" y1="64" x2="202" y2="64" stroke="#475569" stroke-width="1.2"/>
+  <line x1="202" y1="64" x2="256" y2="210" stroke="#475569" stroke-width="1.2"/>
+  <!-- P inside ABC, E on AD, F symmetric -->
+  <circle cx="145" cy="148" r="2.5" fill="#dc2626"/>
+  <circle cx="160" cy="145" r="2.5" fill="#0f172a"/>
+  <circle cx="132" cy="105" r="2.5" fill="#2563eb"/>
+  <circle cx="165" cy="212" r="2.5" fill="#0f172a"/>
+  <circle cx="182" cy="172" r="2.5" fill="#0f172a"/>
+  <circle cx="164" cy="294" r="2.5" fill="#dc2626"/>
+  <!-- Circle (DEF) & (PBC) schematic -->
+  <circle cx="165" cy="212" r="82" fill="none" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <circle cx="174" cy="182" r="112" fill="none" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="118" y1="64" x2="164" y2="294" stroke="#64748b" stroke-width="1"/>
+  <line x1="78" y1="210" x2="145" y2="148" stroke="#64748b" stroke-width="1"/>
+  <line x1="256" y1="210" x2="145" y2="148" stroke="#64748b" stroke-width="1"/>
+  <text x="112" y="54" font-family="serif" font-style="italic" font-size="13">A</text>
+  <text x="64" y="218" font-family="serif" font-style="italic" font-size="13">B</text>
+  <text x="262" y="218" font-family="serif" font-style="italic" font-size="13">C</text>
+  <text x="206" y="56" font-family="serif" font-style="italic" font-size="13">D</text>
+  <text x="148" y="160" font-family="serif" font-style="italic" font-size="12">P</text>
+  <text x="166" y="142" font-family="serif" font-style="italic" font-size="12">O</text>
+  <text x="170" y="224" font-family="serif" font-style="italic" font-size="12">K</text>
+  <text x="160" y="310" font-family="serif" font-style="italic" font-size="13">X</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#ffffff"/>
+  <polygon points="140,25 40,185 240,185" fill="none" stroke="#111" stroke-width="3"/>
+  <polygon points="90,105 190,105 140,185" fill="none" stroke="#111" stroke-width="3"/>
+  <circle cx="140" cy="25" r="5" fill="#222"/>
+  <circle cx="90" cy="105" r="5" fill="#222"/><circle cx="190" cy="105" r="5" fill="#222"/>
+  <circle cx="40" cy="185" r="5" fill="#222"/><circle cx="140" cy="185" r="5" fill="#222"/><circle cx="240" cy="185" r="5" fill="#222"/>
+  <text x="140" y="82" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">1</text>
+  <text x="90" y="162" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">2</text>
+  <text x="140" y="142" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">3</text>
+  <text x="190" y="162" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">4</text>
+  <text x="140" y="210" font-family="serif" font-size="14" font-style="italic" fill="#111" text-anchor="middle">Hình 10</text>
+</svg>

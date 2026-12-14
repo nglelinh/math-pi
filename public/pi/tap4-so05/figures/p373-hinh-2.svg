@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 155" width="380" height="155">
+  <rect width="380" height="155" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.6" fill="none">
+    <line x1="25" y1="78" x2="355" y2="78" stroke-dasharray="4,3" stroke-width="1.2"/>
+    <!-- Outer track -->
+    <path d="M 25 78 A 65 65 0 0 0 155 78" stroke-width="2"/>
+    <path d="M 155 78 A 45 45 0 0 1 245 78" stroke-width="2"/>
+    <path d="M 245 78 A 55 55 0 0 0 355 78" stroke-width="2"/>
+    <!-- Ball center path (r=6) -->
+    <path d="M 31 78 A 59 59 0 0 0 149 78" stroke="#1f5a96" stroke-dasharray="5,3" stroke-width="1.4"/>
+    <path d="M 149 78 A 51 51 0 0 1 251 78" stroke="#1f5a96" stroke-dasharray="5,3" stroke-width="1.4"/>
+    <path d="M 251 78 A 49 49 0 0 0 349 78" stroke="#1f5a96" stroke-dasharray="5,3" stroke-width="1.4"/>
+    <!-- Radii -->
+    <line x1="90" y1="78" x2="128" y2="130" stroke-width="1.1"/>
+    <line x1="90" y1="78" x2="54" y2="124" stroke-width="1.1"/>
+    <line x1="200" y1="78" x2="218" y2="37" stroke-width="1.1"/>
+    <line x1="200" y1="78" x2="182" y2="30" stroke-width="1.1"/>
+    <line x1="300" y1="78" x2="332" y2="122" stroke-width="1.1"/>
+    <line x1="300" y1="78" x2="270" y2="116" stroke-width="1.1"/>
+  </g>
+  <!-- Balls -->
+  <circle cx="31" cy="78" r="5" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+  <circle cx="31" cy="78" r="1.5" fill="#111111"/>
+  <circle cx="195" cy="27" r="5" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+  <circle cx="195" cy="27" r="1.5" fill="#111111"/>
+  <circle cx="306" cy="126" r="5" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+  <circle cx="306" cy="126" r="1.5" fill="#111111"/>
+  <circle cx="349" cy="78" r="5" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+  <circle cx="349" cy="78" r="1.5" fill="#111111"/>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111111">
+    <text x="10" y="82">A</text>
+    <text x="359" y="82">B</text>
+    <text x="38" y="108">R₁ − r</text>
+    <text x="102" y="122">R₁</text>
+    <text x="150" y="25">R₂ + r</text>
+    <text x="206" y="54">R₂</text>
+    <text x="256" y="108">R₃ − r</text>
+    <text x="320" y="114">R₃</text>
+  </g>
+</svg>

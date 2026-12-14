@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="340" height="80">
+  <rect width="340" height="80" fill="#ffffff"/>
+  <line x1="25" y1="40" x2="315" y2="40" stroke="#111827" stroke-width="1.6"/>
+  <line x1="25" y1="33" x2="25" y2="47" stroke="#111827" stroke-width="1.6"/>
+  <line x1="145" y1="33" x2="145" y2="47" stroke="#111827" stroke-width="1.6"/>
+  <line x1="170" y1="33" x2="170" y2="47" stroke="#111827" stroke-width="1.6"/>
+  <line x1="315" y1="33" x2="315" y2="47" stroke="#111827" stroke-width="1.6"/>
+  <text x="145" y="22" text-anchor="middle" font-family="serif" font-size="15" font-weight="bold" fill="#111827">√2</text>
+  <text x="25" y="66" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" font-weight="bold" fill="#111827">bₖ</text>
+  <text x="178" y="66" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" font-weight="bold" fill="#111827">aₖ₊₁</text>
+  <text x="315" y="66" text-anchor="middle" font-family="serif" font-size="14" font-style="italic" font-weight="bold" fill="#111827">aₖ</text>
+</svg>

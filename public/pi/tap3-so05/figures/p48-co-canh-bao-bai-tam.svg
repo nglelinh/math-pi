@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 345" width="520" height="345">
+  <rect width="520" height="345" fill="#ffffff" stroke="#333" stroke-width="2" rx="8"/>
+  <text x="260" y="32" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">CỜ CẢNH BÁO AN TOÀN BÃI TẮM (BEACH WARNING FLAGS)</text>
+  <line x1="20" y1="42" x2="500" y2="42" stroke="#ddd" stroke-width="1.5"/>
+  
+  <line x1="40" y1="55" x2="40" y2="97" stroke="#333" stroke-width="2.5"/>
+  <rect x="42" y="57" width="26" height="16" fill="#c62828" stroke="#222" stroke-width="1"/>
+  <rect x="42" y="76" width="26" height="16" fill="#c62828" stroke="#222" stroke-width="1"/>
+  <text x="90" y="73" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">Water Closed to Public</text>
+  <text x="90" y="91" font-family="sans-serif" font-size="13" fill="#444">Không được tắm biển</text>
+  <line x1="40" y1="109" x2="40" y2="147" stroke="#333" stroke-width="2.5"/>
+  <rect x="42" y="112" width="32" height="22" fill="#d32f2f" stroke="#222" stroke-width="1"/>
+  <text x="90" y="127" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">High Hazard</text>
+  <text x="90" y="145" font-family="sans-serif" font-size="13" fill="#444">Dòng Rip rất nguy hiểm</text>
+  <line x1="40" y1="163" x2="40" y2="201" stroke="#333" stroke-width="2.5"/>
+  <rect x="42" y="166" width="32" height="22" fill="#fbc02d" stroke="#222" stroke-width="1"/>
+  <text x="90" y="181" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">Medium Hazard</text>
+  <text x="90" y="199" font-family="sans-serif" font-size="13" fill="#444">Dòng Rip nguy hiểm</text>
+  <line x1="40" y1="217" x2="40" y2="255" stroke="#333" stroke-width="2.5"/>
+  <rect x="42" y="220" width="32" height="22" fill="#388e3c" stroke="#222" stroke-width="1"/>
+  <text x="90" y="235" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">Low Hazard</text>
+  <text x="90" y="253" font-family="sans-serif" font-size="13" fill="#444">Dòng Rip ít nguy hiểm</text>
+  <line x1="40" y1="271" x2="40" y2="309" stroke="#333" stroke-width="2.5"/>
+  <rect x="42" y="274" width="32" height="22" fill="#6a1b9a" stroke="#222" stroke-width="1"/>
+  <text x="90" y="289" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">Dangerous Marine Life</text>
+  <text x="90" y="307" font-family="sans-serif" font-size="13" fill="#444">Sinh vật biển nguy hiểm (cá mập, sứa...)</text>
+</svg>

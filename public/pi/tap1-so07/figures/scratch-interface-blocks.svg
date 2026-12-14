@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" width="700" height="280">
+  <rect width="700" height="280" fill="#fafafa" rx="8"/>
+  <!-- Left: 4 zones -->
+  <rect x="24" y="26" width="380" height="210" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" rx="4"/>
+  <rect x="30" y="34" width="160" height="120" fill="#fef9c3" stroke="#eab308" stroke-width="1.2"/>
+  <text x="110" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#713f12">1. Sân khấu (Stage)</text>
+  <rect x="30" y="160" width="160" height="70" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="110" y="198" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#075985">4. Nhân vật (Sprites)</text>
+  <rect x="196" y="34" width="90" height="196" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.2"/>
+  <text x="241" y="134" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#581c87">3. Lệnh</text>
+  <rect x="292" y="34" width="106" height="196" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+  <text x="345" y="134" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">2. Lập trình</text>
+  <text x="214" y="258" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">4 khu vực chính trong giao diện Scratch 2.0</text>
+
+  <!-- Right: Cat script blocks -->
+  <text x="550" y="36" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#1e293b">Khối lệnh cho Mèo con</text>
+  <rect x="440" y="54" width="220" height="32" rx="6" fill="#ca8a04"/>
+  <text x="454" y="75" font-family="sans-serif" font-weight="bold" font-size="12" fill="#ffffff">when ⚑ clicked</text>
+  <rect x="440" y="90" width="240" height="32" rx="6" fill="#7e22ce"/>
+  <text x="454" y="111" font-family="sans-serif" font-size="12" fill="#ffffff">say [Chào các bạn, tôi là Mèo con đây.]</text>
+  <rect x="440" y="126" width="220" height="32" rx="6" fill="#db2777"/>
+  <text x="454" y="147" font-family="sans-serif" font-size="12" fill="#ffffff">play sound [Meo con ▾]</text>
+  <rect x="440" y="162" width="220" height="32" rx="6" fill="#2563eb"/>
+  <text x="454" y="183" font-family="sans-serif" font-size="12" fill="#ffffff">move (200) steps</text>
+  <rect x="440" y="198" width="220" height="32" rx="6" fill="#2563eb"/>
+  <text x="454" y="219" font-family="sans-serif" font-size="12" fill="#ffffff">turn ↺ (45) degrees</text>
+</svg>

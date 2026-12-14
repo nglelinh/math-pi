@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <!-- Focus O at (45, 235) -->
+  <circle cx="45" cy="235" r="2.8" fill="#111"/>
+  <text x="30" y="240" font-family="serif" font-style="italic" font-size="13" fill="#111">O</text>
+  <!-- Orbit points A, B, C, D, E, F -->
+  <!-- A=(195, 235), B=(212, 182), C=(196, 130), D=(165, 86), E=(118, 56), F=(65, 62) -->
+  <!-- Intermediate points c, d, e, f (straight line extensions):
+       c = B + (B - A) = (229, 129)
+       d = C + (C - B) = (180, 78)
+       e = D + (D - C) = (134, 42)
+       f = E + (E - D) = (71, 26) -->
+  <!-- Rays from O to A, B, C, D, E, F and c, d, e, f -->
+  <line x1="45" y1="235" x2="195" y2="235" stroke="#555" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="45" y1="235" x2="212" y2="182" stroke="#555" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="45" y1="235" x2="196" y2="130" stroke="#555" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="45" y1="235" x2="165" y2="86" stroke="#555" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="45" y1="235" x2="118" y2="56" stroke="#555" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="45" y1="235" x2="65" y2="62" stroke="#555" stroke-width="1" stroke-dasharray="3,3"/>
+  <!-- Rays to c, d, e, f -->
+  <line x1="45" y1="235" x2="229" y2="129" stroke="#888" stroke-width="0.9" stroke-dasharray="2,3"/>
+  <line x1="45" y1="235" x2="180" y2="78" stroke="#888" stroke-width="0.9" stroke-dasharray="2,3"/>
+  <line x1="45" y1="235" x2="134" y2="42" stroke="#888" stroke-width="0.9" stroke-dasharray="2,3"/>
+  <line x1="45" y1="235" x2="71" y2="26" stroke="#888" stroke-width="0.9" stroke-dasharray="2,3"/>
+  <!-- Straight extensions Bc, Cd, De, Ef -->
+  <line x1="212" y1="182" x2="229" y2="129" stroke="#666" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="196" y1="130" x2="180" y2="78" stroke="#666" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="165" y1="86" x2="134" y2="42" stroke="#666" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="118" y1="56" x2="71" y2="26" stroke="#666" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <!-- Impulses cC, dD, eE, fF -->
+  <line x1="229" y1="129" x2="196" y2="130" stroke="#2d6a4f" stroke-width="1.1" stroke-dasharray="2,2"/>
+  <line x1="180" y1="78" x2="165" y2="86" stroke="#2d6a4f" stroke-width="1.1" stroke-dasharray="2,2"/>
+  <line x1="134" y1="42" x2="118" y2="56" stroke="#2d6a4f" stroke-width="1.1" stroke-dasharray="2,2"/>
+  <line x1="71" y1="26" x2="65" y2="62" stroke="#2d6a4f" stroke-width="1.1" stroke-dasharray="2,2"/>
+  <!-- Actual polygonal path A-B-C-D-E-F -->
+  <polyline points="195,235 212,182 196,130 165,86 118,56 65,62" fill="none" stroke="#111" stroke-width="1.8"/>
+  <!-- Dots and labels -->
+  <circle cx="195" cy="235" r="2.2" fill="#111"/>
+  <text x="196" y="250" font-family="serif" font-style="italic" font-size="13" fill="#111">A</text>
+  <circle cx="212" cy="182" r="2.2" fill="#111"/>
+  <text x="220" y="185" font-family="serif" font-style="italic" font-size="13" fill="#111">B</text>
+  <circle cx="196" cy="130" r="2.2" fill="#111"/>
+  <text x="184" y="128" font-family="serif" font-style="italic" font-size="13" fill="#111">C</text>
+  <circle cx="165" cy="86" r="2.2" fill="#111"/>
+  <text x="155" y="83" font-family="serif" font-style="italic" font-size="13" fill="#111">D</text>
+  <circle cx="118" cy="56" r="2.2" fill="#111"/>
+  <text x="108" y="52" font-family="serif" font-style="italic" font-size="13" fill="#111">E</text>
+  <circle cx="65" cy="62" r="2.2" fill="#111"/>
+  <text x="52" y="64" font-family="serif" font-style="italic" font-size="13" fill="#111">F</text>
+
+  <circle cx="229" cy="129" r="2" fill="#555"/>
+  <text x="235" y="131" font-family="serif" font-style="italic" font-size="12" fill="#444">c</text>
+  <circle cx="180" cy="78" r="2" fill="#555"/>
+  <text x="186" y="76" font-family="serif" font-style="italic" font-size="12" fill="#444">d</text>
+  <circle cx="134" cy="42" r="2" fill="#555"/>
+  <text x="139" y="38" font-family="serif" font-style="italic" font-size="12" fill="#444">e</text>
+  <circle cx="71" cy="26" r="2" fill="#555"/>
+  <text x="74" y="21" font-family="serif" font-style="italic" font-size="12" fill="#444">f</text>
+</svg>

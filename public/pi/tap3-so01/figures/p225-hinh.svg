@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <rect width="240" height="190" fill="#ffffff"/>
+  <polygon points="105,28 35,155 210,155" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- M at (110, 108) -->
+  <!-- AA1: A(105,28), M(110,108) -> y=155: t = 127/80 = 1.5875 -> A1 = (112.9, 155) -->
+  <!-- BB1: B(35,155), M(110,108) -> on AC: (105+u*105, 28+u*127) = (35+t*75, 155-t*47) => u=0.459 -> B1=(153.2, 86.3) -->
+  <!-- CC1: C(210,155), M(110,108) -> on AB: (105-u*70, 28+u*127) => u=0.491 -> C1=(70.6, 90.4) -->
+  <line x1="105" y1="28" x2="112.9" y2="155" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="35" y1="155" x2="153.2" y2="86.3" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="210" y1="155" x2="70.6" y2="90.4" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="102" y="21" font-family="serif" font-size="13" font-style="italic">A</text>
+  <text x="22" y="162" font-family="serif" font-size="13" font-style="italic">B</text>
+  <text x="215" y="162" font-family="serif" font-size="13" font-style="italic">C</text>
+  <text x="108" y="170" font-family="serif" font-size="12" font-style="italic">A<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="158" y="84" font-family="serif" font-size="12" font-style="italic">B<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="54" y="88" font-family="serif" font-size="12" font-style="italic">C<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="114" y="102" font-family="serif" font-size="12" font-style="italic">M</text>
+  <text x="92" y="76" font-family="serif" font-size="12" font-style="italic">a</text>
+  <text x="122" y="76" font-family="serif" font-size="12" font-style="italic">x</text>
+  <text x="72" y="114" font-family="serif" font-size="12" font-style="italic">y</text>
+  <text x="148" y="110" font-family="serif" font-size="12" font-style="italic">c</text>
+  <text x="88" y="142" font-family="serif" font-size="12" font-style="italic">b</text>
+  <text x="138" y="142" font-family="serif" font-size="12" font-style="italic">z</text>
+</svg>

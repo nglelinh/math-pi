@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 380">
+  <rect width="500" height="380" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.8" fill="none">
+    <!-- Circle (O) at (280,220), r=95 -->
+    <circle cx="280" cy="220" r="95" stroke="#2563eb" stroke-width="2"/>
+    <!-- A=(215,150), B=(310,130), C=(368,255), D=(230,300) -->
+    <polygon points="215,150 310,130 368,255 230,300"/>
+    <line x1="215" y1="150" x2="368" y2="255" stroke-dasharray="4,3"/>
+    <line x1="310" y1="130" x2="230" y2="300" stroke-dasharray="4,3"/>
+    <!-- Extensions to E and F -->
+    <line x1="215" y1="150" x2="70" y2="285"/>
+    <line x1="230" y1="300" x2="70" y2="285"/>
+    <line x1="310" y1="130" x2="265" y2="35"/>
+    <line x1="215" y1="150" x2="265" y2="35"/>
+    <!-- P=(330,301), Q=(252,311), R=(275,125), X=(200,170) -->
+    <line x1="330" y1="301" x2="70" y2="285" stroke="#dc2626"/>
+    <line x1="330" y1="301" x2="265" y2="35" stroke="#dc2626"/>
+    <line x1="252" y1="311" x2="265" y2="35" stroke="#059669"/>
+    <line x1="275" y1="125" x2="70" y2="285" stroke="#059669"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="280" cy="220" r="3"/><circle cx="215" cy="150" r="3.5"/><circle cx="310" cy="130" r="3.5"/>
+    <circle cx="368" cy="255" r="3.5"/><circle cx="230" cy="300" r="3.5"/><circle cx="70" cy="285" r="3.5"/>
+    <circle cx="265" cy="35" r="3.5"/><circle cx="330" cy="301" r="3.5"/><circle cx="252" cy="311" r="3.5"/>
+    <circle cx="275" cy="125" r="3.5"/><circle cx="200" cy="170" r="3.5"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="288" y="220">O</text><text x="200" y="145">A</text><text x="316" y="126">B</text>
+    <text x="376" y="260">C</text><text x="220" y="316">D</text><text x="52" y="290">E</text>
+    <text x="265" y="26">F</text><text x="336" y="316">P</text><text x="250" y="328">Q</text>
+    <text x="276" y="116">R</text><text x="184" y="172">X</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260">
+  <rect width="380" height="260" fill="#ffffff"/>
+  <rect x="60" y="40" width="240" height="170" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <!-- Median BD and median from A to midpoint of BD, and median from B to midpoint F of AD -->
+  <line x1="60" y1="210" x2="300" y2="40" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="60" y1="210" x2="180" y2="40" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="60" y1="125" x2="300" y2="40" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <!-- Projections from N(140, 96.7) -->
+  <line x1="140" y1="40" x2="140" y2="210" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+  <line x1="60" y1="96.7" x2="140" y2="96.7" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="140" cy="96.7" r="4.5" fill="#dc2626"/>
+  <circle cx="140" cy="40" r="3" fill="#0f172a"/>
+  <circle cx="60" cy="96.7" r="3" fill="#0f172a"/>
+  <circle cx="180" cy="40" r="3" fill="#0f172a"/>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="44" y="38">A</text>
+    <text x="44" y="220">B</text>
+    <text x="306" y="220">C</text>
+    <text x="306" y="38">D</text>
+    <text x="135" y="30">H</text>
+    <text x="176" y="30">F</text>
+    <text x="42" y="101">K</text>
+    <text x="148" y="110" fill="#dc2626" font-weight="bold">N</text>
+  </g>
+  <text x="190" y="244" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#475569">Trọng tâm N của ΔABD cho AH = AD/3 và AK = AB/3</text>
+</svg>

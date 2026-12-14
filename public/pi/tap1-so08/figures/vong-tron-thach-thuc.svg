@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+<rect width="280" height="280" fill="#ffffff"/>
+<circle cx="140" cy="140" r="102" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="155.2" y1="39.1" x2="124.8" y2="240.9" stroke="#334155" stroke-width="1.2"/>
+<line x1="211.6" y1="67.4" x2="68.4" y2="212.6" stroke="#334155" stroke-width="1.2"/>
+<line x1="240.6" y1="123.3" x2="39.4" y2="156.7" stroke="#334155" stroke-width="1.2"/>
+<line x1="231.2" y1="185.7" x2="48.8" y2="94.3" stroke="#334155" stroke-width="1.2"/>
+<line x1="186.9" y1="230.6" x2="93.1" y2="49.4" stroke="#334155" stroke-width="1.2"/>
+<g transform="translate(155.2,39.1) rotate(8.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+<text x="0" y="5" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">16</text>
+</g>
+<g transform="translate(211.6,67.4) rotate(44.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+<text x="0" y="5" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">2</text>
+</g>
+<g transform="translate(240.6,123.3) rotate(80.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+</g>
+<g transform="translate(231.2,185.7) rotate(116.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+</g>
+<g transform="translate(186.9,230.6) rotate(152.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+</g>
+<g transform="translate(124.8,240.9) rotate(188.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+<text x="0" y="5" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">8</text>
+</g>
+<g transform="translate(68.4,212.6) rotate(224.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+<text x="0" y="5" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">14</text>
+</g>
+<g transform="translate(39.4,156.7) rotate(260.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+</g>
+<g transform="translate(48.8,94.3) rotate(296.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+</g>
+<g transform="translate(93.1,49.4) rotate(332.6)">
+<rect x="-12" y="-12" width="24" height="24" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+</g>
+</svg>

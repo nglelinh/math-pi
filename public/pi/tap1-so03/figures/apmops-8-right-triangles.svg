@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190">
+  <rect width="340" height="190" fill="#ffffff"/>
+  <!-- E=(45,115), D=(125,115), B=(285,115), A=(45,35), C=(125,165) -->
+  <!-- Wait: AE=ED=DC=1, DB=2 -> scale 70px per unit: E=(45,105), D=(115,105), B=(255,105), A=(45,35), C=(115,175) -->
+  <polygon points="45,35 45,105 255,105" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="115,105 115,175 255,105" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="45" y="95" width="10" height="10" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <rect x="115" y="105" width="10" height="10" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <text x="40" y="28" font-family="serif" font-size="14" font-style="italic">A</text>
+  <text x="28" y="110" font-family="serif" font-size="14" font-style="italic">E</text>
+  <text x="108" y="97" font-family="serif" font-size="14" font-style="italic">D</text>
+  <text x="262" y="110" font-family="serif" font-size="14" font-style="italic">B</text>
+  <text x="111" y="187" font-family="serif" font-size="14" font-style="italic">C</text>
+</svg>

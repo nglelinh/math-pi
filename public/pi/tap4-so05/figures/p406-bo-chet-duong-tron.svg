@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <rect width="360" height="240" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.6" fill="none">
+    <!-- Circle (O) -->
+    <circle cx="120" cy="120" r="82" stroke-width="1.8"/>
+    <!-- Line l -->
+    <line x1="252" y1="22" x2="252" y2="218" stroke-width="1.8"/>
+    <!-- Jump path -->
+    <polyline points="199,142 252,118 197,92" stroke="#1f5a96" stroke-width="1.5" stroke-dasharray="4,3"/>
+  </g>
+  <!-- Points -->
+  <g fill="#111111">
+    <circle cx="120" cy="120" r="2.8"/>
+    <circle cx="199" cy="142" r="2.8"/>
+    <circle cx="252" cy="118" r="2.8"/>
+    <circle cx="197" cy="92" r="2.8"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="16" fill="#111111">
+    <text x="103" y="125">O</text>
+    <text x="259" y="38">ℓ</text>
+  </g>
+</svg>

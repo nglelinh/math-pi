@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220">
+  <rect width="580" height="220" fill="#ffffff"/>
+  <g font-family="serif" font-size="16" fill="#0f172a" text-anchor="middle">
+    <!-- Left tree: (∧I) and (→I) -->
+    <text x="90" y="60">[A]</text><text x="190" y="60">[B]</text>
+    <line x1="65" y1="75" x2="215" y2="75" stroke="#1e293b" stroke-width="1.8"/>
+    <text x="140" y="98">A ∧ B</text>
+    <text x="235" y="79" font-family="sans-serif" font-size="12" fill="#2563eb">(∧I)</text>
+    <line x1="85" y1="112" x2="195" y2="112" stroke="#1e293b" stroke-width="1.8"/>
+    <text x="140" y="136">B → (A ∧ B)</text>
+    <text x="218" y="116" font-family="sans-serif" font-size="12" fill="#2563eb">(→I)</text>
+
+    <!-- Right tree: Modus Ponens (→E) -->
+    <text x="370" y="60">A → B</text><text x="480" y="60">A</text>
+    <line x1="335" y1="75" x2="505" y2="75" stroke="#1e293b" stroke-width="1.8"/>
+    <text x="420" y="98">B</text>
+    <text x="530" y="79" font-family="sans-serif" font-size="12" fill="#dc2626">(→E)</text>
+
+    <text x="290" y="192" font-family="sans-serif" font-size="13" font-weight="bold">Cây suy diễn tự nhiên (Natural Deduction): (∧I), (→I) và (→E)</text>
+  </g>
+</svg>

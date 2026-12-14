@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="640" height="240" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <!-- Top row: Dữ liệu -> Hàm băm -> Giá trị băm -->
+  <rect x="32" y="34" width="100" height="44" rx="4" fill="#fef08a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="82" y="61" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#1e293b">Dữ liệu</text>
+  <line x1="132" y1="56" x2="188" y2="56" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <rect x="196" y="38" width="120" height="36" rx="6" fill="#d97706" stroke="#b45309"/>
+  <text x="256" y="61" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#ffffff">Hàm băm</text>
+  <line x1="316" y1="56" x2="380" y2="56" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <rect x="388" y="38" width="130" height="36" rx="6" fill="#0d9488" stroke="#0f766e"/>
+  <text x="453" y="61" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#ffffff">Giá trị băm</text>
+
+  <!-- Bottom row: Chữ ký số -> Giải mã -> Giá trị băm -->
+  <rect x="32" y="168" width="110" height="36" rx="6" fill="#0d9488" stroke="#0f766e"/>
+  <text x="87" y="191" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#ffffff">Chữ ký số</text>
+  <line x1="142" y1="186" x2="188" y2="186" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <rect x="196" y="168" width="120" height="36" rx="6" fill="#d97706" stroke="#b45309"/>
+  <text x="256" y="191" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#ffffff">Giải mã</text>
+  <line x1="316" y1="186" x2="380" y2="186" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <rect x="388" y="168" width="130" height="36" rx="6" fill="#0d9488" stroke="#0f766e"/>
+  <text x="453" y="191" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#ffffff">Giá trị băm</text>
+
+  <!-- Public key -->
+  <rect x="196" y="108" width="120" height="28" rx="14" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="256" y="126" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#1e40af">Khoá công khai</text>
+  <line x1="256" y1="136" x2="256" y2="162" stroke="#2563eb" stroke-width="2" marker-end="url(#arr2)"/>
+
+  <!-- Comparison =? -->
+  <line x1="453" y1="74" x2="453" y2="104" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <line x1="453" y1="168" x2="453" y2="138" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <text x="453" y="127" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#dc2626">= ?</text>
+</svg>

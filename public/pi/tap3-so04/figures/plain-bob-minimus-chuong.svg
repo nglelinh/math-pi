@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <rect width="360" height="320" fill="#ffffff"/>
+  <style>
+    .bell { fill: #e2e8f0; stroke: #475569; stroke-width: 2; }
+    .perm { font: bold 15px monospace; fill: #0f172a; text-anchor: middle; }
+    .swap { stroke: #0284c7; stroke-width: 1.5; }
+    .cap { font: italic 12px serif; fill: #334155; text-anchor: middle; }
+  </style>
+  <!-- Bell silhouette -->
+  <path d="M 110 45 C 110 20, 250 20, 250 45 L 285 245 L 305 268 L 55 268 L 75 245 Z" class="bell"/>
+  <!-- Column 1: x=105 -->
+  <text x="105" y="65" class="perm">1234</text>
+  <text x="105" y="90" class="perm">2143</text>
+  <text x="105" y="115" class="perm">2413</text>
+  <text x="105" y="140" class="perm">4231</text>
+  <text x="105" y="165" class="perm">4321</text>
+  <text x="105" y="190" class="perm">3412</text>
+  <text x="105" y="215" class="perm">3142</text>
+  <text x="105" y="240" class="perm">1324</text>
+  <!-- Column 2: x=180 -->
+  <text x="180" y="65" class="perm">1342</text>
+  <text x="180" y="90" class="perm">3124</text>
+  <text x="180" y="115" class="perm">3214</text>
+  <text x="180" y="140" class="perm">2341</text>
+  <text x="180" y="165" class="perm">2431</text>
+  <text x="180" y="190" class="perm">4213</text>
+  <text x="180" y="215" class="perm">4123</text>
+  <text x="180" y="240" class="perm">1432</text>
+  <!-- Column 3: x=255 -->
+  <text x="255" y="65" class="perm">1423</text>
+  <text x="255" y="90" class="perm">4132</text>
+  <text x="255" y="115" class="perm">4312</text>
+  <text x="255" y="140" class="perm">3421</text>
+  <text x="255" y="165" class="perm">3241</text>
+  <text x="255" y="190" class="perm">2314</text>
+  <text x="255" y="215" class="perm">2134</text>
+  <text x="255" y="240" class="perm">1243</text>
+  <text x="255" y="262" class="perm">1234</text>
+  <text x="180" y="302" class="cap">Hình 1: Khúc Plain Bob Minimus với tất cả 24 hoán vị</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <rect width="280" height="260" fill="#ffffff"/>
+  <!-- Circle (O) center (140,130), radius 98 -->
+  <circle cx="140" cy="130" r="98" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- A(152, 33), B(78, 205), C(222, 185) -->
+  <!-- F on AB: (106, 140), E on AC: (188, 112), D on (O): (48, 95), J orthocenter of AEF: (148, 82), L on (O): (212, 198) -->
+  <g stroke="#1e293b" stroke-width="1.4" fill="none">
+    <polygon points="152,33 78,205 222,185"/>
+    <!-- Circumcircle of AEF -->
+    <circle cx="148" cy="94" r="61" stroke="#2563eb"/>
+    <line x1="106" y1="140" x2="188" y2="112"/>
+    <line x1="48" y1="95" x2="188" y2="112"/>
+    <line x1="48" y1="95" x2="212" y2="198"/>
+    <line x1="152" y1="33" x2="212" y2="198"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="152" cy="33" r="2.5"/>
+    <circle cx="78" cy="205" r="2.5"/>
+    <circle cx="222" cy="185" r="2.5"/>
+    <circle cx="48" cy="95" r="2.5"/>
+    <circle cx="188" cy="112" r="2.5"/>
+    <circle cx="106" cy="140" r="2.5"/>
+    <circle cx="148" cy="82" r="2.5"/>
+    <circle cx="212" cy="198" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="152" y="25">A</text>
+    <text x="64" y="212">B</text>
+    <text x="228" y="192">C</text>
+    <text x="34" y="98">D</text>
+    <text x="195" y="114">E</text>
+    <text x="90" y="146">F</text>
+    <text x="155" y="78">J</text>
+    <text x="216" y="214">L</text>
+  </g>
+</svg>

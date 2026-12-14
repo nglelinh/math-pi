@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150">
+  <rect width="420" height="150" fill="#ffffff"/>
+  <!-- Hình 1: Two triangles sharing an edge, vertices mismatch (1 vs 4) -->
+  <g transform="translate(10,15)">
+    <polygon points="0,45 55,15 55,75" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+    <polygon points="110,45 55,15 55,75" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+    <g font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">
+      <text x="14" y="49">0</text><text x="46" y="30">1</text><text x="46" y="68">4</text>
+      <text x="64" y="30" fill="#dc2626">4</text><text x="64" y="68" fill="#dc2626">1</text><text x="96" y="49">5</text>
+    </g>
+    <text x="55" y="110" text-anchor="middle" font-family="serif" font-size="12" font-style="italic" fill="#334155">Hình 1</text>
+  </g>
+  <!-- Hình 2: Shifted along edge (no vertices touch) -->
+  <g transform="translate(150,15)">
+    <polygon points="0,35 55,5 55,65" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+    <polygon points="112,55 57,25 57,85" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+    <g font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">
+      <text x="14" y="39">0</text><text x="46" y="20">1</text><text x="46" y="58">4</text>
+      <text x="66" y="40">4</text><text x="66" y="78">1</text><text x="98" y="59">5</text>
+    </g>
+    <text x="56" y="110" text-anchor="middle" font-family="serif" font-size="12" font-style="italic" fill="#334155">Hình 2</text>
+  </g>
+  <!-- Hình 3: Touching only at a single vertex -->
+  <g transform="translate(290,15)">
+    <polygon points="0,15 0,75 55,45" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+    <polygon points="110,15 110,75 55,45" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+    <g font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">
+      <text x="10" y="29">1</text><text x="10" y="69">0</text><text x="43" y="49">4</text>
+      <text x="67" y="49">4</text><text x="100" y="29">5</text><text x="100" y="69">1</text>
+    </g>
+    <text x="55" y="110" text-anchor="middle" font-family="serif" font-size="12" font-style="italic" fill="#334155">Hình 3</text>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 235" width="340" height="235">
+<rect width="340" height="235" fill="#ffffff"/>
+<path d="M 40,45 C 40,20 155,20 165,45 C 175,65 105,60 105,82 C 105,105 185,105 190,75 C 195,45 250,25 285,45 C 315,62 315,190 275,205 C 240,218 220,185 240,168 C 260,152 245,130 215,142 C 185,154 205,195 175,208 C 140,222 65,205 60,170 C 55,135 125,150 130,125 C 135,100 50,115 40,85 Z" fill="none" stroke="#111827" stroke-width="2"/>
+<ellipse cx="268" cy="58" rx="14" ry="8" fill="#15803d" stroke="#111827" stroke-width="1"/>
+<g transform="translate(258,110) scale(1.3)">
+      <ellipse cx="0" cy="2" rx="8" ry="6" fill="#65a30d" stroke="#111827" stroke-width="1.2"/>
+      <circle cx="-4" cy="-4" r="2.8" fill="#a3e635" stroke="#111827" stroke-width="1"/>
+      <circle cx="4" cy="-4" r="2.8" fill="#a3e635" stroke="#111827" stroke-width="1"/>
+      <circle cx="-4" cy="-4" r="1" fill="#111827"/>
+      <circle cx="4" cy="-4" r="1" fill="#111827"/>
+      <path d="M -3,3 Q 0,5 3,3" fill="none" stroke="#111827" stroke-width="1"/>
+    </g>
+<text x="275" y="114" font-family="sans-serif" font-size="12" font-weight="bold" fill="#111827">Robin</text>
+<g transform="translate(72,42) scale(1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(138,84) scale(1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(165,132) scale(1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(135,190) scale(1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(230,178) scale(1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(145,52) scale(-1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(75,118) scale(-1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(225,152) scale(-1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+<g transform="translate(275,178) scale(-1,1)">
+      <ellipse cx="0" cy="0" rx="13" ry="4" fill="#4d7c0f" stroke="#111827" stroke-width="1.1"/>
+      <polygon points="10,-3 18,-1 18,2 10,3" fill="#65a30d" stroke="#111827" stroke-width="1"/>
+      <polygon points="-12,0 -20,-3 -18,0 -20,3" fill="#4d7c0f" stroke="#111827" stroke-width="1"/>
+      <circle cx="9" cy="-3.5" r="1.5" fill="#fef08a" stroke="#111827" stroke-width="0.8"/>
+    </g>
+</svg>

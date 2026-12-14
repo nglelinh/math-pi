@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180">
+  <rect width="260" height="180" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.4" fill="none">
+    <line x1="20" y1="126" x2="244" y2="126"/>
+    <line x1="100" y1="168" x2="100" y2="14"/>
+    <polyline points="239,122 244,126 239,130"/>
+    <polyline points="96,19 100,14 104,19"/>
+    <!-- Curve y = f(x) -->
+    <path d="M 46 84 Q 80 62 110 116 Q 144 176 176 58" stroke-width="1.7"/>
+    <!-- Secant from a(56,78) to b(172,72) -->
+    <line x1="40" y1="79" x2="210" y2="70" stroke-width="1.2"/>
+    <!-- Parallel tangent at c(70,74) -->
+    <line x1="40" y1="70" x2="190" y2="62" stroke-dasharray="4,3" stroke-width="1.2"/>
+    <line x1="56" y1="78" x2="56" y2="126" stroke-dasharray="3,3" stroke-width="1"/>
+    <line x1="172" y1="72" x2="172" y2="126" stroke-dasharray="3,3" stroke-width="1"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="56" cy="78" r="2.2"/>
+    <circle cx="70" cy="74" r="2.2"/>
+    <circle cx="172" cy="72" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111111">
+    <text x="236" y="140">x</text>
+    <text x="86" y="20">y</text>
+    <text x="86" y="140">O</text>
+    <text x="52" y="140">a</text>
+    <text x="168" y="140">b</text>
+    <text x="178" y="62">y = f(x)</text>
+  </g>
+</svg>

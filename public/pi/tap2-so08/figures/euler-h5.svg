@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 170" width="280" height="170">
+  <rect width="280" height="170" fill="#ffffff"/>
+  <!-- Outer torus -->
+  <ellipse cx="140" cy="85" rx="115" ry="62" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Inner hole -->
+  <path d="M 85 82 Q 140 110 195 82" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <path d="M 98 88 Q 140 66 182 88" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Two green circles on torus -->
+  <!-- Longitudinal circle -->
+  <ellipse cx="140" cy="85" rx="85" ry="38" fill="none" stroke="#16a34a" stroke-width="1.8"/>
+  <!-- Meridional circle around bottom tube -->
+  <ellipse cx="140" cy="121" rx="13" ry="26" fill="none" stroke="#16a34a" stroke-width="1.8"/>
+  <!-- Intersection point X^0 -->
+  <circle cx="140" cy="123" r="3.2" fill="#dc2626"/>
+</svg>

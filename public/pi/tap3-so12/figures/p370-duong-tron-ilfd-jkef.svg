@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300">
+  <rect width="340" height="300" fill="#fff"/>
+  <!-- Triangle ABC: C=(40,235), A=(265,245), B=(245,35) -->
+  <polygon points="40,235 265,245 245,35" fill="none" stroke="#111" stroke-width="1.8"/>
+  <!-- Bisector of C through D, E -->
+  <line x1="40" y1="235" x2="262" y2="128" stroke="#111" stroke-width="1.4"/>
+  <!-- Points D=(188,164), E=(212,152), F=(195,140), I=(105,172), J=(145,240), K=(220,243), L=(188,68) -->
+  <line x1="245" y1="35" x2="212" y2="152" stroke="#111" stroke-width="1.2"/>
+  <line x1="265" y1="245" x2="188" y2="164" stroke="#111" stroke-width="1.2"/>
+  <line x1="188" y1="68" x2="220" y2="243" stroke="#9b1c1c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="145" y1="240" x2="220" y2="243" stroke="#9b1c1c" stroke-width="1.2"/>
+  <line x1="245" y1="35" x2="195" y2="140" stroke="#111" stroke-width="1.2"/>
+  <line x1="265" y1="245" x2="195" y2="140" stroke="#111" stroke-width="1.2"/>
+  <!-- Dashed circles -->
+  <circle cx="145" cy="175" r="78" fill="none" stroke="#111" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <circle cx="215" cy="118" r="65" fill="none" stroke="#111" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <circle cx="195" cy="190" r="55" fill="none" stroke="#111" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <g fill="#111">
+    <circle cx="40" cy="235" r="2.5"/><circle cx="265" cy="245" r="2.5"/><circle cx="245" cy="35" r="2.5"/>
+    <circle cx="188" cy="164" r="2.5"/><circle cx="212" cy="152" r="2.5"/><circle cx="195" cy="140" r="2.5"/>
+    <circle cx="105" cy="172" r="2.5"/><circle cx="145" cy="240" r="2.5"/><circle cx="220" cy="243" r="2.5"/>
+    <circle cx="188" cy="68" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#111">
+    <text x="24" y="242">C</text>
+    <text x="272" y="252">A</text>
+    <text x="252" y="34">B</text>
+    <text x="174" y="168">D</text>
+    <text x="218" y="156">E</text>
+    <text x="184" y="136">F</text>
+    <text x="92" y="168">I</text>
+    <text x="140" y="258">J</text>
+    <text x="216" y="260">K</text>
+    <text x="174" y="66">L</text>
+  </g>
+</svg>

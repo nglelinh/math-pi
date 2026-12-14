@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <rect width="380" height="230" fill="#ffffff"/>
+  <!-- Left: Hình 2 -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="140" height="140" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <!-- Inscribed rectangle KLMN -->
+    <!-- K on BC (top: y=0, x=95), L on CD (right: x=140, y=95), M on AD (bottom: y=140, x=45), N on AB (left: x=0, y=45) -->
+    <polygon points="95,0 140,95 45,140 0,45" fill="#e2e8f0" fill-opacity="0.55" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- Diagonals KM and LN -->
+    <line x1="95" y1="0" x2="45" y2="140" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="140" y1="95" x2="0" y2="45" stroke="#2563eb" stroke-width="1.5"/>
+    <!-- Perpendiculars KP to AD and NQ to CD -->
+    <line x1="95" y1="0" x2="95" y2="140" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <line x1="0" y1="45" x2="140" y2="45" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <circle cx="70" cy="70" r="2.5" fill="#1e293b"/>
+    <g font-family="serif" font-size="13" fill="#1e293b" font-style="italic">
+      <text x="-14" y="8">B</text>
+      <text x="145" y="8">C</text>
+      <text x="145" y="148">D</text>
+      <text x="-14" y="148">A</text>
+      <text x="92" y="-5">K</text>
+      <text x="146" y="98">L</text>
+      <text x="41" y="156">M</text>
+      <text x="-15" y="49">N</text>
+      <text x="92" y="156">P</text>
+      <text x="146" y="49">Q</text>
+      <text x="58" y="66">O</text>
+    </g>
+    <text x="70" y="182" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b" font-style="italic">Hình 2</text>
+  </g>
+  <!-- Right: Hình 3 -->
+  <g transform="translate(215, 20)">
+    <rect x="0" y="0" width="140" height="140" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <polygon points="85,0 140,55 55,140 0,85" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+    <text x="70" y="182" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b" font-style="italic">Hình 3</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 165" width="270" height="165">
+  <rect width="270" height="165" fill="#ffffff"/>
+  <!-- Hemisphere -->
+  <path d="M 20,95 A 62,62 0 0,1 144,95" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <path d="M 20,95 A 62,20 0 0,0 144,95" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <path d="M 20,95 A 62,20 0 0,1 144,95" fill="none" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Spherical lune OAB -->
+  <path d="M 82,33 Q 112,62 110,112 L 122,110 Q 116,60 82,33 Z" fill="#64748b" stroke="#1e293b" stroke-width="1"/>
+  <text x="72" y="45" font-family="serif" font-size="12" font-style="italic">O</text>
+  <text x="102" y="127" font-family="serif" font-size="12" font-style="italic">A</text>
+  <text x="122" y="126" font-family="serif" font-size="12" font-style="italic">B</text>
+
+  <!-- Tall thin triangle on right -->
+  <polygon points="195,22 189,122 201,122" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="208" y1="22" x2="232" y2="22" stroke="#1e293b" stroke-width="1"/>
+  <line x1="208" y1="122" x2="232" y2="122" stroke="#1e293b" stroke-width="1"/>
+  <line x1="220" y1="22" x2="220" y2="122" stroke="#1e293b" stroke-width="1"/>
+  <text x="184" y="24" font-family="serif" font-size="12" font-style="italic">O</text>
+  <text x="180" y="126" font-family="serif" font-size="12" font-style="italic">A</text>
+  <text x="204" y="126" font-family="serif" font-size="12" font-style="italic">B</text>
+  <text x="225" y="75" font-family="serif" font-size="11" font-style="italic">πR/2</text>
+  <text x="195" y="138" font-family="serif" font-size="11" font-style="italic" text-anchor="middle">2πR/n</text>
+  <text x="135" y="156" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">Hình 9</text>
+</svg>

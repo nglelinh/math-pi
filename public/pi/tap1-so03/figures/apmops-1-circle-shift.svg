@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <rect width="460" height="190" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#64748b" stroke-width="1.3"/>
+    </pattern>
+    <clipPath id="c2">
+      <circle cx="345" cy="95" r="72"/>
+    </clipPath>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+    </marker>
+  </defs>
+  <!-- Left circle -->
+  <circle cx="115" cy="95" r="72" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="115" y1="23" x2="115" y2="167" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="43" y1="95" x2="187" y2="95" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="138" y1="26" x2="138" y2="164" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="45" y1="78" x2="185" y2="78" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="115" cy="95" r="2.5" fill="#111"/>
+  <text x="103" y="108" font-family="serif" font-size="13">O</text>
+  <line x1="115" y1="62" x2="136" y2="62" stroke="#111" stroke-width="1.1" marker-end="url(#arr)"/>
+  <text x="116" y="57" font-family="sans-serif" font-size="10">3cm</text>
+  <line x1="145" y1="95" x2="145" y2="80" stroke="#111" stroke-width="1.1" marker-end="url(#arr)"/>
+  <text x="150" y="90" font-family="sans-serif" font-size="10">2cm</text>
+  <!-- Right circle with shading -->
+  <g clip-path="url(#c2)">
+    <rect x="270" y="20" width="98" height="58" fill="url(#hatch)"/>
+    <rect x="368" y="78" width="60" height="92" fill="url(#hatch)"/>
+  </g>
+  <circle cx="345" cy="95" r="72" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="368" y1="26" x2="368" y2="164" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="275" y1="78" x2="415" y2="78" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="345" cy="95" r="2.5" fill="#111"/>
+  <text x="333" y="108" font-family="serif" font-size="13">O</text>
+  <text x="348" y="57" font-family="sans-serif" font-size="10">3cm</text>
+  <text x="380" y="90" font-family="sans-serif" font-size="10">2cm</text>
+</svg>

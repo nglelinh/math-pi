@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230">
+  <rect width="100%" height="100%" fill="#ffffff" rx="6"/>
+  <circle cx="150" cy="120" r="80" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="150" cy="120" r="3" fill="#1e293b"/>
+  <text x="142" y="136" font-family="serif" font-size="14" font-style="italic">Mᵢ</text>
+  <circle cx="115" cy="95" r="3" fill="#b91c1c"/>
+  <text x="100" y="90" font-family="serif" font-size="14" font-style="italic">Pᵢ</text>
+  <circle cx="245" cy="85" r="3" fill="#0f766e"/>
+  <text x="252" y="85" font-family="serif" font-size="14" font-style="italic">M</text>
+  <line x1="150" y1="120" x2="220" y2="155" stroke="#475569" stroke-width="1.5"/>
+  <text x="188" y="132" font-family="serif" font-size="13" font-style="italic">r</text>
+  <text x="80" y="50" font-family="serif" font-size="14" font-style="italic">C ≡ C₁</text>
+</svg>

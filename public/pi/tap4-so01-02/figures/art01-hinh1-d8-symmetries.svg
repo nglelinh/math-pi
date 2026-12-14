@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="540" height="250">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="47.0" y="37.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="37.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<text x="109.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<text x="109.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<text x="37.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<text x="75" y="121.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">id</text>
+<rect x="177.0" y="37.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="167.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<text x="239.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<text x="239.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<text x="167.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<path d="M 193 55 A 15 15 0 1 1 191 71" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="189,67 194,74 187,75" fill="#2563eb"/>
+<text x="205" y="121.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">r90°</text>
+<rect x="307.0" y="37.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="297.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<text x="369.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<text x="369.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<text x="297.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<path d="M 323 55 A 15 15 0 1 1 321 71" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="319,67 324,74 317,75" fill="#2563eb"/>
+<text x="335" y="121.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">r180°</text>
+<rect x="437.0" y="37.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="427.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<text x="499.0" y="33.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<text x="499.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<text x="427.0" y="105.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<path d="M 453 55 A 15 15 0 1 1 451 71" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="449,67 454,74 447,75" fill="#2563eb"/>
+<text x="465" y="121.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">r270°</text>
+<rect x="47.0" y="157.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="37.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<text x="109.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<text x="109.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<text x="37.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<line x1="39.0" y1="185" x2="111.0" y2="185" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="75" y="241.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">fh</text>
+<rect x="177.0" y="157.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="167.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<text x="239.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<text x="239.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<text x="167.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<line x1="205" y1="149.0" x2="205" y2="221.0" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="205" y="241.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">fv</text>
+<rect x="307.0" y="157.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="297.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<text x="369.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<text x="369.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<text x="297.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<line x1="301.0" y1="151.0" x2="369.0" y2="219.0" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="335" y="241.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">fd</text>
+<rect x="437.0" y="157.0" width="56" height="56" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="427.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">c</text>
+<text x="499.0" y="153.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">b</text>
+<text x="499.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">a</text>
+<text x="427.0" y="225.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a">d</text>
+<line x1="499.0" y1="151.0" x2="431.0" y2="219.0" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="465" y="241.0" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#334155">fd'</text>
+</svg>

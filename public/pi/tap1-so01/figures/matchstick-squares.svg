@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220">
+  <rect width="440" height="220" fill="#ffffff"/>
+  <!-- Before: 3 squares -->
+  <g transform="translate(35,20)">
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+    <rect x="52" y="0" width="52" height="52" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+    <line x1="52" y1="52" x2="52" y2="104" stroke="#1e293b" stroke-width="2.2"/>
+    <rect x="26" y="104" width="52" height="52" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+    <text x="52" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Ban đầu: 3 hình vuông</text>
+  </g>
+  <!-- After: 5 squares -->
+  <g transform="translate(260,20)">
+    <!-- Dashed original outline -->
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <!-- Remaining + moved sticks forming 5 squares (4 small + 1 big 2x2) -->
+    <rect x="52" y="0" width="52" height="52" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    <rect x="104" y="0" width="52" height="52" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    <rect x="52" y="52" width="52" height="52" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    <rect x="104" y="52" width="52" height="52" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    <rect x="26" y="104" width="52" height="52" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+    <text x="78" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Sau khi xếp: 5 hình vuông</text>
+  </g>
+</svg>

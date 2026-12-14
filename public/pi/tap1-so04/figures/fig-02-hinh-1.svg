@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <defs>
+    <pattern id="hatch1" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#666" stroke-width="1"/>
+    </pattern>
+    <pattern id="hatch2" width="8" height="8" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#666" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- Main square b x b: top-left (50, 40), size 180x180, c=55, b-c=125 -->
+  <rect x="50" y="40" width="180" height="180" fill="none" stroke="#111" stroke-width="2"/>
+  <!-- Top-right c x c square -->
+  <rect x="175" y="40" width="55" height="55" fill="url(#hatch2)" stroke="#111" stroke-width="1.5"/>
+  <!-- Left-top (b-c) x c rectangle -->
+  <rect x="50" y="40" width="125" height="55" fill="url(#hatch1)" stroke="#111" stroke-width="1.5"/>
+  <!-- Right-bottom c x (b-c) rectangle -->
+  <rect x="175" y="95" width="55" height="125" fill="url(#hatch1)" stroke="#111" stroke-width="1.5"/>
+  <!-- Dimension c top -->
+  <line x1="175" y1="26" x2="230" y2="26" stroke="#111" stroke-width="1.2"/>
+  <path d="M180,22 L175,26 L180,30 M225,22 L230,26 L225,30" fill="none" stroke="#111" stroke-width="1.2"/>
+  <text x="202" y="20" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#111">c</text>
+  <!-- Dimension c right -->
+  <line x1="244" y1="40" x2="244" y2="95" stroke="#111" stroke-width="1.2"/>
+  <path d="M240,45 L244,40 L248,45 M240,90 L244,95 L248,90" fill="none" stroke="#111" stroke-width="1.2"/>
+  <text x="256" y="72" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#111">c</text>
+  <!-- Dimension b left -->
+  <line x1="36" y1="40" x2="36" y2="220" stroke="#111" stroke-width="1.2"/>
+  <path d="M32,45 L36,40 L40,45 M32,215 L36,220 L40,215" fill="none" stroke="#111" stroke-width="1.2"/>
+  <text x="24" y="135" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#111">b</text>
+  <!-- Dimension b-c bottom -->
+  <line x1="50" y1="234" x2="175" y2="234" stroke="#111" stroke-width="1.2"/>
+  <path d="M55,230 L50,234 L55,238 M170,230 L175,234 L170,238" fill="none" stroke="#111" stroke-width="1.2"/>
+  <text x="112" y="252" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#111">b − c</text>
+</svg>

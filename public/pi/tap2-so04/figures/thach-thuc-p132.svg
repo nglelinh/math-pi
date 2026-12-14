@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 275" width="310" height="275">
+  <rect width="310" height="275" fill="#ffffff"/>
+  <polygon points="45.0,140.0 110.0,194.0 220.0,194.0 265.0,140.0 175.0,32.0" fill="none" stroke="#1a1a1a" stroke-width="1.4"/>
+  <line x1="45.0" y1="140.0" x2="265.0" y2="140.0" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="110.0" y1="194.0" x2="175.0" y2="248.0" stroke="#1a1a1a" stroke-width="1.1"/>
+  <line x1="220.0" y1="194.0" x2="175.0" y2="248.0" stroke="#1a1a1a" stroke-width="1.1"/>
+  <line x1="45.0" y1="140.0" x2="220.0" y2="194.0" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="110.0" y1="194.0" x2="265.0" y2="140.0" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="175.0" y1="32.0" x2="175.0" y2="248.0" stroke="#444" stroke-width="1"/>
+  <line x1="175.0" y1="32.0" x2="155.0" y2="248.0" stroke="#444" stroke-width="1"/>
+  <line x1="175.0" y1="248.0" x2="155.0" y2="248.0" stroke="#444" stroke-width="1"/>
+  <line x1="155.0" y1="140.0" x2="155.0" y2="248.0" stroke="#444" stroke-width="1"/>
+  <line x1="165.0" y1="140.0" x2="110.0" y2="194.0" stroke="#444" stroke-width="1"/>
+  <line x1="165.0" y1="140.0" x2="220.0" y2="194.0" stroke="#444" stroke-width="1"/>
+  <line x1="45.0" y1="140.0" x2="155.0" y2="248.0" stroke="#444" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="265.0" y1="140.0" x2="155.0" y2="248.0" stroke="#444" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="31.0" y="144.0" font-family="serif" font-style="italic" font-size="13">A</text>
+  <text x="96.0" y="202.0" font-family="serif" font-style="italic" font-size="13">B</text>
+  <text x="226.0" y="202.0" font-family="serif" font-style="italic" font-size="13">C</text>
+  <text x="271.0" y="144.0" font-family="serif" font-style="italic" font-size="13">D</text>
+  <text x="171.0" y="25.0" font-family="serif" font-style="italic" font-size="13">E</text>
+  <text x="180.0" y="258.0" font-family="serif" font-style="italic" font-size="13">F</text>
+  <text x="179.0" y="135.0" font-family="serif" font-style="italic" font-size="12">H</text>
+  <text x="145.0" y="135.0" font-family="serif" font-style="italic" font-size="12">J</text>
+  <text x="149.7" y="186.0" font-family="serif" font-style="italic" font-size="12">P</text>
+  <text x="168.0" y="135.0" font-family="serif" font-style="italic" font-size="12">Q</text>
+  <text x="141.0" y="258.0" font-family="serif" font-style="italic" font-size="13">R</text>
+</svg>

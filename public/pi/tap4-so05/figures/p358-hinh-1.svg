@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#ffffff"/>
+  <polygon points="48,136 146,56 228,136" fill="#f3d8c7" stroke="#111111" stroke-width="1.6"/>
+  <g stroke="#111111" stroke-width="1.6" fill="none">
+    <line x1="48" y1="136" x2="22" y2="174"/>
+    <line x1="228" y1="136" x2="274" y2="174"/>
+    <line x1="146" y1="56" x2="146" y2="136" stroke-width="1.3"/>
+    <polyline points="146,126 156,126 156,136" stroke-width="1.2"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="48" cy="136" r="2.5"/>
+    <circle cx="146" cy="56" r="2.5"/>
+    <circle cx="228" cy="136" r="2.5"/>
+    <circle cx="22" cy="174" r="2.5"/>
+    <circle cx="274" cy="174" r="2.5"/>
+    <circle cx="146" cy="136" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="16" fill="#111111">
+    <text x="32" y="136">X</text>
+    <text x="142" y="45">Y</text>
+    <text x="234" y="136">Z</text>
+    <text x="142" y="154">Y₁</text>
+  </g>
+</svg>

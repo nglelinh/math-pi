@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 210" width="410" height="210" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="410" height="210" fill="#ffffff"/>
+<circle cx="85.0" cy="110.0" r="62.0" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="85.0" cy="110.0" r="48.0" fill="none" stroke="#60a5fa" stroke-width="1.2"/>
+<circle cx="85.0" cy="110.0" r="34.0" fill="none" stroke="#93c5fd" stroke-width="1.2"/>
+<circle cx="85.0" cy="110.0" r="20.0" fill="none" stroke="#bfdbfe" stroke-width="1.2"/>
+<line x1="85.0" y1="110.0" x2="147.0" y2="110.0" stroke="#dc2626" stroke-width="1.6"/>
+<text x="116.0" y="102.0" font-size="13" text-anchor="middle" fill="#dc2626" font-style="italic">R</text>
+<text x="175.0" y="115.0" font-size="22" text-anchor="middle" fill="#111827">→</text>
+<polygon points="210,170 210,50 380,170" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="196.0" y="115.0" font-size="13" text-anchor="middle" fill="#111827" font-style="italic">R</text>
+<text x="295.0" y="190.0" font-size="13" text-anchor="middle" fill="#111827" font-style="italic">2πR</text>
+</svg>

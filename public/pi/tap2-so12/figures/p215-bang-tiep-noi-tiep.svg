@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <rect width="360" height="250" fill="#ffffff"/>
+  <style>
+    .line { stroke: #0f172a; stroke-width: 1.2; fill: none; }
+    .circ { stroke: #0f172a; stroke-width: 1.3; fill: none; }
+    .dot { fill: #0f172a; }
+    .lbl { font: italic 12px serif; fill: #0f172a; }
+  </style>
+  <!-- Base line L-B-H-D-C-M -->
+  <line x1="25" y1="195" x2="340" y2="195" class="line"/>
+  <!-- Triangle ABC: A=(175, 75), B=(125, 195), C=(260, 195) -->
+  <polygon points="175,75 125,195 260,195" class="line"/>
+  <!-- Altitude AH -->
+  <line x1="175" y1="75" x2="175" y2="195" class="line"/>
+  <!-- Excircle Omega_C (left): center I_c=(78, 130), radius 65 -->
+  <circle cx="78" cy="130" r="65" class="circ"/>
+  <!-- Extended AB and AC -->
+  <line x1="175" y1="75" x2="92" y2="274" class="line"/>
+  <line x1="175" y1="75" x2="325" y2="14" class="line"/>
+  <!-- Line MB1 and LC1 meeting at X on AH -->
+  <line x1="78" y1="195" x2="145" y2="148" class="line"/>
+  <line x1="315" y1="195" x2="215" y2="128" class="line"/>
+  <line x1="145" y1="148" x2="215" y2="128" class="line"/>
+  <!-- Labels -->
+  <text x="172" y="66" class="lbl">A</text>
+  <text x="120" y="210" class="lbl">B</text>
+  <text x="170" y="210" class="lbl">H</text>
+  <text x="256" y="210" class="lbl">C</text>
+  <text x="72" y="210" class="lbl">L</text>
+  <text x="310" y="210" class="lbl">M</text>
+  <text x="64" y="130" class="lbl">Ic</text>
+  <text x="130" y="142" class="lbl">C₁</text>
+  <text x="220" y="128" class="lbl">B₁</text>
+  <text x="180" y="140" class="lbl">X</text>
+  <text x="182" y="166" class="lbl">I</text>
+</svg>

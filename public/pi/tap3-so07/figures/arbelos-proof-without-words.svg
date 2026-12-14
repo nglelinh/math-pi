@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210">
+  <rect width="560" height="210" fill="#ffffff"/>
+  <!-- Left: Arbelos A (P=30, Q=110, R=240 => R_big=105, center=135; r1=40, c1=70; r2=65, c2=175) -->
+  <!-- y_base = 165. Height QS = sqrt(80*130) = 101.98 -->
+  <path d="M 30,165 A 105,105 0 0,1 240,165 A 65,65 0 0,0 110,165 A 40,40 0 0,0 30,165 Z" fill="#ea580c" stroke="#1e293b" stroke-width="2"/>
+  <line x1="30" y1="165" x2="240" y2="165" stroke="#1e293b" stroke-width="2"/>
+  <line x1="110" y1="165" x2="110" y2="63" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="26" y="182" font-family="serif" font-size="13" font-style="italic">P</text>
+  <text x="107" y="182" font-family="serif" font-size="13" font-style="italic">Q</text>
+  <text x="238" y="182" font-family="serif" font-size="13" font-style="italic">R</text>
+  <text x="110" y="54" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">S</text>
+  <text x="145" y="100" font-family="serif" font-size="15" font-style="italic" fill="#ffffff" font-weight="bold">A</text>
+
+  <text x="275" y="120" font-family="serif" font-size="22" font-weight="bold" fill="#1e293b">=</text>
+
+  <!-- Right: Circle C on diameter QS -->
+  <g transform="translate(290,0)">
+    <path d="M 30,165 A 105,105 0 0,1 240,165" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 30,165 A 40,40 0 0,1 110,165" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 110,165 A 65,65 0 0,1 240,165" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="30" y1="165" x2="240" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="110" cy="114" r="51" fill="#84cc16" fill-opacity="0.75" stroke="#1e293b" stroke-width="2"/>
+    <line x1="110" y1="165" x2="110" y2="63" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="110" y="182" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">Q</text>
+    <text x="110" y="54" font-family="serif" font-size="13" font-style="italic" text-anchor="middle">S</text>
+    <text x="95" y="118" font-family="serif" font-size="15" font-style="italic" font-weight="bold" fill="#1e293b">C</text>
+  </g>
+  <text x="280" y="200" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#475569">Định lí Ác-si-mét: Diện tích hình Arbelos (A) bằng diện tích hình tròn đường kính QS (C)</text>
+</svg>

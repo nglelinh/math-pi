@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230">
+  <rect width="280" height="230" fill="#ffffff"/>
+  <!-- 5 walls -->
+  <g stroke="#1e293b" stroke-width="1.6" fill="none">
+    <!-- A1-A2 and A1-A3 -->
+    <line x1="140" y1="25" x2="55" y2="205"/>
+    <line x1="140" y1="25" x2="225" y2="205"/>
+    <!-- a and b -->
+    <line x1="89" y1="133" x2="225" y2="205"/>
+    <line x1="191" y1="133" x2="55" y2="205"/>
+    <!-- 5th wall through A9 and A10, intersecting A1-A2 and A1-A3 -->
+    <line x1="106" y1="97" x2="174" y2="97" stroke="#2563eb" stroke-width="1.8"/>
+  </g>
+  <!-- 10 castles (points) -->
+  <!-- Wait: 5th wall goes through A9 (on a inside A1A2A8A3? Wait: on a between A8 and A1-A2, and on b between A8 and A1-A3!) -->
+  <!-- Let's place A9 on line (191,133)-(55,205) or (89,133)-(225,205) inside A1A2A8A3. Actually, line from (106,97) to (174,97) is inside A1A2A8A3! Wait: A8 is at (140, 160.3). On a=(89,133)-(225,205), y goes from 133 to 205, so y=125 isn't on it. Let's make 5th line horizontal at y=148! -->
+  <g stroke="#1e293b" stroke-width="1.6" fill="none">
+    <rect x="0" y="0" width="280" height="230" fill="#ffffff" stroke="none"/>
+    <line x1="140" y1="25" x2="55" y2="205"/>
+    <line x1="140" y1="25" x2="225" y2="205"/>
+    <line x1="89" y1="133" x2="225" y2="205"/>
+    <line x1="191" y1="133" x2="55" y2="205"/>
+    <!-- 5th wall: y = 148, x from 81.9 to 198.1 (on A1A2 and A1A3) -->
+    <!-- Intersects a=(89,133)-(225,205) at t=(148-133)/72=15/72=0.2083 => x=89+0.2083*136=117.3 -->
+    <!-- Intersects b=(191,133)-(55,205) at x=191-0.2083*136=162.7 -->
+    <line x1="81.9" y1="148" x2="198.1" y2="148" stroke="#2563eb" stroke-width="1.8"/>
+  </g>
+  <g fill="#1e293b">
+    <!-- A1, A2, A3 -->
+    <circle cx="140" cy="25" r="3.5"/>
+    <circle cx="55" cy="205" r="3.5"/>
+    <circle cx="225" cy="205" r="3.5"/>
+    <!-- 2 points on A1A2: (89,133) and (81.9, 148) -->
+    <circle cx="89" cy="133" r="3.5"/>
+    <circle cx="81.9" cy="148" r="3.5"/>
+    <!-- 2 points on A1A3: (191,133) and (198.1, 148) -->
+    <circle cx="191" cy="133" r="3.5"/>
+    <circle cx="198.1" cy="148" r="3.5"/>
+    <!-- A8 intersection of a and b: (140, 160.3) -->
+    <circle cx="140" cy="160.3" r="3.5"/>
+    <!-- A9 and A10 protected inside -->
+    <circle cx="117.3" cy="148" r="4" fill="#dc2626"/>
+    <circle cx="162.7" cy="148" r="4" fill="#dc2626"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#0f172a">
+    <text x="140" y="16" text-anchor="middle">A<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="44" y="212" text-anchor="end">A<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="235" y="212" text-anchor="start">A<tspan dy="3" font-size="9">3</tspan></text>
+    <text x="140" y="177" text-anchor="middle">A<tspan dy="3" font-size="9">8</tspan></text>
+    <text x="117" y="139" text-anchor="middle" fill="#dc2626">A<tspan dy="3" font-size="9">9</tspan></text>
+    <text x="163" y="139" text-anchor="middle" fill="#dc2626">A<tspan dy="3" font-size="9">10</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" width="380" height="250">
+  <rect width="380" height="250" fill="#fafafa" rx="8"/>
+  <!-- Triangle base 12 (from 60 to 320, length 260), height 8 (from 200 up to 50, height 150) -->
+  <polygon points="60,200 320,200 190,50" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <!-- Altitude h=8 -->
+  <line x1="190" y1="50" x2="190" y2="200" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <!-- Inscribed square of side 4.8 -->
+  <rect x="138" y="110" width="104" height="90" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="190" y="160" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#1e3a8a">x²</text>
+  <text x="115" y="115" font-family="sans-serif" font-size="13" fill="#0f172a">10</text>
+  <text x="255" y="115" font-family="sans-serif" font-size="13" fill="#0f172a">10</text>
+  <text x="190" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f172a">12 (chiều cao = 8)</text>
+  <text x="190" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hình 3: Mảnh đất tam giác và hình vuông nội tiếp cạnh x = 4,8</text>
+</svg>

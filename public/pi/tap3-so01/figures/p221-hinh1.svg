@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <rect width="220" height="210" fill="#ffffff"/>
+  <circle cx="110" cy="110" r="72" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="88.7" cy="82.7" r="37.3" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="38.7" y1="120.0" x2="181.3" y2="120.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="68.7" y1="51.0" x2="110.0" y2="182.0" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="110" cy="110" r="2" fill="#1e293b"/>
+  <circle cx="88.7" cy="82.7" r="2" fill="#2563eb"/>
+  <text x="25.7" y="124.0" font-family="serif" font-size="13" font-style="italic">A</text>
+  <text x="186.3" y="124.0" font-family="serif" font-size="13" font-style="italic">B</text>
+  <text x="58.7" y="45.0" font-family="serif" font-size="13" font-style="italic">M</text>
+  <text x="92.7" y="80.7" font-family="serif" font-size="12" font-style="italic">K</text>
+  <text x="84.7" y="134.0" font-family="serif" font-size="12" font-style="italic">N</text>
+  <text x="115" y="106" font-family="serif" font-size="12" font-style="italic">O</text>
+  <text x="107.0" y="197.0" font-family="serif" font-size="13" font-style="italic">C</text>
+</svg>

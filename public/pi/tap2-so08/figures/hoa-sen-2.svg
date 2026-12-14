@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 270" width="260" height="270">
+  <rect width="260" height="270" fill="#ffffff"/>
+  <!-- Right triangle ABC at A, BC horizontal at y=135: B=(85,135), C=(185,135) -> BC=100 -->
+  <!-- Let AB=60, AC=80 -> A = (85 + 36, 135 - 48) = (121, 87). Check: 36^2+48^2=60^2, 64^2+48^2=80^2! -->
+  <!-- Square BCOF below BC: B(85,135), C(185,135), O(185,235), F(85,235) -->
+  <!-- Altitude AH: H=(121, 135), extended to E=(121, 235) -->
+  <!-- Square ABDM on AB: vec AB = (-36, 48), outward perp (-48, -36):
+       M = A + (-48, -36) = (73, 51), D = B + (-48, -36) = (37, 99) -->
+  <!-- Square ACQP on AC: vec AC = (64, 48), outward perp (48, -64):
+       P = A + (48, -64) = (169, 23), Q = C + (48, -64) = (233, 71) -->
+  <!-- Triangle BGF congruent to ABC below: G=(37, 183)? Wait: in figure, G is below-left of F(85,235) or F is (85,235), E is (121,235), O is (185,235), K is on extension/right: K=(220,165) -->
+  <g stroke="#1e293b" stroke-width="1.2" fill="none">
+    <!-- Triangle ABC -->
+    <polygon points="121,87 85,135 185,135" fill="#f8fafc"/>
+    <!-- Square BCOF -->
+    <rect x="85" y="135" width="100" height="100"/>
+    <!-- Square ABDM -->
+    <polygon points="121,87 85,135 37,99 73,51"/>
+    <!-- Square ACQP -->
+    <polygon points="121,87 185,135 233,71 169,23"/>
+    <!-- Altitude AE -->
+    <line x1="121" y1="87" x2="121" y2="235"/>
+    <!-- Auxiliary lines AF, BE? No, AF, AE, BF, DC, etc. -->
+    <line x1="121" y1="87" x2="85" y2="235" stroke="#2563eb"/>
+    <line x1="85" y1="135" x2="37" y2="207"/>
+    <line x1="37" y1="207" x2="85" y2="235"/>
+    <line x1="185" y1="135" x2="215" y2="155"/>
+    <line x1="215" y1="155" x2="185" y2="235"/>
+  </g>
+  <g font-family="serif" font-size="11" font-style="italic" fill="#0f172a">
+    <text x="121" y="79" text-anchor="middle">A</text>
+    <text x="77" y="138" text-anchor="end">B</text>
+    <text x="191" y="138">C</text>
+    <text x="126" y="147">H</text>
+    <text x="121" y="248" text-anchor="middle">E</text>
+    <text x="85" y="248" text-anchor="middle">F</text>
+    <text x="185" y="248" text-anchor="middle">O</text>
+    <text x="30" y="212" text-anchor="end">G</text>
+    <text x="220" y="158">K</text>
+    <text x="69" y="45" text-anchor="end">M</text>
+    <text x="30" y="102" text-anchor="end">D</text>
+    <text x="169" y="17" text-anchor="middle">P</text>
+    <text x="238" y="73">Q</text>
+  </g>
+</svg>

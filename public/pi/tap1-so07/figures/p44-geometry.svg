@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320">
+  <rect width="460" height="320" fill="#fafafa" rx="8"/>
+  <!-- Circle (O) -->
+  <circle cx="260" cy="145" r="95" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Circle (I) circumcircle of TBH -->
+  <circle cx="155" cy="175" r="92" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <!-- Points: O(260,145), A(200,71), T(72,216), B(175,216), C(332,216) -->
+  <line x1="72" y1="216" x2="355" y2="216" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="72" y1="216" x2="220" y2="48" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- Triangle ABC -->
+  <polygon points="200,71 175,216 332,216" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Line OT -->
+  <line x1="72" y1="216" x2="260" y2="145" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- AH perp OT -->
+  <line x1="200" y1="71" x2="188" y2="172" stroke="#16a34a" stroke-width="1.4"/>
+  <!-- Line BD meeting OT at K -->
+  <line x1="175" y1="216" x2="215" y2="61" stroke="#7c3aed" stroke-width="1.4"/>
+  <!-- Labels -->
+  <circle cx="260" cy="145" r="3" fill="#0f172a"/><text x="267" y="148" font-family="serif" font-style="italic" font-size="14">O</text>
+  <circle cx="200" cy="71" r="3" fill="#0f172a"/><text x="188" y="65" font-family="serif" font-style="italic" font-size="14">A</text>
+  <circle cx="175" cy="216" r="3" fill="#0f172a"/><text x="170" y="233" font-family="serif" font-style="italic" font-size="14">B</text>
+  <circle cx="332" cy="216" r="3" fill="#0f172a"/><text x="336" y="232" font-family="serif" font-style="italic" font-size="14">C</text>
+  <circle cx="72" cy="216" r="3" fill="#0f172a"/><text x="58" y="220" font-family="serif" font-style="italic" font-size="14">T</text>
+  <circle cx="188" cy="172" r="3" fill="#16a34a"/><text x="193" y="185" font-family="serif" font-style="italic" font-size="14">H</text>
+  <circle cx="155" cy="175" r="3" fill="#2563eb"/><text x="140" y="172" font-family="serif" font-style="italic" font-size="14">I</text>
+  <circle cx="215" cy="61" r="3" fill="#7c3aed"/><text x="218" y="55" font-family="serif" font-style="italic" font-size="14">D</text>
+  <circle cx="185" cy="173" r="3" fill="#dc2626"/><text x="168" y="168" font-family="serif" font-style="italic" font-size="14">K</text>
+  <text x="230" y="302" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hình minh họa bài toán P44</text>
+</svg>

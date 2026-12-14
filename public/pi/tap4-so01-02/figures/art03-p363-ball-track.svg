@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" width="520" height="230">
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<line x1="25" y1="120" x2="495" y2="120" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+<!-- R1=90 lower semicircle: center (130,120), x from 40 to 220 -->
+<path d="M 40 120 A 90 90 0 0 0 220 120" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+<path d="M 45 120 A 85 85 0 0 0 215 120" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,3"/>
+<!-- R2=60 upper semicircle: center (280,120), x from 220 to 340 -->
+<path d="M 220 120 A 60 60 0 0 1 340 120" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+<path d="M 215 120 A 65 65 0 0 1 345 120" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,3"/>
+<!-- R3=70 lower semicircle: center (410,120), x from 340 to 480 -->
+<path d="M 340 120 A 70 70 0 0 0 480 120" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+<path d="M 345 120 A 65 65 0 0 0 475 120" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,3"/>
+<!-- Ball at A and B -->
+<circle cx="45" cy="120" r="5" fill="#0f172a"/>
+<circle cx="475" cy="120" r="5" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+<text x="26" y="124" font-family="serif" font-size="14" font-style="italic">A</text>
+<text x="486" y="124" font-family="serif" font-size="14" font-style="italic">B</text>
+<!-- Radii lines -->
+<line x1="130" y1="120" x2="80" y2="195" stroke="#334155" stroke-width="1.2"/>
+<text x="72" y="162" font-family="serif" font-size="12" font-style="italic">R₁ - 2</text>
+<line x1="130" y1="120" x2="175" y2="198" stroke="#334155" stroke-width="1.2"/>
+<text x="155" y="172" font-family="serif" font-size="12" font-style="italic">R₁</text>
+<line x1="280" y1="120" x2="255" y2="60" stroke="#334155" stroke-width="1.2"/>
+<text x="225" y="55" font-family="serif" font-size="12" font-style="italic">R₂ + 2</text>
+<line x1="280" y1="120" x2="322" y2="78" stroke="#334155" stroke-width="1.2"/>
+<text x="292" y="96" font-family="serif" font-size="12" font-style="italic">R₂</text>
+<line x1="410" y1="120" x2="375" y2="180" stroke="#334155" stroke-width="1.2"/>
+<text x="355" y="155" font-family="serif" font-size="12" font-style="italic">R₃ - 2</text>
+<line x1="410" y1="120" x2="455" y2="174" stroke="#334155" stroke-width="1.2"/>
+<text x="436" y="158" font-family="serif" font-size="12" font-style="italic">R₃</text>
+
+</svg>

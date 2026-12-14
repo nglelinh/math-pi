@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <rect width="600" height="240" fill="#ffffff"/>
+  <!-- Cantor Set steps -->
+  <g stroke="#2563eb" stroke-width="5" stroke-linecap="butt">
+    <line x1="40" y1="50" x2="280" y2="50"/>
+    <line x1="40" y1="85" x2="120" y2="85"/><line x1="200" y1="85" x2="280" y2="85"/>
+    <line x1="40" y1="120" x2="66.7" y2="120"/><line x1="93.3" y1="120" x2="120" y2="120"/>
+    <line x1="200" y1="120" x2="226.7" y2="120"/><line x1="253.3" y1="120" x2="280" y2="120"/>
+    <line x1="40" y1="155" x2="48.9" y2="155"/><line x1="57.8" y1="155" x2="66.7" y2="155"/>
+    <line x1="93.3" y1="155" x2="102.2" y2="155"/><line x1="111.1" y1="155" x2="120" y2="155"/>
+    <line x1="200" y1="155" x2="208.9" y2="155"/><line x1="217.8" y1="155" x2="226.7" y2="155"/>
+    <line x1="253.3" y1="155" x2="262.2" y2="155"/><line x1="271.1" y1="155" x2="280" y2="155"/>
+  </g>
+  <!-- Koch curve step 2 -->
+  <g stroke="#dc2626" stroke-width="2.5" fill="none" stroke-linejoin="round">
+    <polyline points="340,160 366.7,160 380,136.9 393.3,160 420,160 433.3,136.9 420,113.8 446.7,113.8 460,90.7 473.3,113.8 500,113.8 486.7,136.9 500,160 526.7,160 540,136.9 553.3,160 580,160"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="160" y="200">Tập Cantor (D = log 2 / log 3 ≈ 0,631)</text>
+    <text x="460" y="200">Đường cong Koch (D = log 4 / log 3 ≈ 1,262)</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 160" width="390" height="160" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="390" height="160" fill="#ffffff"/>
+
+  <circle cx="75" cy="95" r="45" fill="#fde047" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="75" y="118" text-anchor="middle" font-size="12" fill="#0f172a">Mặt Trời</text>
+  <circle cx="75" cy="95" r="3" fill="#0f172a"/><text x="68" y="88" font-size="12" font-style="italic">S</text>
+  <circle cx="240" cy="48" r="16" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="275" y="38" font-size="12" fill="#0f172a">Mặt Trăng</text>
+  <circle cx="240" cy="48" r="2.5" fill="#0f172a"/><text x="236" y="42" font-size="12" font-style="italic">M</text>
+  <circle cx="330" cy="105" r="22" fill="#60a5fa" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="330" y="142" text-anchor="middle" font-size="12" fill="#0f172a">Trái Đất</text>
+  <circle cx="330" cy="105" r="2.5" fill="#0f172a"/><text x="334" y="112" font-size="12" font-style="italic">E</text>
+  <!-- Tangent S'M'E' -->
+  <line x1="78" y1="50" x2="340" y2="83" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="75" y1="95" x2="330" y2="105" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="240" y1="48" x2="330" y2="105" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="78" y="44" font-size="12" font-style="italic">S'</text>
+  <text x="235" y="75" font-size="12" font-style="italic">M'</text>
+  <text x="328" y="78" font-size="12" font-style="italic">E'</text>
+
+</svg>

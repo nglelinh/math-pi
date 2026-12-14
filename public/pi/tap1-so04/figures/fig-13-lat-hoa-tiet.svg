@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+  <!-- Left: Hexagon made of 6 alternating orange/blue equilateral triangles -->
+  <g transform="translate(80, 75)">
+    <polygon points="0,0 55,0 27.5,-47.6" fill="#ff9f1c" stroke="#fff" stroke-width="1.2"/>
+    <polygon points="0,0 27.5,-47.6 -27.5,-47.6" fill="#4cc9f0" stroke="#fff" stroke-width="1.2"/>
+    <polygon points="0,0 -27.5,-47.6 -55,0" fill="#ff9f1c" stroke="#fff" stroke-width="1.2"/>
+    <polygon points="0,0 -55,0 -27.5,47.6" fill="#4cc9f0" stroke="#fff" stroke-width="1.2"/>
+    <polygon points="0,0 -27.5,47.6 27.5,47.6" fill="#ff9f1c" stroke="#fff" stroke-width="1.2"/>
+    <polygon points="0,0 27.5,47.6 55,0" fill="#4cc9f0" stroke="#fff" stroke-width="1.2"/>
+  </g>
+  <!-- Right: 6 curved pinwheel tiles meeting at center -->
+  <g transform="translate(250, 75)">
+    <g fill="#ff9f1c" stroke="#fff" stroke-width="1">
+      <path d="M0,0 Q20,-15 55,0 Q35,-30 27.5,-47.6 Q10,-25 0,0 Z"/>
+      <path d="M0,0 Q20,-15 55,0 Q35,-30 27.5,-47.6 Q10,-25 0,0 Z" transform="rotate(120)"/>
+      <path d="M0,0 Q20,-15 55,0 Q35,-30 27.5,-47.6 Q10,-25 0,0 Z" transform="rotate(240)"/>
+    </g>
+    <g fill="#4cc9f0" stroke="#fff" stroke-width="1">
+      <path d="M0,0 Q20,-15 55,0 Q35,-30 27.5,-47.6 Q10,-25 0,0 Z" transform="rotate(60)"/>
+      <path d="M0,0 Q20,-15 55,0 Q35,-30 27.5,-47.6 Q10,-25 0,0 Z" transform="rotate(180)"/>
+      <path d="M0,0 Q20,-15 55,0 Q35,-30 27.5,-47.6 Q10,-25 0,0 Z" transform="rotate(300)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <!-- Outer square a x a: (40,35) to (220,215), size 180 -->
+  <rect x="40" y="35" width="180" height="180" fill="none" stroke="#111" stroke-width="2"/>
+  <!-- 4 right triangles with legs b=150, c=99? Let's use exact right triangle: a=180, b=144, c=108 -> b^2+c^2 = 20736+11664 = 32400 = 180^2! -->
+  <!-- Inner square vertices:
+       Top-left: (40,35) -> leg along top = 144? Let's place right-angle vertex inside!
+       If triangle 1 has hypotenuse along top edge (40,35)-(220,35):
+       Right angle vertex V1: distance from (40,35) is b=144, angle cos=144/180=0.8, sin=0.6 -> (40 + 144*0.8, 35 + 144*0.6) = (155.2, 121.4)
+       Let's rotate 90 deg around center (130, 125):
+       Center (130, 125). Offset of V1 = (25.2, -3.6). Wait: let's check:
+       (155.2 - 40)^2 + (121.4 - 35)^2 = 115.2^2 + 86.4^2 = 13271.04 + 7464.96 = 20736 = 144^2.
+       (220 - 155.2)^2 + (35 - 121.4)^2 = 64.8^2 + 86.4^2 = 4199.04 + 7464.96 = 11664 = 108^2.
+       Rotated 90 deg clockwise around (130, 125):
+       V1 = (130 + 25.2, 125 - 3.6) = (155.2, 121.4)
+       V2 = (130 + 3.6, 125 + 25.2) = (133.6, 150.2)
+       V3 = (130 - 25.2, 125 + 3.6) = (104.8, 128.6)
+       V4 = (130 - 3.6, 125 - 25.2) = (126.4, 99.8)
+       Wait: let's make b-c bigger so it looks nice, e.g., b=160, c=82.46 -> a=180.
+       Or b=155, c=91.5 -> cos=155/180=0.861, sin=91.5/180=0.508.
+       Then V1 = (40 + 155*0.861, 35 + 155*0.508) = (173.5, 113.8).
+       Offset from (130, 125): (43.5, -11.2).
+       V1 = (173.5, 113.8)
+       V2 = (130 + 11.2, 125 + 43.5) = (141.2, 168.5)
+       V3 = (130 - 43.5, 125 + 11.2) = (86.5, 136.2)
+       V4 = (130 - 11.2, 125 - 43.5) = (118.8, 81.5)
+  -->
+  <!-- Lines from outer corners to inner square -->
+  <line x1="40" y1="35" x2="173.5" y2="113.8" stroke="#111" stroke-width="1.5"/>
+  <line x1="220" y1="35" x2="141.2" y2="168.5" stroke="#111" stroke-width="1.5"/>
+  <line x1="220" y1="215" x2="86.5" y2="136.2" stroke="#111" stroke-width="1.5"/>
+  <line x1="40" y1="215" x2="118.8" y2="81.5" stroke="#111" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="130" y="24" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#111">a</text>
+  <text x="26" y="130" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#111">a</text>
+  <text x="172" y="75" text-anchor="middle" font-family="serif" font-style="italic" font-size="15" fill="#111">c</text>
+  <text x="190" y="176" text-anchor="middle" font-family="serif" font-style="italic" font-size="15" fill="#111">c</text>
+  <text x="118" y="180" text-anchor="middle" font-family="serif" font-style="italic" font-size="15" fill="#111">b</text>
+  <text x="130" y="130" text-anchor="middle" font-family="serif" font-style="italic" font-size="15" fill="#111">b − c</text>
+</svg>

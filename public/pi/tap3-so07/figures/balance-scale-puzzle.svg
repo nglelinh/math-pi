@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <rect width="600" height="420" fill="#fef08a"/>
+  <text x="300" y="32" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#9a3412">ĐỐ VUI — Cân thăng bằng</text>
+
+  <!-- Scale 1 -->
+  <g transform="translate(0, 50)">
+    <line x1="60" y1="62" x2="540" y2="62" stroke="#1e293b" stroke-width="3"/>
+    <polygon points="300,62 288,82 312,82" fill="#1e293b"/>
+    <line x1="60" y1="56" x2="210" y2="56" stroke="#1e293b" stroke-width="2"/>
+    <line x1="390" y1="56" x2="540" y2="56" stroke="#1e293b" stroke-width="2"/>
+    <!-- Left pan: diamond, split square, circle -->
+    <polygon points="90,26 106,40 90,54 74,40" fill="#f97316"/>
+    <rect x="122" y="24" width="30" height="30" fill="#bef264"/><line x1="122" y1="54" x2="152" y2="24" stroke="#65a30d" stroke-width="1.5"/>
+    <circle cx="182" cy="39" r="16" fill="#bae6fd"/>
+    <!-- Right pan: pentagon, 2 tall purple rects -->
+    <polygon points="415,24 432,36 426,54 404,54 398,36" fill="#7c2d12"/>
+    <rect x="452" y="6" width="24" height="48" fill="#6b21a8"/>
+    <rect x="492" y="6" width="24" height="48" fill="#6b21a8"/>
+  </g>
+
+  <!-- Scale 2 -->
+  <g transform="translate(0, 150)">
+    <line x1="60" y1="62" x2="540" y2="62" stroke="#1e293b" stroke-width="3"/>
+    <polygon points="300,62 288,82 312,82" fill="#1e293b"/>
+    <line x1="60" y1="56" x2="210" y2="56" stroke="#1e293b" stroke-width="2"/>
+    <line x1="390" y1="56" x2="540" y2="56" stroke="#1e293b" stroke-width="2"/>
+    <!-- Left pan: split square, pentagon -->
+    <rect x="115" y="24" width="30" height="30" fill="#bef264"/><line x1="115" y1="54" x2="145" y2="24" stroke="#65a30d" stroke-width="1.5"/>
+    <polygon points="175,24 192,36 186,54 164,54 158,36" fill="#7c2d12"/>
+    <!-- Right pan: circle, diamond, split square -->
+    <circle cx="415" cy="39" r="16" fill="#bae6fd"/>
+    <polygon points="455,26 471,40 455,54 439,40" fill="#f97316"/>
+    <rect x="488" y="24" width="30" height="30" fill="#bef264"/><line x1="488" y1="54" x2="518" y2="24" stroke="#65a30d" stroke-width="1.5"/>
+  </g>
+
+  <!-- Scale 3 -->
+  <g transform="translate(0, 250)">
+    <line x1="60" y1="62" x2="540" y2="62" stroke="#1e293b" stroke-width="3"/>
+    <polygon points="300,62 288,82 312,82" fill="#1e293b"/>
+    <line x1="60" y1="56" x2="210" y2="56" stroke="#1e293b" stroke-width="2"/>
+    <line x1="390" y1="56" x2="540" y2="56" stroke="#1e293b" stroke-width="2"/>
+    <!-- Left pan: 3 tall purple rects -->
+    <rect x="85" y="6" width="24" height="48" fill="#6b21a8"/>
+    <rect x="123" y="6" width="24" height="48" fill="#6b21a8"/>
+    <rect x="161" y="6" width="24" height="48" fill="#6b21a8"/>
+    <!-- Right pan: ? -->
+    <text x="465" y="46" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="bold" fill="#0f172a">?</text>
+  </g>
+
+  <text x="300" y="388" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7c2d12">Chọn đáp án đúng (a, b, c hoặc d) để cân thứ ba thăng bằng</text>
+</svg>

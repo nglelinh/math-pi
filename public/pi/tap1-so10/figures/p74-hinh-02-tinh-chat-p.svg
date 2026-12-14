@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="280" height="210" fill="#ffffff"/>
+
+  <polygon points="140,25 70,130 140,185 210,120" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="140" y1="25" x2="140" y2="185" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="140" cy="25" r="3" fill="#0f172a"/><text x="145" y="22" font-size="13" font-style="italic">A</text>
+  <circle cx="70" cy="130" r="3" fill="#0f172a"/><text x="54" y="135" font-size="13" font-style="italic">C</text>
+  <circle cx="140" cy="185" r="3" fill="#0f172a"/><text x="145" y="198" font-size="13" font-style="italic">B</text>
+  <circle cx="210" cy="120" r="3" fill="#0f172a"/><text x="218" y="124" font-size="13" font-style="italic">D</text>
+  <text x="95" y="75" font-size="13" font-style="italic" fill="#2563eb">x</text>
+  <text x="146" y="110" font-size="13" font-style="italic" fill="#2563eb">x</text>
+  <text x="180" y="72" font-size="13" font-style="italic" fill="#2563eb">x</text>
+  <text x="98" y="168" font-size="13" font-style="italic" fill="#dc2626">y</text>
+  <text x="178" y="162" font-size="13" font-style="italic" fill="#dc2626">y</text>
+
+</svg>

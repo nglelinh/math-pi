@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260">
+  <rect width="640" height="260" fill="#ffffff"/>
+  <!-- Hình 1: Acute triangle ABC -->
+  <!-- A(165,30), B(55,210), C(275,210) -> D(165,210), H(165,143), E(215,112), F(115,112) -->
+  <g stroke="#1e293b" stroke-width="1.4" fill="none">
+    <polygon points="165,30 55,210 275,210"/>
+    <line x1="165" y1="30" x2="165" y2="210"/>
+    <line x1="55" y1="210" x2="215" y2="112"/>
+    <line x1="275" y1="210" x2="115" y2="112"/>
+    <polygon points="165,210 215,112 115,112" stroke="#475569" stroke-width="1.1"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#111">
+    <text x="165" y="22" text-anchor="middle">A</text>
+    <text x="45" y="218" text-anchor="end">B</text>
+    <text x="283" y="218" text-anchor="start">C</text>
+    <text x="165" y="226" text-anchor="middle">D</text>
+    <text x="222" y="112" text-anchor="start">E</text>
+    <text x="108" y="112" text-anchor="end">F</text>
+    <text x="155" y="160" text-anchor="end">H</text>
+  </g>
+  <text x="165" y="248" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#111">Hình 1</text>
+
+  <!-- Hình 2: Obtuse triangle ABC (angle A > 90) -->
+  <!-- H(490,30), B(380,210), C(600,210) -> orthocenter of HBC is A(490,143), D(490,210), E(540,112), F(440,112) -->
+  <g stroke="#1e293b" stroke-width="1.4" fill="none">
+    <polygon points="490,30 380,210 600,210"/>
+    <line x1="490" y1="30" x2="490" y2="210"/>
+    <line x1="380" y1="210" x2="540" y2="112"/>
+    <line x1="600" y1="210" x2="440" y2="112"/>
+    <polygon points="490,143 380,210 600,210" stroke="#0f172a" stroke-width="1.4"/>
+    <polygon points="490,210 540,112 440,112" stroke="#475569" stroke-width="1.1"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#111">
+    <text x="490" y="22" text-anchor="middle">H</text>
+    <text x="370" y="218" text-anchor="end">B</text>
+    <text x="608" y="218" text-anchor="start">C</text>
+    <text x="490" y="226" text-anchor="middle">D</text>
+    <text x="547" y="112" text-anchor="start">E</text>
+    <text x="433" y="112" text-anchor="end">F</text>
+    <text x="482" y="160" text-anchor="end">A</text>
+  </g>
+  <text x="490" y="248" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#111">Hình 2</text>
+</svg>

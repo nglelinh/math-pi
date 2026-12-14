@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+  <rect width="360" height="280" fill="#fff"/>
+  <g stroke="#222" stroke-width="1.2" fill="none">
+    <line x1="60" y1="220" x2="320" y2="220"/>
+    <line x1="60" y1="220" x2="60" y2="30"/>
+  </g>
+  <g font-family="sans-serif" font-size="11" fill="#222" text-anchor="middle">
+    <text x="60" y="236">0</text><text x="112" y="236">2</text><text x="164" y="236">4</text>
+    <text x="216" y="236">6</text><text x="268" y="236">8</text><text x="320" y="236">10</text>
+    <text x="190" y="258" font-size="12">Time (seconds)</text>
+  </g>
+  <g font-family="sans-serif" font-size="11" fill="#222" text-anchor="end">
+    <text x="52" y="224">0</text><text x="52" y="192">2</text><text x="52" y="161">4</text>
+    <text x="52" y="129">6</text><text x="52" y="97">8</text><text x="52" y="66">10</text><text x="52" y="34">12</text>
+  </g>
+  <text x="20" y="125" font-family="sans-serif" font-size="12" fill="#222" text-anchor="middle" transform="rotate(-90 20 125)">Velocity (meters/second)</text>
+  <path d="M 60 220 C 80 120, 105 60, 165 44 C 210 34, 248 24, 268 28 C 288 32, 302 45, 312 64" fill="none" stroke="#8b1e1e" stroke-width="2.2"/>
+</svg>

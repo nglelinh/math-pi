@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <polygon points="110,30 40,185 310,185" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="110" y1="30" x2="175" y2="185" stroke="#2563eb" stroke-width="1.6"/>
+  <line x1="175" y1="185" x2="230" y2="123" stroke="#dc2626" stroke-width="1.6"/>
+  <!-- Angle arcs at M -->
+  <path d="M 155,185 A 20,20 0 0,1 167,166" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <path d="M 195,185 A 20,20 0 0,0 188,170" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="110" cy="30" r="3" fill="#1e293b"/><text x="110" y="20" font-family="serif" font-size="14" font-style="italic" text-anchor="middle">A</text>
+  <circle cx="40" cy="185" r="3" fill="#1e293b"/><text x="26" y="195" font-family="serif" font-size="14" font-style="italic">B</text>
+  <circle cx="310" cy="185" r="3" fill="#1e293b"/><text x="316" y="195" font-family="serif" font-size="14" font-style="italic">C</text>
+  <circle cx="175" cy="185" r="3" fill="#2563eb"/><text x="175" y="203" font-family="serif" font-size="14" font-style="italic" text-anchor="middle">M</text>
+  <circle cx="230" cy="123" r="3" fill="#dc2626"/><text x="238" y="118" font-family="serif" font-size="14" font-style="italic">N</text>
+</svg>

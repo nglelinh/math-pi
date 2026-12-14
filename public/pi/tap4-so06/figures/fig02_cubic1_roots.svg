@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" width="360" height="290">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111827; }
+    .lbl-sm { font-family: "Times New Roman", serif; font-size: 11px; fill: #374151; }
+    .lbl-it { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #111827; }
+    .lbl-b { font-family: "Times New Roman", serif; font-weight: bold; font-size: 14px; fill: #111827; }
+    .axis { stroke: #374151; stroke-width: 1.2; }
+    .grid { stroke: #e5e7eb; stroke-width: 0.8; stroke-dasharray: 2,2; }
+    .curve { fill: none; stroke: #2563eb; stroke-width: 2; }
+    .curve2 { fill: none; stroke: #dc2626; stroke-width: 2; }
+    .geom { fill: none; stroke: #111827; stroke-width: 1.5; }
+    .geom-red { fill: none; stroke: #991b1b; stroke-width: 1.6; }
+  </style>
+<rect x="60" y="30" width="220" height="220" fill="#fafafa" stroke="#9ca3af"/>
+<line x1="60" y1="140.0" x2="280" y2="140.0" class="axis"/>
+<line x1="170.0" y1="30" x2="170.0" y2="250" class="axis"/>
+<circle cx="170.0" cy="140.0" r="91.5" fill="none" stroke="#d1d5db" stroke-width="1.2"/>
+<text x="286" y="144.0" class="lbl-sm">Re(x)</text>
+<text x="170.0" y="22" text-anchor="middle" class="lbl-sm">Im(x)</text>
+<circle cx="78.5" cy="140.0" r="4" fill="#991b1b"/>
+<text x="78.5" y="131.0" text-anchor="middle" class="lbl">−√2</text>
+<circle cx="234.7" cy="140.0" r="4" fill="#991b1b"/>
+<text x="234.7" y="131.0" text-anchor="middle" class="lbl">1</text>
+<circle cx="261.5" cy="140.0" r="4" fill="#991b1b"/>
+<text x="261.5" y="131.0" text-anchor="middle" class="lbl">√2</text>
+<text x="170.0" y="274" text-anchor="middle" class="lbl-b">Nghiệm của x³ − x² − 2x + 2 = 0</text>
+</svg>

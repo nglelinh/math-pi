@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" width="380" height="220">
+  <rect width="380" height="220" fill="#ffffff"/>
+  <!-- Semicircle center (190, 185), radius 140. x = 100 (from 50 to 150), y = 180 (from 150 to 330) -->
+  <!-- Wait: diameter = 280 -> radius = 140. Let x = 90 (from 50 to 140), y = 190 (from 140 to 330).
+       At x_pos = 140, dist from center 190 is 50. height = sqrt(140^2 - 50^2) = sqrt(19600 - 2500) = sqrt(17100) ≈ 130.77.
+       Top of semicircle at (140, 185 - 130.77 = 54.23). -->
+  <path d="M 50,185 A 140,140 0 0,1 330,185 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Vertical height sqrt(xy) at x=140 -->
+  <line x1="140" y1="185" x2="140" y2="54.2" stroke="#ca8a04" stroke-width="2.5"/>
+  <!-- Radius (x+y)/2 at center x=190 -->
+  <line x1="190" y1="185" x2="190" y2="45" stroke="#1e293b" stroke-width="2"/>
+  <!-- Triangle legs from top (140, 54.2) to (50, 185), (190, 185), (330, 185) -->
+  <line x1="140" y1="54.2" x2="50" y2="185" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="140" y1="54.2" x2="330" y2="185" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="140" y1="54.2" x2="190" y2="185" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Right angle marks -->
+  <rect x="128" y="173" width="12" height="12" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="190" y="173" width="12" height="12" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Dots -->
+  <g fill="#1e293b">
+    <circle cx="50" cy="185" r="3"/>
+    <circle cx="140" cy="185" r="3"/>
+    <circle cx="190" cy="185" r="3"/>
+    <circle cx="330" cy="185" r="3"/>
+    <circle cx="140" cy="54.2" r="3"/>
+    <circle cx="190" cy="45" r="3"/>
+  </g>
+  <g font-family="serif" font-size="16" fill="#1e293b" font-style="italic">
+    <text x="90" y="206">x</text>
+    <text x="255" y="206">y</text>
+    <text x="102" y="120">√xy</text>
+    <text x="198" y="114">x + y</text>
+    <line x1="196" y1="119" x2="232" y2="119" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="209" y="134">2</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <rect width="320" height="320" fill="#fff"/>
+  <!-- O=(160,160), R=110, A=(82,82), B=(238,82), C=(238,238), D=(82,238), P=(188,266) -->
+  <circle cx="160" cy="160" r="110" fill="none" stroke="#111" stroke-width="1.4"/>
+  <polygon points="82,82 238,82 238,238 82,238" fill="none" stroke="#111" stroke-width="1.4"/>
+  <line x1="82" y1="82" x2="238" y2="238" stroke="#555" stroke-width="1.1"/>
+  <line x1="238" y1="82" x2="82" y2="238" stroke="#555" stroke-width="1.1"/>
+  <!-- PB and PA -->
+  <line x1="188" y1="266" x2="238" y2="82" stroke="#111" stroke-width="1.2"/>
+  <line x1="188" y1="266" x2="82" y2="82" stroke="#111" stroke-width="1.2"/>
+  <!-- K on CD & PB: y=238 => x = 188 + (238-266)*(238-188)/(82-266) = 195.6 -->
+  <!-- M on CA & PB: x=y => 195.6.. roughly M=(197,197) -->
+  <!-- L on CD & PA: y=238 => x = 188 + (238-266)*(82-188)/(82-266) = 171.9 -->
+  <!-- N on DB & PA: x+y=320 => roughly N=(146,174) -->
+  <!-- Line MN: M=(200,200), N=(143,173), slope=(27/57)=0.4737 -->
+  <!-- F on AD (x=82): y = 173 - 0.4737*(143-82) = 144.1 -->
+  <!-- E on BC (x=238): y = 200 + 0.4737*(238-200) = 218.0 -->
+  <line x1="82" y1="144" x2="238" y2="218" stroke="#1e56a0" stroke-width="1.2"/>
+  <!-- FK and EL -->
+  <line x1="82" y1="144" x2="196" y2="238" stroke="#b71c1c" stroke-width="1.1"/>
+  <line x1="238" y1="218" x2="172" y2="238" stroke="#b71c1c" stroke-width="1.1"/>
+  <!-- Q intersection approx (181,226) and PQ -->
+  <line x1="188" y1="266" x2="181" y2="226" stroke="#2e7d32" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <circle cx="160" cy="160" r="2.2" fill="#111"/><text x="165" y="155" font-family="serif" font-size="13" font-style="italic">O</text>
+  <text x="68" y="78" font-family="serif" font-size="13" font-style="italic">A</text>
+  <text x="242" y="78" font-family="serif" font-size="13" font-style="italic">B</text>
+  <text x="244" y="250" font-family="serif" font-size="13" font-style="italic">C</text>
+  <text x="68" y="250" font-family="serif" font-size="13" font-style="italic">D</text>
+  <text x="188" y="282" text-anchor="middle" font-family="serif" font-size="13" font-style="italic">P</text>
+  <text x="68" y="148" font-family="serif" font-size="12" font-style="italic">F</text>
+  <text x="243" y="220" font-family="serif" font-size="12" font-style="italic">E</text>
+  <text x="164" y="250" font-family="serif" font-size="12" font-style="italic">L</text>
+  <text x="197" y="250" font-family="serif" font-size="12" font-style="italic">K</text>
+  <text x="132" y="178" font-family="serif" font-size="12" font-style="italic">N</text>
+  <text x="204" y="196" font-family="serif" font-size="12" font-style="italic">M</text>
+  <text x="174" y="220" font-family="serif" font-size="12" font-style="italic">Q</text>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 210" width="470" height="210" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="470" height="210" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Staircase -->
+  <polygon points="30,175 110,175 110,135 190,135 190,95 270,95 270,55 350,55 350,195 30,195" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="70" y="165" text-anchor="middle" font-size="12" fill="#0f172a">0 holes</text>
+  <text x="150" y="125" text-anchor="middle" font-size="12" fill="#0f172a">1 hole</text>
+  <text x="230" y="85" text-anchor="middle" font-size="12" fill="#0f172a">2 holes</text>
+  <text x="310" y="45" text-anchor="middle" font-size="12" fill="#0f172a">3 holes</text>
+  <!-- Icons: cup(0), mug(1), glasses(2), pretzel(3) -->
+  <path d="M 58,132 L 82,132 L 78,150 L 62,150 Z" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <path d="M 138,100 L 160,100 L 157,114 L 141,114 Z M 160,102 C 168,102 168,112 158,112" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="212" y="62" width="14" height="10" rx="2" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="234" y="62" width="14" height="10" rx="2" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="226" y1="66" x2="234" y2="66" stroke="#1e293b" stroke-width="1.8"/>
+  <ellipse cx="310" cy="25" rx="22" ry="10" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="298" cy="25" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="310" cy="25" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="322" cy="25" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Conductance arrow -->
+  <line x1="385" y1="185" x2="385" y2="35" stroke="#1e293b" stroke-width="2" marker-end="url(#arr3)"/>
+  <text x="395" y="110" font-size="12" fill="#0f172a">electrical</text>
+  <text x="395" y="125" font-size="12" fill="#0f172a">conductance</text>
+
+</svg>
