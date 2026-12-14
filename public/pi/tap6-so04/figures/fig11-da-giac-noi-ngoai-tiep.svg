@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 135" width="375" height="135">
+  <rect width="375" height="135" fill="#ffffff"/>
+  <!-- n = 3 -->
+  <polygon points="70.0,-4.0 132.4,104.0 7.6,104.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="70" cy="68" r="36" fill="none" stroke="#16a34a" stroke-width="1.5"/>
+  <polygon points="70.0,32.0 101.2,86.0 38.8,86.0" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="70" y="124" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">n = 3</text>
+  <!-- n = 6 -->
+  <polygon points="190.0,26.4 226.0,47.2 226.0,88.8 190.0,109.6 154.0,88.8 154.0,47.2" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="190" cy="68" r="36" fill="none" stroke="#16a34a" stroke-width="1.5"/>
+  <polygon points="190.0,32.0 221.2,50.0 221.2,86.0 190.0,104.0 158.8,86.0 158.8,50.0" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="190" y="124" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">n = 6</text>
+  <!-- n = 12 -->
+  <polygon points="305.0,30.7 323.6,35.7 337.3,49.4 342.3,68.0 337.3,86.6 323.6,100.3 305.0,105.3 286.4,100.3 272.7,86.6 267.7,68.0 272.7,49.4 286.4,35.7" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="305" cy="68" r="36" fill="none" stroke="#16a34a" stroke-width="1.5"/>
+  <polygon points="305.0,32.0 323.0,36.8 336.2,50.0 341.0,68.0 336.2,86.0 323.0,99.2 305.0,104.0 287.0,99.2 273.8,86.0 269.0,68.0 273.8,50.0 287.0,36.8" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="305" y="124" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">n = 12</text>
+</svg>

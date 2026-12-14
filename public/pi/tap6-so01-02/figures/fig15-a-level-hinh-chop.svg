@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" font-family="DejaVu Serif, Georgia, serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1.5 L9,5 L0,8.5 z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="360" height="400" fill="#fff"/>
+  <!-- Hình 1: 30cm x 30cm square net -->
+  <line x1="90" y1="22" x2="270" y2="22" stroke="#111" stroke-width="1.2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text x="180" y="17" font-size="12" text-anchor="middle" fill="#111">30 cm</text>
+  <rect x="90" y="35" width="180" height="180" fill="none" stroke="#111" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Inner square (a x a) centered at (180, 125), size 64 -->
+  <rect x="148" y="93" width="64" height="64" fill="#f8fafc" stroke="#111" stroke-width="1.4"/>
+  <!-- Four triangles reaching outer edges -->
+  <polygon points="148,93 212,93 180,35" fill="none" stroke="#111" stroke-width="1.4"/>
+  <polygon points="212,93 212,157 270,125" fill="none" stroke="#111" stroke-width="1.4"/>
+  <polygon points="148,157 212,157 180,215" fill="none" stroke="#111" stroke-width="1.4"/>
+  <polygon points="148,93 148,157 90,125" fill="none" stroke="#111" stroke-width="1.4"/>
+  <!-- Height h line in right triangle -->
+  <line x1="212" y1="125" x2="270" y2="125" stroke="#1e3a8a" stroke-width="1.1" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text x="180" y="110" font-size="12" font-style="italic" text-anchor="middle" fill="#111">a <tspan font-style="normal">cm</tspan></text>
+  <text x="241" y="120" font-size="12" font-style="italic" text-anchor="middle" fill="#1e3a8a">h <tspan font-style="normal">cm</tspan></text>
+  <text x="180" y="233" font-size="12" font-style="italic" text-anchor="middle" fill="#111">Hình 1.</text>
+
+  <!-- Hình 2: 3D square pyramid -->
+  <polygon points="90,360 225,360 275,325 140,325" fill="none" stroke="#111" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polyline points="90,360 225,360 275,325" fill="none" stroke="#111" stroke-width="1.5"/>
+  <!-- Apex S=(182, 250), Center O=(182.5, 342.5) -->
+  <line x1="182" y1="250" x2="90" y2="360" stroke="#111" stroke-width="1.5"/>
+  <line x1="182" y1="250" x2="225" y2="360" stroke="#111" stroke-width="1.5"/>
+  <line x1="182" y1="250" x2="275" y2="325" stroke="#111" stroke-width="1.5"/>
+  <line x1="182" y1="250" x2="140" y2="325" stroke="#111" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Diagonals and Height H -->
+  <line x1="90" y1="360" x2="275" y2="325" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="140" y1="325" x2="225" y2="360" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="182" y1="250" x2="182" y2="342" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <text x="192" y="305" font-size="12" font-style="italic" fill="#b91c1c">H <tspan font-style="normal">cm</tspan></text>
+  <text x="157" y="376" font-size="12" font-style="italic" text-anchor="middle" fill="#111">a <tspan font-style="normal">cm</tspan></text>
+  <text x="180" y="394" font-size="12" font-style="italic" text-anchor="middle" fill="#111">Hình 2.</text>
+</svg>

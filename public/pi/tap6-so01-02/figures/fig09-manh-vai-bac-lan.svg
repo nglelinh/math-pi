@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="240" height="240" fill="#fff"/>
+<polygon points="20,70 170,20 220,70 70,220" fill="#1e3a8a" stroke="#0f172a" stroke-width="1.8"/>
+<line x1="20" y1="20" x2="220" y2="20" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="20" y1="20" x2="20" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="20" y1="70" x2="220" y2="70" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="70" y1="20" x2="70" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="20" y1="120" x2="220" y2="120" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="120" y1="20" x2="120" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="20" y1="170" x2="220" y2="170" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="170" y1="20" x2="170" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="20" y1="220" x2="220" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="220" y1="20" x2="220" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+</svg>

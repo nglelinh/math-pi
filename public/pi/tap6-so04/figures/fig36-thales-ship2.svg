@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 240" width="100%" style="max-width:350px;display:block;margin:0 auto;">
+  <rect width="350" height="240" fill="#ffffff"/>
+  <line x1="55.0" y1="120.0" x2="55.0" y2="28.0" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="55.0" y1="120.0" x2="295.0" y2="120.0" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="295.0" y1="120.0" x2="295.0" y2="212.0" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="55.0" y1="28.0" x2="295.0" y2="212.0" stroke="#991b1b" stroke-width="1.5"/>
+  <!-- Right angle marks -->
+  <polyline points="55.0,108.0 67.0,108.0 67.0,120.0" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <polyline points="283.0,120.0 283.0,132.0 295.0,132.0" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Tick marks on AD and DC -->
+  <line x1="115" y1="116" x2="115" y2="124" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="235" y1="116" x2="235" y2="124" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- Vertical angle arcs at D -->
+  <path d="M 157,120 A 18,18 0 0,1 163,107" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <path d="M 193,120 A 18,18 0 0,1 187,133" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="55.0" cy="28.0" r="2.2" fill="#1e293b"/>
+  <circle cx="295.0" cy="212.0" r="2.2" fill="#1e293b"/>
+  <text x="51.0" y="138.0" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">A</text>
+  <text x="39.0" y="32.0" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">B</text>
+  <text x="291.0" y="112.0" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">C</text>
+  <text x="177.0" y="112.0" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">D</text>
+  <text x="301.0" y="224.0" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">E</text>
+</svg>

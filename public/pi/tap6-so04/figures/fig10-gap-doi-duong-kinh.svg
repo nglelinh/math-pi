@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" width="360" height="175">
+  <defs>
+    <marker id="a10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="360" height="175" fill="#ffffff"/>
+  <!-- Top: small circle r=16, C ~ 100 -->
+  <rect x="20" y="54" width="320" height="10" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="60" cy="38" r="16" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="60" cy="54" r="2" fill="#dc2626"/>
+  <circle cx="160" cy="38" r="16" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="160" cy="54" r="2" fill="#dc2626"/>
+  <path d="M 40 26 A 20 20 0 0 1 56 16" fill="none" stroke="#1e293b" stroke-width="1.1" marker-end="url(#a10)"/>
+  <!-- Bottom: double radius r=32, C ~ 200 -->
+  <rect x="20" y="148" width="320" height="10" fill="#f1f5f9" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="60" cy="116" r="32" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="60" cy="148" r="2" fill="#dc2626"/>
+  <circle cx="160" cy="116" r="32" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="260" cy="116" r="32" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="260" cy="148" r="2" fill="#dc2626"/>
+  <!-- Vertical alignment lines -->
+  <line x1="60" y1="12" x2="60" y2="165" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="160" y1="12" x2="160" y2="165" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="260" y1="75" x2="260" y2="165" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="arrB" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrR" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Left: Snell-Descartes -->
+  <line x1="30" y1="100" x2="220" y2="100" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="125" y1="25" x2="125" y2="185" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="65" y1="30" x2="125" y2="100" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrB)"/>
+  <line x1="125" y1="100" x2="160" y2="178" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrB)"/>
+  <text x="45" y="90" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">n₁</text>
+  <text x="45" y="118" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">n₂</text>
+  <text x="108" y="65" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">θ₁</text>
+  <text x="132" y="148" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">θ₂</text>
+  <text x="125" y="205" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Định luật Snell–Descartes</text>
+
+  <!-- Right: Total internal reflection -->
+  <line x1="300" y1="85" x2="590" y2="85" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="530" y="60" font-family="serif" font-size="13" fill="#1e293b">n = 1</text>
+  <text x="530" y="110" font-family="serif" font-size="13" fill="#1e293b">n = 1,5</text>
+  <!-- Source point -->
+  <circle cx="350" cy="175" r="3" fill="#1e293b"/>
+  <!-- Ray 1: refracts -->
+  <line x1="350" y1="175" x2="385" y2="85" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arrB)"/>
+  <line x1="385" y1="85" x2="415" y2="35" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arrB)"/>
+  <line x1="385" y1="35" x2="385" y2="120" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <!-- Ray 2: critical angle -->
+  <line x1="350" y1="175" x2="425" y2="85" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrB)"/>
+  <line x1="425" y1="85" x2="505" y2="85" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrB)"/>
+  <line x1="425" y1="45" x2="425" y2="120" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="411" y="114" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">θ<tspan dy="3" font-size="9">gh</tspan></text>
+  <!-- Ray 3: total internal reflection -->
+  <line x1="350" y1="175" x2="480" y2="85" stroke="#dc2626" stroke-width="1.7" marker-end="url(#arrR)"/>
+  <line x1="480" y1="85" x2="565" y2="140" stroke="#dc2626" stroke-width="1.7" marker-end="url(#arrR)"/>
+  <line x1="480" y1="45" x2="480" y2="120" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="445" y="205" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Phản xạ toàn phần</text>
+
+  <!-- Bottom: Layered medium n3 > n2 > n1 > n0 -->
+  <g transform="translate(60, 230)">
+    <line x1="0" y1="0" x2="520" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="0" y1="22" x2="520" y2="22" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="0" y1="44" x2="520" y2="44" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="0" y1="66" x2="520" y2="66" stroke="#64748b" stroke-width="1.2"/>
+    <text x="260" y="16" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">n₃</text>
+    <text x="190" y="38" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">n₂</text>
+    <text x="115" y="60" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">n₁</text>
+    <text x="18" y="82" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">n₀   (n₃ &gt; n₂ &gt; n₁ &gt; n₀)</text>
+    <!-- Bent ray -->
+    <polyline points="20,4 120,22 200,44 265,66 330,44 410,22 505,4" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrR)"/>
+  </g>
+</svg>

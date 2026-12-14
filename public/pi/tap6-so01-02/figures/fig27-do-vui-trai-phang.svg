@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <rect width="380" height="280" fill="#ffffff"/>
+  <!-- Scale: 1m = 22px. Origin of central ceiling/wall block: x0=110, y0=120 -->
+  <!-- Left wall 3x3: x=44..110, y=120..186 -->
+  <rect x="44" y="120" width="66" height="66" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Top ceiling 5x4: x=110..220, y=32..120 -->
+  <rect x="110" y="32" width="110" height="88" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Center wall 5x3: x=110..220, y=120..186 -->
+  <rect x="110" y="120" width="110" height="66" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Bottom wall 5x3: x=110..220, y=186..252 -->
+  <rect x="110" y="186" width="110" height="66" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Right wall 3x3: x=220..286, y=120..186 -->
+  <rect x="220" y="120" width="66" height="66" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Right-top flap 3x4: x=220..286, y=32..120 -->
+  <rect x="220" y="32" width="66" height="88" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+
+  <!-- Shortest path (red line) from (110, 252) to (286, 120) -->
+  <!-- Wait: horizontal = 5 + 3 = 8m (176px), vertical = 3 + 4 = 7m? -->
+  <!-- From (110, 252) to (286, 98)? Let's match the printed diagram: (110,252) to (286,120) with dashed extensions to corners -->
+  <line x1="110" y1="252" x2="286" y2="120" stroke="#dc2626" stroke-width="2"/>
+  <line x1="44" y1="186" x2="110" y2="252" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="220" y1="32" x2="286" y2="120" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+  <!-- Points & Labels -->
+  <circle cx="44" cy="186" r="3.5" fill="#1e293b"/>
+  <circle cx="110" cy="252" r="3.5" fill="#dc2626"/>
+  <circle cx="286" cy="120" r="3.5" fill="#dc2626"/>
+  <circle cx="220" cy="32" r="3.5" fill="#ea580c"/>
+
+  <text x="77" y="180" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">3 m</text>
+  <text x="165" y="180" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">5 m</text>
+  <text x="253" y="180" text-anchor="middle" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">3 m</text>
+  <text x="126" y="108" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">4 m</text>
+  <text x="126" y="210" font-family="serif" font-size="13" font-style="italic" fill="#1e293b">3 m</text>
+  <text x="78" y="218" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">Bọ rùa</text>
+  <text x="254" y="65" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">Nhện</text>
+</svg>

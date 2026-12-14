@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1.5 L9,5 L0,8.5 z" fill="#1e3a8a"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" fill="#fff"/>
+  <!-- Bước 1: Triangle -> Rectangle -->
+  <text x="20" y="22" font-size="13" font-weight="bold" fill="#111">Bước 1: Tam giác → Hình chữ nhật</text>
+  <g stroke="#111" stroke-width="1.3" stroke-linejoin="round">
+    <polygon points="20,120 150,120 115,80 55,80" fill="#facc15"/>
+    <polygon points="55,80 95,80 95,40" fill="#dc2626"/>
+    <polygon points="95,40 95,80 115,80" fill="#16a34a"/>
+    <line x1="165" y1="90" x2="195" y2="90" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arr)"/>
+    <polygon points="210,120 300,120 270,80 230,80" fill="#facc15"/>
+    <polygon points="210,120 210,80 230,80" fill="#dc2626"/>
+    <polygon points="300,120 300,80 270,80" fill="#16a34a"/>
+  </g>
+
+  <!-- Bước 2: Long rectangle -> compact -->
+  <text x="340" y="22" font-size="13" font-weight="bold" fill="#111">Bước 2: Thu gọn hình chữ nhật dài</text>
+  <g stroke="#111" stroke-width="1.2">
+    <rect x="340" y="80" width="60" height="22" fill="#f87171"/>
+    <rect x="400" y="80" width="60" height="22" fill="#facc15"/>
+    <rect x="460" y="80" width="60" height="22" fill="#86efac"/>
+    <line x1="530" y1="91" x2="555" y2="91" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="565" y="58" width="60" height="22" fill="#f87171"/>
+    <rect x="565" y="80" width="60" height="22" fill="#facc15"/>
+    <rect x="565" y="102" width="60" height="22" fill="#86efac"/>
+  </g>
+
+  <!-- Bước 3: Rectangle -> Square -->
+  <text x="20" y="180" font-size="13" font-weight="bold" fill="#111">Bước 3: Hình chữ nhật → Hình vuông</text>
+  <g stroke="#111" stroke-width="1.3" stroke-linejoin="round">
+    <polygon points="20,310 155,310 110,275 55,215 20,215" fill="#4ade80" fill-opacity="0.7"/>
+    <polygon points="20,215 55,215 20,265" fill="#dc2626"/>
+    <polygon points="20,310 155,310 110,275" fill="#facc15"/>
+    <polygon points="55,215 155,215 155,310 110,275" fill="#16a34a"/>
+    <rect x="20" y="215" width="135" height="95" fill="none"/>
+    <line x1="168" y1="262" x2="195" y2="262" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arr)"/>
+    <!-- Square -->
+    <polygon points="210,205 315,205 280,245 210,245" fill="#facc15"/>
+    <polygon points="210,245 280,245 315,205 315,310 210,310" fill="#16a34a"/>
+    <polygon points="315,205 315,310 275,260" fill="#dc2626"/>
+    <rect x="210" y="205" width="105" height="105" fill="none"/>
+  </g>
+
+  <!-- Bước 4: Two squares -> One square (Pythagoras) -->
+  <text x="340" y="180" font-size="13" font-weight="bold" fill="#111">Bước 4: Hai hình vuông → Một hình vuông</text>
+  <g stroke="#111" stroke-width="1.3" stroke-linejoin="round">
+    <rect x="340" y="245" width="55" height="55" fill="#4ade80"/>
+    <rect x="405" y="215" width="85" height="85" fill="#facc15"/>
+    <polygon points="405,215 490,215 445,255" fill="#facc15"/>
+    <polygon points="405,215 445,255 405,300" fill="#fb923c"/>
+    <polygon points="405,300 445,255 490,300" fill="#2563eb"/>
+    <polygon points="490,215 490,300 445,255" fill="#a855f7"/>
+    <line x1="500" y1="258" x2="525" y2="258" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="535" y="208" width="95" height="95" fill="#4ade80"/>
+    <polygon points="535,208 630,208 630,240 570,208" fill="#facc15"/>
+    <polygon points="535,208 570,208 535,270" fill="#fb923c"/>
+    <polygon points="535,270 535,303 600,303" fill="#2563eb"/>
+    <polygon points="600,303 630,303 630,240" fill="#a855f7"/>
+    <rect x="535" y="208" width="95" height="95" fill="none"/>
+  </g>
+</svg>

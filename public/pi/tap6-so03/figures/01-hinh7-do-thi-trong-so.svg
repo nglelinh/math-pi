@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 295" width="380" height="295">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.t{font:10px serif;font-style:italic;fill:#222}.lbl{font:12px serif;font-style:italic;fill:#222}</style>
+<defs><marker id="a7" markerWidth="6" markerHeight="5" refX="5" refY="2.5" orient="auto"><polygon points="0 0,6 2.5,0 5" fill="#222"/></marker></defs>
+<rect x="20" y="15" width="150" height="105" fill="#fff" stroke="#b89d4c" stroke-width="1.3"/>
+<polygon points="65,40 125,35 132,87 68,93" fill="none" stroke="#d4c43b" stroke-width="2.4"/>
+<line x1="95.0" y1="37.5" x2="128.5" y2="61.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="101.75" y="53.25" class="t">μ_c</text>
+<line x1="128.5" y1="61.0" x2="100.0" y2="90.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="104.25" y="79.5" class="t">μ_b</text>
+<line x1="100.0" y1="90.0" x2="66.5" y2="66.5" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="73.25" y="82.25" class="t">μ_a</text>
+<line x1="66.5" y1="66.5" x2="95.0" y2="37.5" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="70.75" y="56.0" class="t">μ_d</text>
+<text x="82" y="138" class="lbl">M⁴</text>
+<rect x="210" y="15" width="150" height="105" fill="#fff" stroke="#b89d4c" stroke-width="1.3"/>
+<polygon points="255,40 315,35 322,87 258,93" fill="none" stroke="#d4c43b" stroke-width="2.4"/>
+<line x1="318.5" y1="61.0" x2="285.0" y2="37.5" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="291.75" y="53.25" class="t">−μ_c</text>
+<line x1="290.0" y1="90.0" x2="318.5" y2="61.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="294.25" y="79.5" class="t">−μ_b</text>
+<line x1="256.5" y1="66.5" x2="290.0" y2="90.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="263.25" y="82.25" class="t">−μ_a</text>
+<line x1="285.0" y1="37.5" x2="256.5" y2="66.5" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="260.75" y="56.0" class="t">−μ_d</text>
+<text x="272" y="138" class="lbl">(MV)²</text>
+<rect x="20" y="160" width="150" height="105" fill="#fff" stroke="#b89d4c" stroke-width="1.3"/>
+<polygon points="65,185 125,180 132,232 68,238" fill="none" stroke="#d4c43b" stroke-width="2.4"/>
+<line x1="128.5" y1="206.0" x2="95.0" y2="182.5" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="101.75" y="198.25" class="t">−μ_c</text>
+<line x1="128.5" y1="206.0" x2="100.0" y2="235.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="104.25" y="224.5" class="t">μ_b</text>
+<line x1="66.5" y1="211.5" x2="100.0" y2="235.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="73.25" y="227.25" class="t">−μ_a</text>
+<line x1="66.5" y1="211.5" x2="95.0" y2="182.5" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="70.75" y="201.0" class="t">μ_d</text>
+<text x="82" y="283" class="lbl">M²V²</text>
+<rect x="210" y="160" width="150" height="105" fill="#fff" stroke="#b89d4c" stroke-width="1.3"/>
+<polygon points="255,185 315,180 322,232 258,238" fill="none" stroke="#d4c43b" stroke-width="2.4"/>
+<line x1="285.0" y1="182.5" x2="318.5" y2="206.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="291.75" y="198.25" class="t">μ_c</text>
+<line x1="318.5" y1="206.0" x2="290.0" y2="235.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="294.25" y="224.5" class="t">μ_b</text>
+<line x1="256.5" y1="211.5" x2="290.0" y2="235.0" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="263.25" y="227.25" class="t">−μ_a</text>
+<line x1="285.0" y1="182.5" x2="256.5" y2="211.5" stroke="#222" stroke-width="1.2" marker-end="url(#a7)"/>
+<text x="260.75" y="201.0" class="t">−μ_d</text>
+<text x="272" y="283" class="lbl">M³V</text>
+</svg>
