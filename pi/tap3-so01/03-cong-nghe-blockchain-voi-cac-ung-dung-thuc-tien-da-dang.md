@@ -27,9 +27,9 @@ Bởi vậy, không giống như các bài viết theo phong cách toán học t
 
 Hãy tưởng tượng, Bình là một anh bạn tốt của bạn. Anh ấy bất ngờ gặp sự cố khi đang đi du lịch nước ngoài, nên đã gọi cho bạn và nói: "Tớ cần một ít tiền để xử lý sự cố". Bạn trả lời: "Tớ sẽ gửi ngay" và gác máy.
 
-Bạn ra ngân hàng để làm thủ tục chuyển khoản của bạn sang tài khoản của Bình. Nhân viên ngân hàng sẽ mở sổ đăng ký, kiểm tra số dư tài khoản của bạn để xem bạn có đủ số dư để chuyển \$1000 cho Bình hay không. Nếu thấy đủ, anh ta đưa vào một mục trong sổ đăng ký như sau: `26/6/2017 11:00:00 am` (Bản ghi giao dịch).
+Bạn ra ngân hàng để làm thủ tục chuyển khoản của bạn sang tài khoản của Bình. Nhân viên ngân hàng sẽ mở sổ đăng ký, kiểm tra số dư tài khoản của bạn để xem bạn có đủ số dư để chuyển \\$1000 cho Bình hay không. Nếu thấy đủ, anh ta đưa vào một mục trong sổ đăng ký như sau: `26/6/2017 11:00:00 am` (Bản ghi giao dịch).
 
-Bạn gọi cho Bình và nói với anh ta: "Tớ đã chuyển tiền. Cậu đến ngân hàng của mình và có thể rút \$1000 mà tớ vừa chuyển."
+Bạn gọi cho Bình và nói với anh ta: "Tớ đã chuyển tiền. Cậu đến ngân hàng của mình và có thể rút \\$1000 mà tớ vừa chuyển."
 
 Chuyện gì vừa xảy ra vậy? Bạn và Bình đều tin tưởng ngân hàng quản lý tiền của bạn. Không có chuyển động thực sự của các tờ hóa đơn (vật lý) chuyển tiền. Tất cả những gì cần thiết là một mục tin nhập vào sổ đăng ký. Hay chính xác hơn, một mục trong sổ đăng ký mà cả bạn và Bình đều không kiểm soát hoặc sở hữu.
 
@@ -40,7 +40,7 @@ Trong nhiều năm, chúng ta đã phụ thuộc vào những "người trung gi
 Bạn có thể hỏi, "việc phụ thuộc vào họ thì có vấn đề gì?". Vấn đề là:
 
 - Điều gì xảy ra nếu bản ghi giao dịch bị thiêu rụi trong một đám cháy?
-- Điều gì xảy ra nếu người quản lý tài khoản đã nhầm lẫn, viết \$1500 thay vì \$1000?
+- Điều gì xảy ra nếu người quản lý tài khoản đã nhầm lẫn, viết \\$1500 thay vì \\$1000?
 - Điều gì sẽ xảy ra nếu anh ta không nhầm lẫn mà cố tình viết như thế trong bản ghi?
 
 Câu hỏi nảy sinh tự nhiên là có chăng một hệ thống mà chúng ta vẫn có thể chuyển tiền cho nhau mà không cần ngân hàng?
@@ -59,9 +59,9 @@ Mỗi người đều có một thư mục trống để bắt đầu. Khi tiế
 
 Tiếp theo, mọi người trong mạng ngồi với một trang trống và một cây bút trong tay. Mọi người đều sẵn sàng viết bất kỳ giao dịch nào xảy ra trong hệ thống.
 
-Bây giờ, giả sử người số #2 cần gửi \$10 đến cho người số #9.
+Bây giờ, giả sử người số #2 cần gửi \\$10 đến cho người số #9.
 
-Để thực hiện giao dịch, người số #2 nói cho mọi người cùng nghe: "Tôi muốn chuyển \$10 sang cho người số #9. Vậy, mọi người, xin vui lòng ghi điều đó trên các trang của mình." Mọi người kiểm tra xem #2 có đủ số dư trong tài khoản để chuyển \$10 sang cho #9 hay không. Nếu người ấy có đủ số dư, mọi người sẽ ghi lại giao dịch trên các trang trống của họ.
+Để thực hiện giao dịch, người số #2 nói cho mọi người cùng nghe: "Tôi muốn chuyển \\$10 sang cho người số #9. Vậy, mọi người, xin vui lòng ghi điều đó trên các trang của mình." Mọi người kiểm tra xem #2 có đủ số dư trong tài khoản để chuyển \\$10 sang cho #9 hay không. Nếu người ấy có đủ số dư, mọi người sẽ ghi lại giao dịch trên các trang trống của họ.
 
 Giao dịch sau đó được coi là hoàn thành. Thời gian trôi qua, nhiều người trong mạng cảm thấy cần phải chuyển tiền cho người khác. Bất cứ khi nào họ muốn thực hiện một giao dịch, họ thông báo cho mọi người khác. Ngay khi một người nghe thông báo, họ sẽ viết nó trên trang của mình.
 
@@ -129,7 +129,7 @@ Vậy thì tại sao mọi người lại dành tài nguyên để thực hiện
 
 Câu hỏi tuyệt vời. Đây là lúc nói đến chuyện phần thưởng và ưu đãi. Mọi người là thành phần của Blockchain đều đủ điều kiện nhận phần thưởng. Người đầu tiên tính ra số niêm phong được thưởng bằng tiền cho những nỗ lực của anh ta (cho cả việc sử dụng năng lượng CPU và điện).
 
-Đơn giản hãy tưởng tượng, nếu số #5 tính toán số niêm phong của một trang, anh ta sẽ được thưởng một số tiền, giả sử là \$1. Nói cách khác, số dư tài khoản của #5 được tăng lên với \$1 mà không làm giảm số dư tài khoản của bất kỳ ai khác.
+Đơn giản hãy tưởng tượng, nếu số #5 tính toán số niêm phong của một trang, anh ta sẽ được thưởng một số tiền, giả sử là \\$1. Nói cách khác, số dư tài khoản của #5 được tăng lên với \\$1 mà không làm giảm số dư tài khoản của bất kỳ ai khác.
 
 Đó là cách Bitcoin ra đời. Nó là loại tiền đầu tiên được giao dịch trên Blockchain (các bản ghi phân tán). Và đổi lại, để giữ cho những nỗ lực đang diễn ra trong mạng, mọi người đã được thưởng Bitcoin. Khi có đủ nhiều người sở hữu Bitcoin, chúng sẽ tăng về giá trị, khiến người khác muốn có Bitcoin; làm cho chúng tăng giá trị hơn nữa; làm cho nhiều người thậm chí muốn Bitcoin hơn; làm cho chúng tăng trưởng về giá trị hơn nữa; và cứ như thế...
 
