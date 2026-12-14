@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" role="img" aria-label="So sánh vị trí quân mã trên đồ thị">
+  <rect width="420" height="200" fill="#ffffff"/>
+  <polygon points="105.0,32.0 153.1,51.9 173.0,100.0 153.1,148.1 105.0,168.0 56.9,148.1 37.0,100.0 56.9,51.9" fill="none" stroke="#7f1d1d" stroke-width="1.4"/>
+  <circle cx="105.0" cy="32.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="105.0" y="52.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">c1</text>
+  <text x="105.0" y="22.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♞</text>
+  <circle cx="153.1" cy="51.9" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="141.8" y="67.2" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">a2</text>
+  <circle cx="173.0" cy="100.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="157.0" y="104.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">c3</text>
+  <text x="189.0" y="106.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♘</text>
+  <circle cx="153.1" cy="148.1" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="141.8" y="140.8" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">b1</text>
+  <circle cx="105.0" cy="168.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="105.0" y="156.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">a3</text>
+  <text x="105.0" y="190.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♘</text>
+  <circle cx="56.9" cy="148.1" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="68.2" y="140.8" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">c2</text>
+  <circle cx="37.0" cy="100.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="53.0" y="104.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">a1</text>
+  <text x="21.0" y="106.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♞</text>
+  <circle cx="56.9" cy="51.9" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="68.2" y="67.2" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">b3</text>
+  <circle cx="105" cy="100" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="105" y="92" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">b2</text>
+  <polygon points="315.0,32.0 363.1,51.9 383.0,100.0 363.1,148.1 315.0,168.0 266.9,148.1 247.0,100.0 266.9,51.9" fill="none" stroke="#7f1d1d" stroke-width="1.4"/>
+  <circle cx="315.0" cy="32.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="315.0" y="52.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">c1</text>
+  <text x="315.0" y="22.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♘</text>
+  <circle cx="363.1" cy="51.9" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="351.8" y="67.2" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">a2</text>
+  <circle cx="383.0" cy="100.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="367.0" y="104.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">c3</text>
+  <text x="399.0" y="106.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♞</text>
+  <circle cx="363.1" cy="148.1" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="351.8" y="140.8" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">b1</text>
+  <circle cx="315.0" cy="168.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="315.0" y="156.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">a3</text>
+  <text x="315.0" y="190.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♘</text>
+  <circle cx="266.9" cy="148.1" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="278.2" y="140.8" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">c2</text>
+  <circle cx="247.0" cy="100.0" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="263.0" y="104.0" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">a1</text>
+  <text x="231.0" y="106.0" text-anchor="middle" font-family="serif" font-size="16" fill="#111827">♞</text>
+  <circle cx="266.9" cy="51.9" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="278.2" y="67.2" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">b3</text>
+  <circle cx="315" cy="100" r="3" fill="#3b82f6" stroke="#1e293b" stroke-width="0.9"/>
+  <text x="315" y="92" text-anchor="middle" font-family="serif" font-size="11" font-style="italic" fill="#1e293b">b2</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 190" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="560" height="190" fill="#ffffff" rx="8"/>
+  <!-- Left legend -->
+  <g font-size="13" fill="#1e293b">
+    <text x="42" y="34" text-anchor="end">10</text>
+    <rect x="52" y="18" width="24" height="22" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="64" y="34" text-anchor="middle" font-weight="600">K</text>
+
+    <text x="42" y="72" text-anchor="end">20</text>
+    <rect x="52" y="48" width="24" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="64" y="71" text-anchor="middle" font-weight="600">P</text>
+
+    <text x="42" y="122" text-anchor="end">40</text>
+    <rect x="52" y="92" width="44" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="74" y="115" text-anchor="middle" font-weight="600">T</text>
+
+    <text x="42" y="168" text-anchor="end">80</text>
+    <rect x="52" y="138" width="66" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="85" y="161" text-anchor="middle" font-weight="600">V</text>
+  </g>
+
+  <!-- Right side: TPK + TK = 70 + 50 -->
+  <g font-size="13" fill="#1e293b">
+    <!-- Top row: T P K + T K -->
+    <rect x="170" y="18" width="44" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="192" y="41" text-anchor="middle" font-weight="600">T</text>
+    <rect x="214" y="18" width="24" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="226" y="41" text-anchor="middle" font-weight="600">P</text>
+    <rect x="238" y="18" width="24" height="22" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="250" y="34" text-anchor="middle" font-weight="600">K</text>
+
+    <text x="282" y="41" text-anchor="middle" font-size="16" font-weight="600">+</text>
+
+    <rect x="302" y="18" width="44" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="324" y="41" text-anchor="middle" font-weight="600">T</text>
+    <rect x="346" y="18" width="24" height="22" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="358" y="34" text-anchor="middle" font-weight="600">K</text>
+
+    <text x="430" y="41" text-anchor="start" fill="#475569">70 + 50</text>
+
+    <!-- Middle row: T T P K/K -->
+    <rect x="170" y="74" width="44" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="192" y="97" text-anchor="middle" font-weight="600">T</text>
+    <rect x="214" y="74" width="44" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="236" y="97" text-anchor="middle" font-weight="600">T</text>
+    <rect x="258" y="74" width="24" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="270" y="97" text-anchor="middle" font-weight="600">P</text>
+    <rect x="282" y="70" width="24" height="20" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="294" y="85" text-anchor="middle" font-weight="600">K</text>
+    <rect x="282" y="90" width="24" height="20" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="294" y="105" text-anchor="middle" font-weight="600">K</text>
+
+    <!-- Bottom row: V T -->
+    <rect x="170" y="136" width="66" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="203" y="159" text-anchor="middle" font-weight="600">V</text>
+    <rect x="236" y="136" width="44" height="36" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="258" y="159" text-anchor="middle" font-weight="600">T</text>
+  </g>
+</svg>

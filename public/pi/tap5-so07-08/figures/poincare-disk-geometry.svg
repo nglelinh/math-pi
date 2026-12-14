@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="350" fill="#fafbfc" rx="8"/>
+  <!-- Left: Spherical Triangle -->
+  <text x="190" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Hình học cầu (Tổng 3 góc &gt; 180°)</text>
+  <defs>
+    <radialGradient id="sphereGrad" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+  </defs>
+  <circle cx="190" cy="175" r="120" fill="url(#sphereGrad)"/>
+  <!-- Equator & meridians -->
+  <path d="M 70 175 Q 190 225 310 175" fill="none" stroke="#bae6fd" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+  <path d="M 190 55 Q 130 175 190 295" fill="none" stroke="#bae6fd" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  <path d="M 190 55 Q 250 175 190 295" fill="none" stroke="#bae6fd" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  <!-- Spherical triangle with 3 right angles -->
+  <path d="M 190 55 Q 115 125 110 198 Q 190 225 270 198 Q 265 125 190 55 Z" fill="#ef4444" fill-opacity="0.22" stroke="#f87171" stroke-width="3"/>
+  <circle cx="190" cy="55" r="4" fill="#fef08a"/>
+  <circle cx="110" cy="198" r="4" fill="#fef08a"/>
+  <circle cx="270" cy="198" r="4" fill="#fef08a"/>
+  <text x="190" y="79" text-anchor="middle" font-size="12" font-weight="700" fill="#fef08a">90°</text>
+  <text x="128" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#fef08a">90°</text>
+  <text x="252" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#fef08a">90°</text>
+  <text x="190" y="325" text-anchor="middle" font-size="12.5" fill="#334155">Tam giác cầu có 3 góc vuông (270°)</text>
+
+  <!-- Right: Poincare Disk -->
+  <text x="560" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Đĩa Poincaré — Lobachevsky (Tổng 3 góc &lt; 180°)</text>
+  <circle cx="560" cy="175" r="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <!-- Geodesic AB -->
+  <path d="M 480 95 Q 535 155 605 90" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- Geodesic AC and BC -->
+  <path d="M 480 95 Q 525 145 550 205" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <path d="M 605 90 Q 570 145 550 205" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <!-- Multiple geodesics through C not meeting AB -->
+  <path d="M 442 155 Q 495 190 550 205 Q 615 215 678 165" fill="none" stroke="#059669" stroke-width="1.6"/>
+  <path d="M 450 220 Q 500 212 550 205 Q 605 202 668 228" fill="none" stroke="#059669" stroke-width="1.6"/>
+  <path d="M 485 268 Q 520 232 550 205 Q 590 235 635 268" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <circle cx="480" cy="95" r="4" fill="#1e293b"/>
+  <circle cx="605" cy="90" r="4" fill="#1e293b"/>
+  <circle cx="550" cy="205" r="4" fill="#dc2626"/>
+  <text x="468" y="88" font-size="13" font-weight="700" fill="#1e293b">A</text>
+  <text x="612" y="85" font-size="13" font-weight="700" fill="#1e293b">B</text>
+  <text x="550" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">C</text>
+  <text x="560" y="325" text-anchor="middle" font-size="12.5" fill="#334155">Qua C có vô số đường không cắt AB</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="640" height="240" fill="#fff"/>
+  <!-- Left labels: M, D, C, L, X, V, I -->
+  <g font-size="13" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="26" y="42">M</text>
+    <text x="44" y="57">D</text>
+    <text x="26" y="72">C</text>
+    <text x="44" y="87">L</text>
+    <text x="26" y="102">X</text>
+    <text x="44" y="117">V</text>
+    <text x="26" y="132">I</text>
+  </g>
+  <!-- Left board lines (M, C, X, I) -->
+  <g stroke="#222" stroke-width="1.5">
+    <line x1="65" y1="38" x2="355" y2="38"/>
+    <line x1="65" y1="68" x2="355" y2="68"/>
+    <line x1="65" y1="98" x2="355" y2="98"/>
+    <line x1="65" y1="128" x2="355" y2="128"/>
+  </g>
+  <!-- Right board lines (M, C, X, I) -->
+  <g stroke="#222" stroke-width="1.5">
+    <line x1="415" y1="38" x2="610" y2="38"/>
+    <line x1="415" y1="68" x2="610" y2="68"/>
+    <line x1="415" y1="98" x2="610" y2="98"/>
+    <line x1="415" y1="128" x2="610" y2="128"/>
+  </g>
+  <!-- CCVII (208) at x ~ 140: C=2, V=1, I=3 -->
+  <g stroke="#111" stroke-width="1">
+    <circle cx="132" cy="68" r="4.5" fill="#991b1b"/>
+    <circle cx="148" cy="68" r="4.5" fill="#991b1b"/>
+    <circle cx="140" cy="113" r="4.5" fill="#1e3a8a"/>
+    <circle cx="124" cy="128" r="4.5" fill="#991b1b"/>
+    <circle cx="140" cy="128" r="4.5" fill="#991b1b"/>
+    <circle cx="156" cy="128" r="4.5" fill="#991b1b"/>
+  </g>
+  <!-- DCXVII (617) at x ~ 280: D=1, C=1, X=1, V=1, I=2 -->
+  <g stroke="#111" stroke-width="1">
+    <circle cx="280" cy="53" r="4.5" fill="#1e3a8a"/>
+    <circle cx="280" cy="68" r="4.5" fill="#991b1b"/>
+    <circle cx="280" cy="98" r="4.5" fill="#991b1b"/>
+    <circle cx="280" cy="113" r="4.5" fill="#1e3a8a"/>
+    <circle cx="272" cy="128" r="4.5" fill="#991b1b"/>
+    <circle cx="288" cy="128" r="4.5" fill="#991b1b"/>
+  </g>
+  <!-- DCCCXXV (825) at x ~ 512: D=1, C=3, X=2, V=1 -->
+  <g stroke="#111" stroke-width="1">
+    <circle cx="512" cy="53" r="4.5" fill="#1e3a8a"/>
+    <circle cx="496" cy="68" r="4.5" fill="#991b1b"/>
+    <circle cx="512" cy="68" r="4.5" fill="#991b1b"/>
+    <circle cx="528" cy="68" r="4.5" fill="#991b1b"/>
+    <circle cx="504" cy="98" r="4.5" fill="#991b1b"/>
+    <circle cx="520" cy="98" r="4.5" fill="#991b1b"/>
+    <circle cx="512" cy="113" r="4.5" fill="#1e3a8a"/>
+  </g>
+  <!-- Plus and Equals -->
+  <text x="210" y="185" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">+</text>
+  <text x="385" y="185" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">=</text>
+  <!-- Bottom labels -->
+  <g font-size="13" font-weight="bold" text-anchor="middle" fill="#222">
+    <text x="140" y="180">CCVII</text>
+    <text x="140" y="198">(208)</text>
+    <text x="280" y="180">DCXVII</text>
+    <text x="280" y="198">(617)</text>
+    <text x="512" y="180">DCCCXXV</text>
+    <text x="512" y="198">(825)</text>
+  </g>
+</svg>

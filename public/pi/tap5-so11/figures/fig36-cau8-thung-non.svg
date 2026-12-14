@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" role="img" aria-label="Thùng hình nón đựng nước mưa">
+  <rect width="280" height="260" fill="#ffffff"/>
+  <!-- Water cone -->
+  <polygon points="120,145 170,145 145,230" fill="#d1d5db" stroke="#1e293b" stroke-width="1.2"/>
+  <ellipse cx="145" cy="145" rx="25" ry="7" fill="#e5e7eb" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Outer cone -->
+  <line x1="95" y1="60" x2="145" y2="230" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="195" y1="60" x2="145" y2="230" stroke="#1e293b" stroke-width="1.6"/>
+  <ellipse cx="145" cy="60" rx="50" ry="13" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Dimensions -->
+  <line x1="95" y1="32" x2="195" y2="32" stroke="#475569" stroke-width="1"/>
+  <rect x="122" y="24" width="46" height="14" fill="#ffffff"/>
+  <text x="145" y="35" text-anchor="middle" font-family="serif" font-size="12" fill="#1e293b">200 mm</text>
+  <line x1="65" y1="60" x2="65" y2="230" stroke="#475569" stroke-width="1"/>
+  <text x="58" y="148" text-anchor="end" font-family="serif" font-size="12" fill="#1e293b">300 mm</text>
+  <line x1="210" y1="145" x2="210" y2="230" stroke="#475569" stroke-width="1"/>
+  <text x="216" y="190" font-family="serif" font-size="12" fill="#1e293b">150 mm</text>
+  <text x="145" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1e293b">Nước</text>
+  <text x="145" y="188" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1e293b">mưa</text>
+</svg>

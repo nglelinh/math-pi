@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 170" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="700" height="170" fill="#fff"/>
+  <!-- 1. Tứ diện đều -->
+  <g stroke="#111" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="75,30 30,115 95,125" fill="#15803d"/>
+    <polygon points="75,30 95,125 120,115" fill="#b91c1c"/>
+  </g>
+  <text x="75" y="152" font-size="12" font-style="italic" text-anchor="middle" fill="#111">Tứ diện đều</text>
+
+  <!-- 2. Khối lập phương -->
+  <g stroke="#111" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="205,32 255,44 212,62 162,48" fill="#b91c1c"/>
+    <polygon points="162,48 212,62 212,118 162,102" fill="#1d4ed8"/>
+    <polygon points="212,62 255,44 255,100 212,118" fill="#15803d"/>
+  </g>
+  <text x="208" y="152" font-size="12" font-style="italic" text-anchor="middle" fill="#111">Khối lập phương</text>
+
+  <!-- 3. Khối bát diện -->
+  <g stroke="#111" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="340,22 292,76 332,84" fill="#1d4ed8"/>
+    <polygon points="340,22 332,84 388,76" fill="#b91c1c"/>
+    <polygon points="292,76 332,84 340,130" fill="#d97706"/>
+    <polygon points="332,84 388,76 340,130" fill="#15803d"/>
+  </g>
+  <text x="340" y="152" font-size="12" font-style="italic" text-anchor="middle" fill="#111">Khối bát diện</text>
+
+  <!-- 4. Khối nhị thập diện (icosahedron) -->
+  <g stroke="#111" stroke-width="1.4" stroke-linejoin="round">
+    <polygon points="472,24 436,42 472,56" fill="#15803d"/>
+    <polygon points="472,24 472,56 508,42" fill="#d97706"/>
+    <polygon points="436,42 424,78 446,74" fill="#1d4ed8"/>
+    <polygon points="436,42 446,74 472,56" fill="#facc15"/>
+    <polygon points="472,56 446,74 498,74" fill="#1d4ed8"/>
+    <polygon points="472,56 498,74 508,42" fill="#b91c1c"/>
+    <polygon points="508,42 498,74 520,78" fill="#15803d"/>
+    <polygon points="424,78 446,74 438,112" fill="#b91c1c"/>
+    <polygon points="446,74 472,118 438,112" fill="#facc15"/>
+    <polygon points="446,74 498,74 472,118" fill="#b91c1c"/>
+    <polygon points="498,74 506,112 472,118" fill="#15803d"/>
+    <polygon points="498,74 520,78 506,112" fill="#d97706"/>
+    <polygon points="438,112 472,118 472,130" fill="#15803d"/>
+    <polygon points="472,118 506,112 472,130" fill="#1d4ed8"/>
+  </g>
+  <text x="472" y="152" font-size="12" font-style="italic" text-anchor="middle" fill="#111">Khối nhị thập diện</text>
+
+  <!-- 5. Khối thập nhị diện (dodecahedron) -->
+  <g stroke="#111" stroke-width="1.4" stroke-linejoin="round">
+    <polygon points="608,24 636,30 626,48 594,48 584,30" fill="#92400e"/>
+    <polygon points="636,30 656,52 646,84 626,68 626,48" fill="#581c87"/>
+    <polygon points="584,30 594,48 578,74 562,68 564,46" fill="#1d4ed8"/>
+    <polygon points="594,48 626,48 626,68 606,92 578,74" fill="#d97706"/>
+    <polygon points="562,68 578,74 574,108 562,92" fill="#15803d"/>
+    <polygon points="578,74 606,92 604,124 574,108" fill="#78716c"/>
+    <polygon points="606,92 626,68 646,84 634,116 604,124" fill="#15803d"/>
+    <polygon points="646,84 656,52 658,88 646,106 634,116" fill="#1d4ed8"/>
+    <polygon points="574,108 604,124 634,116 608,132 586,124" fill="#92400e"/>
+  </g>
+  <text x="610" y="152" font-size="12" font-style="italic" text-anchor="middle" fill="#111">Khối thập nhị diện</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" role="img" aria-label="Tam giác ABC với đường cao AH">
+  <rect width="280" height="185" fill="#ffffff"/>
+  <polygon points="180,30 245,155 45,155" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="180" y1="30" x2="180" y2="155" stroke="#1e293b" stroke-width="1.2"/>
+  <polyline points="180,147 188,147 188,155" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="180" y="22" text-anchor="middle">A</text>
+    <text x="252" y="160">B</text>
+    <text x="32" y="160">C</text>
+    <text x="180" y="170" text-anchor="middle">H</text>
+    <text x="108" y="88">b</text>
+    <text x="218" y="88">c</text>
+    <text x="163" y="100">hₐ</text>
+    <text x="112" y="170" text-anchor="middle">a − x</text>
+    <text x="212" y="170" text-anchor="middle">x</text>
+  </g>
+</svg>

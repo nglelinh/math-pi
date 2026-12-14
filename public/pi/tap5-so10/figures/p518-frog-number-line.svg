@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" font-family="system-ui, sans-serif">
+  <rect width="360" height="70" fill="#ffffff" rx="8"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <line x1="30" y1="40" x2="335" y2="40" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <circle cx="50" cy="40" r="3" fill="#1e293b"/>
+  <circle cx="300" cy="40" r="3" fill="#1e293b"/>
+  <text x="50" y="58" text-anchor="middle" font-size="12" fill="#1e293b">0</text>
+  <text x="300" y="58" text-anchor="middle" font-size="12" fill="#1e293b">2021</text>
+  <!-- Cute minimal frog icon at 0 -->
+  <ellipse cx="50" cy="27" rx="9" ry="6" fill="#65a30d"/>
+  <circle cx="46" cy="22" r="2.2" fill="#1e293b"/>
+  <circle cx="54" cy="22" r="2.2" fill="#1e293b"/>
+</svg>

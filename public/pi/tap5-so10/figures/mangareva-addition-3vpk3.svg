@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="540" height="220" fill="#ffffff" rx="8"/>
+  <g font-size="13" fill="#1e293b" text-anchor="middle">
+    <!-- Highlight cells -->
+    <rect x="270" y="74" width="45" height="26" fill="#cbd5e1"/>
+    <rect x="225" y="100" width="45" height="26" fill="#cbd5e1"/>
+    <rect x="180" y="126" width="45" height="26" fill="#cbd5e1"/>
+    <!-- Horizontal rules -->
+    <line x1="40" y1="68" x2="500" y2="68" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="40" y1="184" x2="500" y2="184" stroke="#1e293b" stroke-width="1.5"/>
+
+    <!-- Row 1: 3V P K 3 | 273 -->
+    <text x="135" y="34">[3 V]</text>
+    <text x="247" y="34">P</text>
+    <text x="292" y="34">K</text>
+    <text x="337" y="34">3</text>
+    <text x="455" y="34" text-anchor="end">273</text>
+
+    <!-- Row 2: + [2 V] T K 9 | + 219 -->
+    <text x="65" y="58">+</text>
+    <text x="135" y="58">[2 V]</text>
+    <text x="202" y="58">T</text>
+    <text x="292" y="58">K</text>
+    <text x="337" y="58">9</text>
+    <text x="455" y="58" text-anchor="end">+ 219</text>
+
+    <!-- Row 3: = [5 V] T P KK K2 -->
+    <text x="65" y="92">=</text>
+    <text x="135" y="92">[5 V]</text>
+    <text x="202" y="92">T</text>
+    <text x="247" y="92">P</text>
+    <text x="292" y="92" font-weight="700">KK</text>
+    <text x="337" y="92">K2</text>
+
+    <!-- Row 4: = [5 V] T PP K 2 -->
+    <text x="65" y="118">=</text>
+    <text x="135" y="118">[5 V]</text>
+    <text x="202" y="118">T</text>
+    <text x="247" y="118" font-weight="700">PP</text>
+    <text x="292" y="118">K</text>
+    <text x="337" y="118">2</text>
+
+    <!-- Row 5: = [5 V] TT K 2 -->
+    <text x="65" y="144">=</text>
+    <text x="135" y="144">[5 V]</text>
+    <text x="202" y="144" font-weight="700">TT</text>
+    <text x="292" y="144">K</text>
+    <text x="337" y="144">2</text>
+
+    <!-- Row 6: = [5+1 V] K 2 -->
+    <text x="65" y="170">=</text>
+    <text x="135" y="170">[5+1 V]</text>
+    <text x="292" y="170">K</text>
+    <text x="337" y="170">2</text>
+
+    <!-- Row 7: = [6 V] K 2 | = 492 -->
+    <text x="65" y="204">=</text>
+    <text x="135" y="204" font-weight="700">[6 V]</text>
+    <text x="292" y="204" font-weight="700">K</text>
+    <text x="337" y="204" font-weight="700">2</text>
+    <text x="455" y="204" text-anchor="end" font-weight="700">= 492</text>
+  </g>
+</svg>

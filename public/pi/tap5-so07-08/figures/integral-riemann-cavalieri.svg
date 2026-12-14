@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="310" fill="#fafbfc" rx="8"/>
+  <!-- Left: Riemann rectangles -->
+  <text x="190" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Mô tả trực quan tích phân ∫ f(x) dx</text>
+  <line x1="40" y1="245" x2="350" y2="245" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="350,241 358,245 350,249" fill="#334155"/>
+  <line x1="65" y1="265" x2="65" y2="55" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="61,55 65,47 69,55" fill="#334155"/>
+  <text x="352" y="262" font-size="12" fill="#334155">x</text>
+  <text x="52" y="55" font-size="12" fill="#334155">y</text>
+  <text x="52" y="260" font-size="12" fill="#334155">O</text>
+  <!-- Rectangles -->
+  <rect x="95" y="160" width="32" height="85" fill="#3b82f6" fill-opacity="0.25" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="127" y="128" width="32" height="117" fill="#3b82f6" fill-opacity="0.25" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="159" y="102" width="32" height="143" fill="#3b82f6" fill-opacity="0.25" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="191" y="96" width="32" height="149" fill="#3b82f6" fill-opacity="0.25" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="223" y="114" width="32" height="131" fill="#3b82f6" fill-opacity="0.25" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="255" y="142" width="32" height="103" fill="#3b82f6" fill-opacity="0.25" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- Curve y = f(x) -->
+  <path d="M 80 185 Q 190 50 315 170" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="95" y="262" text-anchor="middle" font-size="12" fill="#0f172a">a</text>
+  <text x="287" y="262" text-anchor="middle" font-size="12" fill="#0f172a">b</text>
+  <text x="207" y="262" text-anchor="middle" font-size="12" fill="#2563eb">dx</text>
+  <text x="295" y="125" font-size="12.5" font-weight="700" fill="#dc2626">y = f(x)</text>
+  <text x="190" y="290" text-anchor="middle" font-size="12" fill="#475569">Tổng diện tích các hình chữ nhật f(x) · dx</text>
+
+  <!-- Right: Cavalieri's Principle -->
+  <text x="565" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Phương pháp Cavalieri: Bán cầu = Trụ − Nón</text>
+  <!-- Hemisphere -->
+  <path d="M 410 225 A 70 70 0 0 1 550 225 Z" fill="#0ea5e9" fill-opacity="0.2" stroke="#0284c7" stroke-width="2"/>
+  <ellipse cx="480" cy="225" rx="70" ry="14" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="425" y1="180" x2="535" y2="180" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="480" y="258" text-anchor="middle" font-size="12" fill="#0369a1">Bán cầu (R)</text>
+  <!-- Cylinder minus Cone -->
+  <rect x="590" y="155" width="120" height="70" fill="#10b981" fill-opacity="0.15" stroke="#059669" stroke-width="2"/>
+  <polygon points="590,155 710,155 650,225" fill="#fafbfc" stroke="#059669" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="590" y1="180" x2="710" y2="180" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="650" y="258" text-anchor="middle" font-size="12" fill="#047857">Trụ − Nón (R, h = R)</text>
+  <text x="565" y="290" text-anchor="middle" font-size="12" fill="#475569">Mặt cắt ở độ cao y có cùng diện tích π(R² − y²)</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <defs>
+    <clipPath id="jup">
+      <circle cx="130" cy="130" r="105"/>
+    </clipPath>
+    <radialGradient id="shade" cx="35%" cy="45%" r="65%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+  </defs>
+  <rect width="260" height="260" fill="#0f172a"/>
+  <g clip-path="url(#jup)">
+    <rect x="25" y="25" width="210" height="210" fill="#e7d3b5"/>
+    <rect x="25" y="45" width="210" height="14" fill="#c2956e"/>
+    <rect x="25" y="72" width="210" height="18" fill="#b47349"/>
+    <rect x="25" y="102" width="210" height="16" fill="#d9b38c"/>
+    <rect x="25" y="128" width="210" height="22" fill="#a85c36"/>
+    <rect x="25" y="162" width="210" height="14" fill="#c99b72"/>
+    <rect x="25" y="190" width="210" height="16" fill="#9a6b4a"/>
+    <!-- Great Red Spot -->
+    <ellipse cx="152" cy="145" rx="22" ry="12" fill="#c2410c" stroke="#fed7aa" stroke-width="1.5"/>
+    <circle cx="130" cy="130" r="105" fill="url(#shade)"/>
+  </g>
+</svg>

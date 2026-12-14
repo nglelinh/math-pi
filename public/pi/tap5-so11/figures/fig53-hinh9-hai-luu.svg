@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200">
+  <defs>
+    <marker id="arr9-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr9-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="380" height="200" fill="#ffffff"/>
+  <ellipse cx="190" cy="100" rx="175" ry="88" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="15" y1="100" x2="365" y2="100" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Stylized continents -->
+  <path d="M 105 32 Q 130 45 125 82 Q 138 92 145 110 Q 158 140 135 168 Q 120 140 112 105 Q 92 85 88 55 Z" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <path d="M 195 32 Q 245 30 285 45 Q 305 70 278 92 Q 250 88 228 105 Q 225 142 205 152 Q 190 120 185 88 Q 178 58 195 32 Z" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <path d="M 275 125 Q 302 122 308 145 Q 290 158 272 145 Z" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <!-- North Pacific Gyre (CW) -->
+  <path d="M 92 90 L 42 90 Q 38 62 72 58" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr9-r)"/>
+  <path d="M 76 58 Q 102 62 100 88" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr9-b)"/>
+  <!-- South Pacific Gyre (CCW) -->
+  <path d="M 105 112 L 55 112 Q 48 145 85 150" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr9-r)"/>
+  <path d="M 88 150 Q 115 148 112 115" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr9-b)"/>
+  <!-- North Atlantic Gyre (CW) -->
+  <path d="M 175 90 L 145 90 Q 142 58 168 52" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr9-r)"/>
+  <path d="M 170 52 Q 186 58 182 88" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr9-b)"/>
+  <!-- South Atlantic Gyre (CCW) -->
+  <path d="M 182 112 L 152 112 Q 150 148 175 150" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr9-r)"/>
+  <path d="M 178 150 Q 192 145 188 115" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr9-b)"/>
+  <!-- Indian Ocean Gyre (CCW) -->
+  <path d="M 262 112 L 235 112 Q 232 145 255 148" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr9-r)"/>
+  <path d="M 258 148 Q 272 142 268 115" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr9-b)"/>
+</svg>

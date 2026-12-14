@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Ba mặt của hình tứ diện">
+  <rect width="300" height="220" fill="#ffffff"/>
+  <!-- Top-left triangle -->
+  <polygon points="45,25 45,100 120,100" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="30" y1="25" x2="30" y2="100" stroke="#475569" stroke-width="1"/>
+  <rect x="24" y="55" width="12" height="14" fill="#ffffff"/>
+  <text x="30" y="66" text-anchor="middle" font-family="serif" font-size="12" fill="#1e293b">1</text>
+  <line x1="45" y1="112" x2="120" y2="112" stroke="#475569" stroke-width="1"/>
+  <rect x="75" y="105" width="14" height="14" fill="#ffffff"/>
+  <text x="82" y="116" text-anchor="middle" font-family="serif" font-size="12" fill="#1e293b">1</text>
+  <!-- Top-right triangle -->
+  <polygon points="170,25 170,100 245,100" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="170" y1="112" x2="245" y2="112" stroke="#475569" stroke-width="1"/>
+  <rect x="200" y="105" width="14" height="14" fill="#ffffff"/>
+  <text x="207" y="116" text-anchor="middle" font-family="serif" font-size="12" fill="#1e293b">1</text>
+  <!-- Bottom-left triangle -->
+  <polygon points="45,135 120,135 45,205" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+</svg>

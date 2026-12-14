@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 380" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="342" height="380" fill="#fff"/>
+<rect x="35" y="35" width="272" height="306" fill="#fef9c3" stroke="#111" stroke-width="1.6"/>
+<line x1="35" y1="35" x2="307" y2="35" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="69" x2="307" y2="69" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="103" x2="307" y2="103" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="137" x2="307" y2="137" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="171" x2="307" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="205" x2="307" y2="205" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="239" x2="307" y2="239" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="273" x2="307" y2="273" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="307" x2="307" y2="307" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="341" x2="307" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="35" y1="35" x2="35" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="69" y1="35" x2="69" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="69" y1="205" x2="69" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="103" y1="35" x2="103" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="103" y1="205" x2="103" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="137" y1="35" x2="137" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="137" y1="205" x2="137" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="171" y1="35" x2="171" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="171" y1="205" x2="171" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="205" y1="35" x2="205" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="205" y1="205" x2="205" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="239" y1="35" x2="239" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="239" y1="205" x2="239" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="273" y1="35" x2="273" y2="171" stroke="#222" stroke-width="1"/>
+<line x1="273" y1="205" x2="273" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="307" y1="35" x2="307" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="137" y1="35" x2="205" y2="103" stroke="#222" stroke-width="1"/>
+<line x1="205" y1="35" x2="137" y2="103" stroke="#222" stroke-width="1"/>
+<line x1="137" y1="273" x2="205" y2="341" stroke="#222" stroke-width="1"/>
+<line x1="205" y1="273" x2="137" y2="341" stroke="#222" stroke-width="1"/>
+<text x="35" y="24" font-size="11" fill="#333" text-anchor="middle">1</text>
+<text x="35" y="362" font-size="11" fill="#333" text-anchor="middle">九</text>
+<text x="69" y="24" font-size="11" fill="#333" text-anchor="middle">2</text>
+<text x="69" y="362" font-size="11" fill="#333" text-anchor="middle">八</text>
+<text x="103" y="24" font-size="11" fill="#333" text-anchor="middle">3</text>
+<text x="103" y="362" font-size="11" fill="#333" text-anchor="middle">七</text>
+<text x="137" y="24" font-size="11" fill="#333" text-anchor="middle">4</text>
+<text x="137" y="362" font-size="11" fill="#333" text-anchor="middle">六</text>
+<text x="171" y="24" font-size="11" fill="#333" text-anchor="middle">5</text>
+<text x="171" y="362" font-size="11" fill="#333" text-anchor="middle">五</text>
+<text x="205" y="24" font-size="11" fill="#333" text-anchor="middle">6</text>
+<text x="205" y="362" font-size="11" fill="#333" text-anchor="middle">四</text>
+<text x="239" y="24" font-size="11" fill="#333" text-anchor="middle">7</text>
+<text x="239" y="362" font-size="11" fill="#333" text-anchor="middle">三</text>
+<text x="273" y="24" font-size="11" fill="#333" text-anchor="middle">8</text>
+<text x="273" y="362" font-size="11" fill="#333" text-anchor="middle">二</text>
+<text x="307" y="24" font-size="11" fill="#333" text-anchor="middle">9</text>
+<text x="307" y="362" font-size="11" fill="#333" text-anchor="middle">一</text>
+<circle cx="103" cy="35" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="103" cy="35" r="11" fill="none" stroke="#111" stroke-width="0.8"/>
+<text x="103" y="40" font-size="14" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">象</text>
+<circle cx="137" cy="69" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="137" cy="69" r="11" fill="none" stroke="#111" stroke-width="0.8"/>
+<text x="137" y="74" font-size="14" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">將</text>
+<circle cx="35" cy="103" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="35" cy="103" r="11" fill="none" stroke="#111" stroke-width="0.8"/>
+<text x="35" y="108" font-size="14" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">象</text>
+<circle cx="137" cy="137" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="137" cy="137" r="11" fill="none" stroke="#b91c1c" stroke-width="0.8"/>
+<text x="137" y="142" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">傌</text>
+<circle cx="137" cy="239" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="137" cy="239" r="11" fill="none" stroke="#b91c1c" stroke-width="0.8"/>
+<text x="137" y="244" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">俥</text>
+<circle cx="205" cy="239" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="205" cy="239" r="11" fill="none" stroke="#111" stroke-width="0.8"/>
+<text x="205" y="244" font-size="14" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">卒</text>
+<circle cx="273" cy="239" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="273" cy="239" r="11" fill="none" stroke="#111" stroke-width="0.8"/>
+<text x="273" y="244" font-size="14" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">卒</text>
+<circle cx="69" cy="273" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="69" cy="273" r="11" fill="none" stroke="#111" stroke-width="0.8"/>
+<text x="69" y="278" font-size="14" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">馬</text>
+<circle cx="273" cy="273" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="273" cy="273" r="11" fill="none" stroke="#111" stroke-width="0.8"/>
+<text x="273" y="278" font-size="14" font-weight="bold" fill="#111" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">車</text>
+<circle cx="171" cy="307" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="171" cy="307" r="11" fill="none" stroke="#b91c1c" stroke-width="0.8"/>
+<text x="171" y="312" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">相</text>
+<circle cx="205" cy="307" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="205" cy="307" r="11" fill="none" stroke="#b91c1c" stroke-width="0.8"/>
+<text x="205" y="312" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">仕</text>
+<circle cx="307" cy="307" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="307" cy="307" r="11" fill="none" stroke="#b91c1c" stroke-width="0.8"/>
+<text x="307" y="312" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">相</text>
+<circle cx="171" cy="341" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="171" cy="341" r="11" fill="none" stroke="#b91c1c" stroke-width="0.8"/>
+<text x="171" y="346" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">仕</text>
+<circle cx="205" cy="341" r="13.5" fill="#fef3c7" stroke="#451a03" stroke-width="1.4"/>
+<circle cx="205" cy="341" r="11" fill="none" stroke="#b91c1c" stroke-width="0.8"/>
+<text x="205" y="346" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="Noto Serif CJK SC, DejaVu Serif, serif">帥</text>
+</svg>
