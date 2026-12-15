@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 145" width="200" height="145">
+  <style>text { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #111; } .lbl { font-style: italic; font-weight: bold; }</style>
+
+  <polygon points="100,20 35,105 90,125" fill="#ea580c" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
+  <polygon points="100,20 90,125 168,108" fill="#f97316" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
+  <line x1="35" y1="105" x2="112" y2="88" stroke="#111" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="112" y1="88" x2="168" y2="108" stroke="#111" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="100" y1="20" x2="112" y2="88" stroke="#111" stroke-width="1" stroke-dasharray="3,3"/>
+</svg>

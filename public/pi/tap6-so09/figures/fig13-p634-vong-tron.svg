@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<rect width="240" height="240" fill="#fff"/>
+<circle cx="120" cy="120" r="80" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+<line x1="200.0" y1="120.0" x2="40.0" y2="120.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="176.6" y1="176.6" x2="63.4" y2="63.4" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="120.0" y1="200.0" x2="120.0" y2="40.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="63.4" y1="176.6" x2="176.6" y2="63.4" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="120" cy="120" r="12" fill="#1e293b"/>
+<circle cx="200.0" cy="120.0" r="12" fill="#1e293b"/>
+<circle cx="176.6" cy="176.6" r="12" fill="#1e293b"/>
+<circle cx="120.0" cy="200.0" r="12" fill="#1e293b"/>
+<circle cx="63.4" cy="176.6" r="12" fill="#1e293b"/>
+<circle cx="40.0" cy="120.0" r="12" fill="#1e293b"/>
+<circle cx="63.4" cy="63.4" r="12" fill="#1e293b"/>
+<circle cx="120.0" cy="40.0" r="12" fill="#1e293b"/>
+<circle cx="176.6" cy="63.4" r="12" fill="#1e293b"/>
+</svg>

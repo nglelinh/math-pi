@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250">
+<rect width="280" height="250" fill="#fff"/>
+<circle cx="140" cy="130" r="95" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+<path d="M45.0,130.0 A86.10,86.10 0 0,1 201.06,57.23" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<path d="M201.06,57.23 A40.15,40.15 0 0,1 235.0,130.0" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<polygon points="45.0,130.0 201.06,57.23 235.0,130.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<text x="30" y="135" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">A</text>
+<text x="242" y="135" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">B</text>
+<text x="201.1" y="47.2" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">C</text>
+<text x="85" y="42" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">L₁</text>
+<text x="225" y="70" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">L₂</text>
+<text x="108" y="85" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">S₁</text>
+<text x="200" y="92" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">S₂</text>
+<text x="140" y="242" font-family="serif" font-style="italic" font-size="13" text-anchor="middle" fill="#1e293b">Hình 1b</text>
+</svg>

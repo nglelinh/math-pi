@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 132" width="350" height="132">
+  <style>text { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #111; } .lbl { font-style: italic; font-weight: bold; }</style>
+  <line x1="30" y1="30" x2="30" y2="105" stroke="#111" stroke-width="1.4"/>
+  <line x1="30" y1="105" x2="95" y2="67" stroke="#111" stroke-width="1.4"/>
+  <line x1="95" y1="67" x2="30" y2="30" stroke="#111" stroke-width="1.4"/>
+  <line x1="95" y1="67" x2="160" y2="30" stroke="#111" stroke-width="1.4"/>
+  <line x1="160" y1="30" x2="160" y2="105" stroke="#111" stroke-width="1.4"/>
+  <line x1="160" y1="105" x2="95" y2="67" stroke="#111" stroke-width="1.4"/>
+  <circle cx="30" cy="30" r="4" fill="#1e3a8a"/>
+  <circle cx="30" cy="105" r="4" fill="#1e3a8a"/>
+  <circle cx="95" cy="67" r="4" fill="#1e3a8a"/>
+  <circle cx="160" cy="30" r="4" fill="#1e3a8a"/>
+  <circle cx="160" cy="105" r="4" fill="#1e3a8a"/>
+  <line x1="265" y1="22" x2="215" y2="110" stroke="#111" stroke-width="1.4"/>
+  <line x1="265" y1="22" x2="315" y2="110" stroke="#111" stroke-width="1.4"/>
+  <line x1="265" y1="22" x2="265" y2="76" stroke="#111" stroke-width="1.4"/>
+  <line x1="215" y1="110" x2="315" y2="110" stroke="#111" stroke-width="1.4"/>
+  <line x1="215" y1="110" x2="265" y2="76" stroke="#111" stroke-width="1.4"/>
+  <line x1="315" y1="110" x2="265" y2="76" stroke="#111" stroke-width="1.4"/>
+  <circle cx="265" cy="22" r="4" fill="#1e3a8a"/>
+  <circle cx="215" cy="110" r="4" fill="#1e3a8a"/>
+  <circle cx="315" cy="110" r="4" fill="#1e3a8a"/>
+  <circle cx="265" cy="76" r="4" fill="#1e3a8a"/>
+</svg>

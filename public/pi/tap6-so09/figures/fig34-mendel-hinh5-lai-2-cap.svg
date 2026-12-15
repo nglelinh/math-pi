@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350">
+<rect width="360" height="350" fill="#fff"/>
+<circle cx="135" cy="24" r="13" fill="#facc15" stroke="#1e293b" stroke-width="1.2"/>
+<text x="108" y="28" font-family="serif" font-size="11" text-anchor="end" fill="#1e293b">RRYY</text>
+<circle cx="225" cy="24" r="13" fill="#4ade80" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="245" y="28" font-family="serif" font-size="11" fill="#1e293b">rryy</text>
+<line x1="135" y1="39" x2="155" y2="62" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="225" y1="39" x2="205" y2="62" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="180" cy="76" r="13" fill="#facc15" stroke="#1e293b" stroke-width="1.2"/>
+<text x="200" y="80" font-family="serif" font-size="11" fill="#1e293b">RrYy</text>
+<text x="72" y="138" font-family="sans-serif" font-size="15" fill="#1e293b">♀</text>
+<text x="282" y="138" font-family="sans-serif" font-size="15" fill="#1e293b">♂</text>
+<text x="119.0" y="122" font-family="serif" font-size="11" text-anchor="middle" fill="#1e293b">¼ RY</text>
+<text x="87" y="158.0" font-family="serif" font-size="11" text-anchor="end" fill="#1e293b">¼ RY</text>
+<text x="167.0" y="122" font-family="serif" font-size="11" text-anchor="middle" fill="#1e293b">¼ Ry</text>
+<text x="87" y="206.0" font-family="serif" font-size="11" text-anchor="end" fill="#1e293b">¼ Ry</text>
+<text x="215.0" y="122" font-family="serif" font-size="11" text-anchor="middle" fill="#1e293b">¼ rY</text>
+<text x="87" y="254.0" font-family="serif" font-size="11" text-anchor="end" fill="#1e293b">¼ rY</text>
+<text x="263.0" y="122" font-family="serif" font-size="11" text-anchor="middle" fill="#1e293b">¼ ry</text>
+<text x="87" y="302.0" font-family="serif" font-size="11" text-anchor="end" fill="#1e293b">¼ ry</text>
+<rect x="95" y="130" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="119.0" cy="154.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="119.0" y="158.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RRYY</text>
+<rect x="143" y="130" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="167.0" cy="154.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="167.0" y="158.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RRYy</text>
+<rect x="191" y="130" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="215.0" cy="154.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="215.0" y="158.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RrYY</text>
+<rect x="239" y="130" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="263.0" cy="154.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="263.0" y="158.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RrYy</text>
+<rect x="95" y="178" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="119.0" cy="202.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="119.0" y="206.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RRYy</text>
+<rect x="143" y="178" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="167.0" cy="202.0" r="18" fill="#bbf7d0" stroke="#1e293b" stroke-width="1"/>
+<text x="167.0" y="206.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RRyy</text>
+<rect x="191" y="178" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="215.0" cy="202.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="215.0" y="206.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RrYy</text>
+<rect x="239" y="178" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="263.0" cy="202.0" r="18" fill="#bbf7d0" stroke="#1e293b" stroke-width="1"/>
+<text x="263.0" y="206.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">Rryy</text>
+<rect x="95" y="226" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="119.0" cy="250.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="119.0" y="254.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RrYY</text>
+<rect x="143" y="226" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="167.0" cy="250.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="167.0" y="254.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RrYy</text>
+<rect x="191" y="226" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="215.0" cy="250.0" r="17" fill="#fef08a" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="215.0" y="254.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">rrYY</text>
+<rect x="239" y="226" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="263.0" cy="250.0" r="17" fill="#fef08a" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="263.0" y="254.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">rrYy</text>
+<rect x="95" y="274" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="119.0" cy="298.0" r="18" fill="#fef08a" stroke="#1e293b" stroke-width="1"/>
+<text x="119.0" y="302.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">RrYy</text>
+<rect x="143" y="274" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="167.0" cy="298.0" r="18" fill="#bbf7d0" stroke="#1e293b" stroke-width="1"/>
+<text x="167.0" y="302.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">Rryy</text>
+<rect x="191" y="274" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="215.0" cy="298.0" r="17" fill="#fef08a" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="215.0" y="302.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">rrYy</text>
+<rect x="239" y="274" width="48" height="48" fill="#fff" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="263.0" cy="298.0" r="17" fill="#bbf7d0" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="263.0" y="302.0" font-family="serif" font-size="10" text-anchor="middle" fill="#1e293b">rryy</text>
+</svg>

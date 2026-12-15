@@ -4349,3 +4349,333 @@ issues:
     title: Lời giải, đáp án
     pages: 63, 52, 19
     url: /pi/tap6-so04/loi-giai-dap-an/
+- slug: tap6-so05
+  volume: 6
+  issue: '5'
+  year: 2022
+  label: Tập 6 · Số 5
+  title: Tạp chí Pi — Tập 6 · Số 5 (Tháng 5/2022)
+  pages: '68'
+  cover: /public/pi/tap6-so05/photos/cover.webp
+  url: /pi/tap6-so05/
+  articles:
+  - slug: 01-lam-sao-cua-xe-ma-khong-bi-truot
+    section: Toán học và Cuộc sống
+    title: Làm sao cua xe mà không bị trượt
+    pages: 2–5
+    url: /pi/tap6-so05/lam-sao-cua-xe-ma-khong-bi-truot/
+  - slug: 02-dennis-sullivan-nguoi-thong-nhat-to-po-va-thuyet-hon-loan-gianh-giai-abel
+    section: Đường vào Toán học
+    title: Dennis Sullivan – Người thống nhất tô pô và thuyết hỗn loạn giành giải Abel
+    pages: 6–8
+    url: /pi/tap6-so05/dennis-sullivan-nguoi-thong-nhat-to-po-va-thuyet-hon-loan-gianh-giai-abel/
+  - slug: 03-tu-do-trong-toan-hoc
+    section: Quán Toán
+    title: Tự do trong Toán học
+    pages: 10–11
+    url: /pi/tap6-so05/tu-do-trong-toan-hoc/
+  - slug: 04-toan-cua-bi
+    section: Toán của Bi
+    title: Toán của Bi (Xúc xắc, Truy tìm kẻ xấu, Toán nhỏ tuổi & Maths and English)
+    pages: 12–23
+    url: /pi/tap6-so05/toan-cua-bi/
+  - slug: 05-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức kỳ này (P601–P610) & Giải bài kỳ trước (P571–P580)
+    pages: 24–35
+    url: /pi/tap6-so05/thach-thuc-toan-hoc/
+  - slug: 06-chung-minh-hinh-hoc-cho-mot-bat-dang-thuc-cua-lukarevski
+    section: Học cùng Pi
+    title: Chứng minh hình học cho một bất đẳng thức của Lukarevski
+    pages: 36–38
+    url: /pi/tap6-so05/chung-minh-hinh-hoc-cho-mot-bat-dang-thuc-cua-lukarevski/
+  - slug: 07-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc Toán Olympic
+    pages: 39–40
+    url: /pi/tap6-so05/goc-toan-olympic/
+  - slug: 08-to-hop-dem
+    section: Diễn đàn Dạy và Học Toán
+    title: Tổ hợp đếm
+    pages: 41–44
+    url: /pi/tap6-so05/to-hop-dem/
+  - slug: 09-pythagoras-va-truong-phai-toan-hoc-pythagoras
+    section: Lịch sử Toán học
+    title: Pythagoras và trường phái toán học Pythagoras
+    pages: 45–53
+    url: /pi/tap6-so05/pythagoras-va-truong-phai-toan-hoc-pythagoras/
+  - slug: 10-xoan-oc-euler-va-cac-ung-dung-trong-xay-dung-duong-giao-thong
+    section: Tìm hiểu Khoa học
+    title: Xoắn ốc Euler và các ứng dụng trong xây dựng đường giao thông
+    pages: 54–61
+    url: /pi/tap6-so05/xoan-oc-euler-va-cac-ung-dung-trong-xay-dung-duong-giao-thong/
+  - slug: 11-xe-chong-ma-phan-1
+    section: Góc cờ
+    title: Xe chống mã (Phần I)
+    pages: 62–63
+    url: /pi/tap6-so05/xe-chong-ma-phan-1/
+  - slug: 12-do-vui-va-ban-bien-tap
+    section: Đố vui & Ban biên tập
+    title: Đố vui (Rạp xiếc) & Ban biên tập
+    pages: 64, bìa trong
+    url: /pi/tap6-so05/do-vui-va-ban-bien-tap/
+- slug: tap6-so06
+  volume: 6
+  issue: '6'
+  year: 2022
+  label: Tập 6 · Số 6
+  title: Tạp chí Pi — Tập 6 · Số 6 (Tháng 6/2022)
+  pages: '66'
+  cover: /public/pi/tap6-so06/photos/cover.webp
+  url: /pi/tap6-so06/
+  articles:
+  - slug: 01-khu-rung-chua-duoc-bao-nhieu-co2
+    section: Toán học và Cuộc sống
+    title: Khu rừng chứa được bao nhiêu CO₂? Định luật Kleiber và hình học fractal
+    pages: 2–8
+    url: /pi/tap6-so06/khu-rung-chua-duoc-bao-nhieu-co2/
+  - slug: 02-duong-di-cua-qua-bong-bi-a
+    section: Đường vào Toán học
+    title: Đường đi của quả bóng bi-a
+    pages: 9–15
+    url: /pi/tap6-so06/duong-di-cua-qua-bong-bi-a/
+  - slug: 03-the-gioi-ky-la-cua-nhung-con-xuc-xac-khong-bac-cau
+    section: Quán Toán
+    title: Thế giới kỳ lạ của những con xúc xắc không bắc cầu
+    pages: 16–20
+    url: /pi/tap6-so06/the-gioi-ky-la-cua-nhung-con-xuc-xac-khong-bac-cau/
+  - slug: 04-quy-nap
+    section: Quán Toán
+    title: Quy nạp
+    pages: 21–22
+    url: /pi/tap6-so06/quy-nap/
+  - slug: 05-cuoc-hop-ky-la
+    section: Toán của Bi
+    title: Cuộc họp kỳ lạ
+    pages: '23'
+    url: /pi/tap6-so06/cuoc-hop-ky-la/
+  - slug: 06-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 24–25
+    url: /pi/tap6-so06/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (số 3 năm 2022)
+    pages: 25–27
+    url: /pi/tap6-so06/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 08-sequences
+    section: Toán của Bi
+    title: Sequences
+    pages: 28–30
+    url: /pi/tap6-so06/sequences/
+  - slug: 09-thach-thuc-toan-hoc-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P611–P620)
+    pages: 31–32
+    url: /pi/tap6-so06/thach-thuc-toan-hoc-de-ra-ky-nay/
+  - slug: 10-thach-thuc-toan-hoc-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P581–P590)
+    pages: 32–41
+    url: /pi/tap6-so06/thach-thuc-toan-hoc-giai-bai-ky-truoc/
+  - slug: 11-xung-quanh-cong-thuc-euler-cho-da-dien
+    section: Học cùng Pi
+    title: Xung quanh công thức Euler cho đa diện
+    pages: 42–47
+    url: /pi/tap6-so06/xung-quanh-cong-thuc-euler-cho-da-dien/
+  - slug: 12-mot-so-bai-toan-lien-quan-toi-diem-fermat-torricelli
+    section: Các kỳ thi Toán
+    title: Một số bài toán liên quan tới điểm Fermat - Torricelli
+    pages: 48–57
+    url: /pi/tap6-so06/mot-so-bai-toan-lien-quan-toi-diem-fermat-torricelli/
+  - slug: 13-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc toán Olympic
+    pages: 58–59
+    url: /pi/tap6-so06/goc-toan-olympic/
+  - slug: 14-sat-cuoc-nguoi-choi-co-nao-cung-can-phai-hoc
+    section: Góc Cờ
+    title: Sát cuộc - người chơi cờ nào cũng cần phải học
+    pages: 60–62
+    url: /pi/tap6-so06/sat-cuoc-nguoi-choi-co-nao-cung-can-phai-hoc/
+  - slug: 15-loi-giai-dap-an
+    section: Lời giải, đáp án
+    title: Lời giải, đáp án
+    pages: 27, 62
+    url: /pi/tap6-so06/loi-giai-dap-an/
+- slug: tap6-so07-08
+  volume: 6
+  issue: 7-8
+  year: 2022
+  label: Tập 6 · Số 7–8
+  title: Tạp chí Pi — Tập 6 · Số 7–8 (Tháng 7–8/2022)
+  pages: '66'
+  cover: /public/pi/tap6-so07-08/photos/cover.webp
+  url: /pi/tap6-so07-08/
+  articles:
+  - slug: 01-ve-cac-huy-chuong-fields-nam-2022-phan-1
+    section: Đường vào Toán học
+    title: Về các huy chương Fields năm 2022 (Phần 1)
+    pages: 2–5
+    url: /pi/tap6-so07-08/ve-cac-huy-chuong-fields-nam-2022-phan-1/
+  - slug: 02-vo-han-co-ton-tai-hay-khong
+    section: Quán Toán
+    title: Vô hạn có tồn tại hay không?
+    pages: 6–11
+    url: /pi/tap6-so07-08/vo-han-co-ton-tai-hay-khong/
+  - slug: 03-mot-so-cach-ghi-so-thoi-co-dai-phan-1
+    section: Toán của Bi
+    title: Một số cách ghi số thời cổ đại (Phần 1)
+    pages: 12–14
+    url: /pi/tap6-so07-08/mot-so-cach-ghi-so-thoi-co-dai-phan-1/
+  - slug: 04-bac-nong-dan-tot-bung
+    section: Toán của Bi
+    title: Bác nông dân tốt bụng
+    pages: 15, 11, 33
+    url: /pi/tap6-so07-08/bac-nong-dan-tot-bung/
+  - slug: 05-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 15–16
+    url: /pi/tap6-so07-08/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 06-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 4 năm 2022)
+    pages: 17–19
+    url: /pi/tap6-so07-08/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-magic-triangle
+    section: Toán của Bi
+    title: Magic Triangle
+    pages: 20–21
+    url: /pi/tap6-so07-08/magic-triangle/
+  - slug: 08-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 22–33
+    url: /pi/tap6-so07-08/thach-thuc-toan-hoc/
+  - slug: 09-dung-tiep-tuyen-de-giai-phuong-trinh-bat-phuong-trinh
+    section: Học cùng Pi
+    title: Dùng tiếp tuyến để giải phương trình, bất phương trình
+    pages: 34–37
+    url: /pi/tap6-so07-08/dung-tiep-tuyen-de-giai-phuong-trinh-bat-phuong-trinh/
+  - slug: 10-ve-ky-thi-olympic-toan-lan-thu-22-tai-phap
+    section: Các kỳ thi Toán
+    title: Về kỳ thi Olympic Toán lần thứ 22 tại Pháp
+    pages: 38–41
+    url: /pi/tap6-so07-08/ve-ky-thi-olympic-toan-lan-thu-22-tai-phap/
+  - slug: 11-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc Toán Olympic
+    pages: 42–43
+    url: /pi/tap6-so07-08/goc-toan-olympic/
+  - slug: 12-huy-chuong-fields-nen-tro-ve-voi-gia-tri-ban-dau
+    section: Lịch sử Toán học
+    title: Huy chương Fields nên trở về với giá trị ban đầu
+    pages: 44–50
+    url: /pi/tap6-so07-08/huy-chuong-fields-nen-tro-ve-voi-gia-tri-ban-dau/
+  - slug: 13-dai-hoi-toan-hoc-quoc-te-vi-mot-cong-dong-vi-mot-khoa-hoc
+    section: Đời sống Toán học
+    title: 'Đại hội Toán học quốc tế: Vì một cộng đồng, vì một khoa học'
+    pages: 51–53
+    url: /pi/tap6-so07-08/dai-hoi-toan-hoc-quoc-te-vi-mot-cong-dong-vi-mot-khoa-hoc/
+  - slug: 14-clair-patterson-thi-nghiem-do-tuoi-cua-trai-dat-va-van-de-o-nhiem-chi
+    section: Tìm hiểu khoa học
+    title: 'Clair Patterson: Thí nghiệm đo tuổi của Trái Đất và vấn đề ô nhiễm chì'
+    pages: 54–59
+    url: /pi/tap6-so07-08/clair-patterson-thi-nghiem-do-tuoi-cua-trai-dat-va-van-de-o-nhiem-chi/
+  - slug: 15-xe-chong-ma-phan-2
+    section: Góc Cờ
+    title: Xe chống mã (Phần 2)
+    pages: 60–62
+    url: /pi/tap6-so07-08/xe-chong-ma-phan-2/
+- slug: tap6-so09
+  volume: 6
+  issue: '9'
+  year: 2022
+  label: Tập 6 · Số 9
+  title: Tạp chí Pi — Tập 6 · Số 9 (Tháng 9/2022)
+  pages: '66'
+  cover: /public/pi/tap6-so09/photos/cover.webp
+  url: /pi/tap6-so09/
+  articles:
+  - slug: 01-hoc-may-tro-thanh-cong-su-toan-hoc
+    section: Đường vào Toán học
+    title: Học máy trở thành cộng sự Toán học
+    pages: 2–7
+    url: /pi/tap6-so09/hoc-may-tro-thanh-cong-su-toan-hoc/
+  - slug: 02-ve-cac-huy-chuong-fields-nam-2022-phan-ii
+    section: Đường vào Toán học
+    title: Về các huy chương Fields năm 2022 (Phần II)
+    pages: 7–9
+    url: /pi/tap6-so09/ve-cac-huy-chuong-fields-nam-2022-phan-ii/
+  - slug: 03-dem-duoc-va-khong-dem-duoc
+    section: Quán toán
+    title: Đếm được và không đếm được
+    pages: 10–11
+    url: /pi/tap6-so09/dem-duoc-va-khong-dem-duoc/
+  - slug: 04-mot-so-cach-ghi-so-thoi-co-dai-phan-ii
+    section: Toán của Bi
+    title: Một số cách ghi số thời cổ đại (Phần II)
+    pages: 12–15
+    url: /pi/tap6-so09/mot-so-cach-ghi-so-thoi-co-dai-phan-ii/
+  - slug: 05-quay-ray-tham-tu
+    section: Toán của Bi
+    title: Quấy rầy thám tử
+    pages: '16'
+    url: /pi/tap6-so09/quay-ray-tham-tu/
+  - slug: 06-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 16–17
+    url: /pi/tap6-so09/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 5 năm 2022)
+    pages: 18–19
+    url: /pi/tap6-so09/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 08-rule-of-sum
+    section: Maths & English
+    title: Rule of Sum
+    pages: 20–21
+    url: /pi/tap6-so09/rule-of-sum/
+  - slug: 09-thach-thuc-toan-hoc-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Thách thức Toán học — Đề ra kỳ này (P631–P640)
+    pages: 22–23
+    url: /pi/tap6-so09/thach-thuc-toan-hoc-de-ra-ky-nay/
+  - slug: 10-thach-thuc-toan-hoc-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học — Giải bài kỳ trước (P601–P610)
+    pages: 24–36
+    url: /pi/tap6-so09/thach-thuc-toan-hoc-giai-bai-ky-truoc/
+  - slug: 11-mot-goc-nhin-ve-ky-thi-toan-quoc-te-imo-nam-2022
+    section: Các kỳ thi Toán
+    title: Một góc nhìn về kỳ thi Toán quốc tế IMO năm 2022
+    pages: 37–41
+    url: /pi/tap6-so09/mot-goc-nhin-ve-ky-thi-toan-quoc-te-imo-nam-2022/
+  - slug: 12-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc toán Olympic
+    pages: 42–43
+    url: /pi/tap6-so09/goc-toan-olympic/
+  - slug: 13-cac-bai-toan-va-cac-nha-toan-hoc-hy-lap-phan-i
+    section: Lịch sử Toán học
+    title: 'Các bài toán và các nhà toán học Hy Lạp từ Pythagoras tới Euclid (Phần I: Ba bài toán kinh điển của toán học Hy Lạp)'
+    pages: 44–51
+    url: /pi/tap6-so09/cac-bai-toan-va-cac-nha-toan-hoc-hy-lap-phan-i/
+  - slug: 14-mendel-va-su-ra-doi-cua-di-truyen-hoc
+    section: Tìm hiểu khoa học
+    title: Mendel và sự ra đời của di truyền học
+    pages: 52–59
+    url: /pi/tap6-so09/mendel-va-su-ra-doi-cua-di-truyen-hoc/
+  - slug: 15-nhung-nguyen-tac-co-ban-trong-tan-cuoc
+    section: Góc cờ
+    title: Những nguyên tắc cơ bản trong tàn cuộc
+    pages: 60–62
+    url: /pi/tap6-so09/nhung-nguyen-tac-co-ban-trong-tan-cuoc/
+  - slug: 16-loi-giai-dap-an
+    section: Thách thức Toán học
+    title: Lời giải, đáp án
+    pages: '36'
+    url: /pi/tap6-so09/loi-giai-dap-an/

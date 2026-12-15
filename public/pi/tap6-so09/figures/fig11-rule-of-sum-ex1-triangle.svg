@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+<rect width="360" height="220" fill="#fff"/>
+<defs><marker id="pk3" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><polygon points="0,0 7,3.5 0,7" fill="#db2777"/></marker></defs>
+<polygon points="140.0,25.0 117.5,64.0 162.5,64.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="117.5,64.0 95.0,102.9 140.0,102.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="162.5,64.0 140.0,102.9 185.0,102.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="95.0,102.9 72.5,141.9 117.5,141.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="140.0,102.9 117.5,141.9 162.5,141.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="185.0,102.9 162.5,141.9 207.5,141.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="72.5,141.9 50.0,180.9 95.0,180.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="117.5,141.9 95.0,180.9 140.0,180.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="162.5,141.9 140.0,180.9 185.0,180.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="207.5,141.9 185.0,180.9 230.0,180.9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<text x="32.0" y="185.9" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">A</text>
+<text x="240.0" y="185.9" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">B</text>
+<line x1="270" y1="65" x2="315" y2="65" stroke="#db2777" stroke-width="1.8" marker-end="url(#pk3)"/>
+<line x1="270" y1="65" x2="292" y2="27" stroke="#db2777" stroke-width="1.8" marker-end="url(#pk3)"/>
+<line x1="270" y1="65" x2="292" y2="103" stroke="#db2777" stroke-width="1.8" marker-end="url(#pk3)"/>
+</svg>

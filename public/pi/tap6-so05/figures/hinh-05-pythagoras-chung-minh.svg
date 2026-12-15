@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="100%" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="680" height="320" fill="#ffffff"/>
+  <text x="340" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Chứng minh định lý Pythagoras bằng hình học</text>
+  <g transform="translate(60, 55)">
+    <rect x="0" y="0" width="220" height="220" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+    <polygon points="70,0 220,70 150,220 0,150" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="110" y="115" text-anchor="middle" font-size="18" font-weight="700" fill="#1e40af">c²</text>
+    <text x="35" y="-6" text-anchor="middle" font-size="12" fill="#334155">a</text>
+    <text x="145" y="-6" text-anchor="middle" font-size="12" fill="#334155">b</text>
+    <text x="-12" y="75" font-size="12" fill="#334155">b</text>
+    <text x="-12" y="185" font-size="12" fill="#334155">a</text>
+    <text x="110" y="242" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Hình 1: (a + b)² = c² + 2ab</text>
+  </g>
+  <g transform="translate(400, 55)">
+    <rect x="0" y="0" width="220" height="220" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+    <rect x="0" y="0" width="70" height="70" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+    <rect x="70" y="70" width="150" height="150" fill="#bbf7d0" stroke="#059669" stroke-width="2"/>
+    <line x1="70" y1="0" x2="220" y2="70" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <line x1="0" y1="70" x2="70" y2="220" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="35" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="#b45309">a²</text>
+    <text x="145" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#047857">b²</text>
+    <text x="110" y="242" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Hình 2: (a + b)² = a² + b² + 2ab</text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="100%" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="720" height="340" fill="#ffffff"/>
+  <text x="360" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Hình minh họa Thách thức P605 và P609</text>
+  <g transform="translate(20, 42)">
+    <rect x="0" y="0" width="330" height="280" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="165" y="22" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Bài P605</text>
+    <polygon points="165,55 65,245 265,245" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <line x1="165" y1="55" x2="165" y2="245" stroke="#475569" stroke-width="1.5"/>
+    <line x1="65" y1="245" x2="165" y2="150" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="165" y1="245" x2="243.3" y2="203.8" stroke="#059669" stroke-width="1.5"/>
+    <line x1="165" y1="245" x2="117.6" y2="195.1" stroke="#059669" stroke-width="1.5"/>
+    <line x1="117.6" y1="195.1" x2="265" y2="245" stroke="#ef4444" stroke-width="1.5"/>
+    <circle cx="165" cy="55" r="3.5" fill="#1e293b"/>
+    <circle cx="65" cy="245" r="3.5" fill="#1e293b"/>
+    <circle cx="265" cy="245" r="3.5" fill="#1e293b"/>
+    <circle cx="165" cy="245" r="3.5" fill="#475569"/>
+    <circle cx="165" cy="150" r="3.5" fill="#2563eb"/>
+    <circle cx="243.3" cy="203.8" r="3.5" fill="#059669"/>
+    <circle cx="117.6" cy="195.1" r="3.5" fill="#059669"/>
+    <text x="165" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">A</text>
+    <text x="52" y="255" font-size="12" font-weight="700" fill="#1e293b">B</text>
+    <text x="272" y="255" font-size="12" font-weight="700" fill="#1e293b">C</text>
+    <text x="165" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">D</text>
+    <text x="174" y="148" font-size="12" font-weight="700" fill="#2563eb">E</text>
+    <text x="252" y="203" font-size="12" font-weight="700" fill="#059669">F</text>
+    <text x="102" y="191" font-size="12" font-weight="700" fill="#059669">G</text>
+  </g>
+  <g transform="translate(370, 42)">
+    <rect x="0" y="0" width="330" height="280" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="165" y="22" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Bài P609</text>
+    <polygon points="140,60 55,235 275,235" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <line x1="140" y1="60" x2="140" y2="235" stroke="#475569" stroke-width="1.5"/>
+    <line x1="140" y1="60" x2="108" y2="235" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="140" y1="60" x2="195" y2="235" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="140" y1="155" x2="108" y2="235" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <line x1="140" y1="155" x2="195" y2="235" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <circle cx="155" cy="175" r="60" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <circle cx="140" cy="60" r="3.5" fill="#1e293b"/>
+    <circle cx="55" cy="235" r="3.5" fill="#1e293b"/>
+    <circle cx="275" cy="235" r="3.5" fill="#1e293b"/>
+    <circle cx="140" cy="235" r="3.5" fill="#475569"/>
+    <circle cx="108" cy="235" r="3.5" fill="#2563eb"/>
+    <circle cx="195" cy="235" r="3.5" fill="#2563eb"/>
+    <circle cx="140" cy="155" r="3.5" fill="#059669"/>
+    <text x="140" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">A</text>
+    <text x="42" y="245" font-size="12" font-weight="700" fill="#1e293b">B</text>
+    <text x="281" y="245" font-size="12" font-weight="700" fill="#1e293b">C</text>
+    <text x="140" y="252" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">D</text>
+    <text x="108" y="252" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">E</text>
+    <text x="195" y="252" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">F</text>
+    <text x="148" y="153" font-size="12" font-weight="700" fill="#059669">K</text>
+    <text x="222" y="140" font-size="11" fill="#ef4444">Đường tròn Euler</text>
+  </g>
+</svg>

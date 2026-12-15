@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260">
+<rect width="280" height="260" fill="#fff"/>
+<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#1e293b"/></marker></defs>
+<g transform="translate(140.0,48.0) rotate(0.0)">
+<rect x="-22" y="-12" width="44" height="24" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="0" y="5" font-family="serif" font-size="14" text-anchor="middle" transform="rotate(-0.0)" fill="#1e293b">20</text>
+</g>
+<g transform="translate(204.1,78.9) rotate(51.4)">
+<rect x="-22" y="-12" width="44" height="24" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="0" y="5" font-family="serif" font-size="14" text-anchor="middle" transform="rotate(-51.4)" fill="#1e293b">10</text>
+</g>
+<g transform="translate(219.9,148.2) rotate(102.9)">
+<rect x="-22" y="-12" width="44" height="24" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="0" y="5" font-family="serif" font-size="14" text-anchor="middle" transform="rotate(-102.9)" fill="#1e293b">18</text>
+</g>
+<g transform="translate(175.6,203.9) rotate(154.3)">
+<rect x="-22" y="-12" width="44" height="24" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="0" y="5" font-family="serif" font-size="14" text-anchor="middle" transform="rotate(-154.3)" fill="#1e293b">6</text>
+</g>
+<g transform="translate(104.4,203.9) rotate(205.7)">
+<rect x="-22" y="-12" width="44" height="24" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="0" y="5" font-family="serif" font-size="14" text-anchor="middle" transform="rotate(-205.7)" fill="#1e293b">17</text>
+</g>
+<g transform="translate(60.1,148.2) rotate(257.1)">
+<rect x="-22" y="-12" width="44" height="24" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="0" y="5" font-family="serif" font-size="14" text-anchor="middle" transform="rotate(-257.1)" fill="#1e293b">5</text>
+</g>
+<g transform="translate(75.9,78.9) rotate(308.6)">
+<rect x="-22" y="-12" width="44" height="24" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="0" y="5" font-family="serif" font-size="14" text-anchor="middle" transform="rotate(-308.6)" fill="#1e293b">15</text>
+</g>
+<path d="M163.6,24.6 A108,108 0 0,1 207.7,45.9" fill="none" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+<text x="192.9" y="24.1" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">3</text>
+<path d="M116.4,24.6 A108,108 0 0,0 72.3,45.9" fill="none" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+<text x="87.1" y="24.1" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">4</text>
+<path d="M42.9,82.7 A108,108 0 0,0 32.0,130.5" fill="none" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+<text x="21.1" y="106.9" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">6</text>
+<path d="M73.0,214.7 A108,108 0 0,1 42.5,176.4" fill="none" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+<text x="44.6" y="210.1" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">2</text>
+<path d="M115.5,235.2 A108,108 0 0,0 164.5,235.2" fill="none" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+<text x="140.0" y="256.0" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">2</text>
+<path d="M237.5,176.4 A108,108 0 0,1 207.0,214.7" fill="none" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+<text x="235.4" y="210.1" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">5</text>
+</svg>

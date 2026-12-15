@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 130" width="365" height="130">
+  <style>text { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #111; } .lbl { font-style: italic; font-weight: bold; }</style>
+  <line x1="25" y1="38" x2="95" y2="38" stroke="#111" stroke-width="1.4"/>
+  <line x1="25" y1="38" x2="95" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="25" y1="38" x2="25" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="95" y1="38" x2="95" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="95" y1="38" x2="25" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="95" y1="108" x2="25" y2="108" stroke="#111" stroke-width="1.4"/>
+  <circle cx="25" cy="38" r="4" fill="#1e3a8a"/>
+  <circle cx="95" cy="38" r="4" fill="#1e3a8a"/>
+  <circle cx="95" cy="108" r="4" fill="#1e3a8a"/>
+  <circle cx="25" cy="108" r="4" fill="#1e3a8a"/>
+  <line x1="135" y1="38" x2="205" y2="38" stroke="#111" stroke-width="1.4"/>
+  <line x1="205" y1="38" x2="205" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="205" y1="108" x2="135" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="135" y1="108" x2="135" y2="38" stroke="#111" stroke-width="1.4"/>
+  <line x1="205" y1="38" x2="135" y2="108" stroke="#111" stroke-width="1.4"/>
+  <path d="M 135,38 C 145,5 235,5 205,108" fill="none" stroke="#111" stroke-width="1.4"/>
+  <circle cx="135" cy="38" r="4" fill="#1e3a8a"/>
+  <circle cx="205" cy="38" r="4" fill="#1e3a8a"/>
+  <circle cx="205" cy="108" r="4" fill="#1e3a8a"/>
+  <circle cx="135" cy="108" r="4" fill="#1e3a8a"/>
+  <line x1="295" y1="28" x2="252" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="295" y1="28" x2="338" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="295" y1="28" x2="295" y2="78" stroke="#111" stroke-width="1.4"/>
+  <line x1="252" y1="108" x2="338" y2="108" stroke="#111" stroke-width="1.4"/>
+  <line x1="252" y1="108" x2="295" y2="78" stroke="#111" stroke-width="1.4"/>
+  <line x1="338" y1="108" x2="295" y2="78" stroke="#111" stroke-width="1.4"/>
+  <circle cx="295" cy="28" r="4" fill="#1e3a8a"/>
+  <circle cx="252" cy="108" r="4" fill="#1e3a8a"/>
+  <circle cx="338" cy="108" r="4" fill="#1e3a8a"/>
+  <circle cx="295" cy="78" r="4" fill="#1e3a8a"/>
+</svg>
