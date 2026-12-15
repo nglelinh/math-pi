@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" width="160" height="150">
+  <rect width="160" height="150" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <!-- Loop A-B at top, C separate -->
+    <path d="M 45,115 C 40,75 45,40 60,25 C 75,40 80,75 75,115"/>
+    <path d="M 105,25 C 110,60 110,90 105,115"/>
+    <circle cx="60" cy="25" r="4.5" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">
+    <text x="45" y="135">A</text>
+    <text x="75" y="135">B</text>
+    <text x="105" y="135">C</text>
+  </g>
+</svg>

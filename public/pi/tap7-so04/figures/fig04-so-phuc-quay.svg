@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+  <rect width="340" height="150" fill="#fef9c3"/>
+  <defs><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#1f2937"/></marker></defs>
+  <!-- Left: (a1, a2) -->
+  <line x1="25" y1="120" x2="145" y2="120" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ac)"/>
+  <line x1="35" y1="132" x2="35" y2="18" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ac)"/>
+  <line x1="35" y1="120" x2="115" y2="45" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#ac)"/>
+  <line x1="115" y1="45" x2="115" y2="120" stroke="#4b5563" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="35" y1="45" x2="115" y2="45" stroke="#4b5563" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="60" cy="120" r="2.2" fill="#dc2626"/>
+  <circle cx="35" cy="95" r="2.2" fill="#dc2626"/>
+  <text x="60" y="135" text-anchor="middle" font-family="serif" font-size="10">(1, 0)</text>
+  <text x="19" y="98" text-anchor="middle" font-family="serif" font-size="10">(0, 1)</text>
+  <text x="115" y="36" text-anchor="middle" font-family="serif" font-size="10" font-style="italic">(a₁, a₂)</text>
+  <text x="82" y="88" font-family="serif" font-size="10" fill="#1e3a8a" transform="rotate(-43 82,88)">a₁ + a₂i</text>
+
+  <!-- Right: rotation by pi/2 -->
+  <line x1="185" y1="120" x2="320" y2="120" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ac)"/>
+  <line x1="245" y1="132" x2="245" y2="18" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ac)"/>
+  <line x1="245" y1="120" x2="305" y2="68" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#ac)"/>
+  <line x1="245" y1="120" x2="193" y2="60" stroke="#dc2626" stroke-width="1.5" marker-end="url(#ac)"/>
+  <path d="M 268 100 A 30 30 0 0 0 225 97" fill="none" stroke="#1f2937" stroke-width="1" marker-end="url(#ac)"/>
+  <text x="308" y="60" text-anchor="middle" font-family="serif" font-size="10" font-style="italic">(a₁, a₂)</text>
+  <text x="200" y="50" text-anchor="middle" font-family="serif" font-size="10" font-style="italic">(−a₂, a₁)</text>
+  <text x="245" y="135" text-anchor="middle" font-family="serif" font-size="10">(1, 0)</text>
+</svg>

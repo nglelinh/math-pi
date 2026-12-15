@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <rect width="420" height="260" fill="#ffffff"/>
+  <polygon points="20,235 90,115 400,115 330,235" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="195" cy="130" r="88" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <ellipse cx="195" cy="130" rx="88" ry="22" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <circle cx="195" cy="42" r="4" fill="#0f172a"/>
+  <text x="192" y="32" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">N</text>
+  <line x1="195" y1="42" x2="105" y2="210" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="143" cy="139" r="3.5" fill="#dc2626"/>
+  <text x="128" y="137" font-family="serif" font-style="italic" font-size="14" fill="#dc2626">A</text>
+  <circle cx="105" cy="210" r="3.5" fill="#2563eb"/>
+  <text x="86" y="216" font-family="serif" font-style="italic" font-size="14" fill="#2563eb">A'</text>
+  <line x1="195" y1="42" x2="345" y2="178" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="254" cy="96" r="3.5" fill="#dc2626"/>
+  <text x="258" y="92" font-family="serif" font-style="italic" font-size="14" fill="#dc2626">B</text>
+  <circle cx="345" cy="178" r="3.5" fill="#2563eb"/>
+  <text x="352" y="182" font-family="serif" font-style="italic" font-size="14" fill="#2563eb">B'</text>
+</svg>

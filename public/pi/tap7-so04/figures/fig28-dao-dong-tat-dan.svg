@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#ffffff"/>
+  <!-- Axes -->
+  <g stroke="#0f172a" stroke-width="1.3" fill="none">
+    <line x1="32" y1="185" x2="32" y2="18"/>
+    <polyline points="28,25 32,18 36,25"/>
+    <line x1="25" y1="110" x2="285" y2="110"/>
+    <polyline points="278,106 285,110 278,114"/>
+  </g>
+  <!-- Exponential envelopes +Ce^{-at} and -Ce^{-at} -->
+  <path d="M 32,32 Q 110,82 268,102" stroke="#1e293b" stroke-width="1.3" stroke-dasharray="5 4" fill="none"/>
+  <path d="M 32,188 Q 110,138 268,118" stroke="#1e293b" stroke-width="1.3" stroke-dasharray="5 4" fill="none"/>
+  <!-- Damped oscillation curve -->
+  <path d="M 32,32 C 45,32 58,176 74,176 C 90,176 102,68 118,68 C 134,68 146,144 162,144 C 178,144 190,88 206,88 C 222,88 234,124 250,124 C 260,124 265,107 272,107" stroke="#1d4ed8" stroke-width="1.8" fill="none"/>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#0f172a">
+    <text x="18" y="24">y</text>
+    <text x="278" y="128">t</text>
+    <text x="115" y="54">Ce<tspan dy="-4" font-size="10">-at</tspan></text>
+    <text x="128" y="168">-Ce<tspan dy="-4" font-size="10">-at</tspan></text>
+  </g>
+</svg>

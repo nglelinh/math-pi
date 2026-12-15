@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <rect width="360" height="300" fill="#ffffff"/>
+  <!-- Top plot: F vs l -->
+  <line x1="65" y1="115" x2="290" y2="115" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="65" y1="115" x2="65" y2="18" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="48" y="65" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">F</text>
+  <text x="175" y="132" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">l</text>
+  <text x="60" y="130" font-family="serif" font-style="italic" font-size="11" fill="#0f172a">z = 0</text>
+  <text x="108" y="130" font-family="serif" font-style="italic" font-size="11" fill="#0f172a">z &gt; 0</text>
+  <line x1="65" y1="115" x2="275" y2="22" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <path d="M 122,115 C 125,85 130,82 145,76 L 275,22" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="122" y1="115" x2="275" y2="48" stroke="#dc2626" stroke-width="1.8"/>
+  <!-- Bottom diagram: LaCoste gravimeter -->
+  <line x1="65" y1="150" x2="65" y2="265" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="50" y1="265" x2="100" y2="265" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Pivot at (65, 255) -->
+  <circle cx="65" cy="255" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Beam from (65, 255) to mass m at (270, 175) -->
+  <line x1="65" y1="255" x2="270" y2="175" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="270" cy="175" r="14" fill="#94a3b8" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="290" y="180" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">m</text>
+  <!-- Spring from (65, 165) to (185, 208) -->
+  <circle cx="65" cy="165" r="3.5" fill="#0f172a"/>
+  <polyline points="65,165 82,171 89,162 97,181 107,168 115,187 125,174 133,193 143,180 151,199 161,186 169,205 185,208" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- Labels a, S, r, L, phi -->
+  <text x="50" y="212" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">a</text>
+  <text x="135" y="162" font-family="serif" font-style="italic" font-size="14" fill="#dc2626">S</text>
+  <text x="132" y="242" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">r</text>
+  <text x="220" y="220" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">L</text>
+  <path d="M 65,225 A 30,30 0 0,1 93,244" fill="none" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="82" y="232" font-family="serif" font-style="italic" font-size="14" fill="#2563eb">φ</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <rect width="280" height="180" fill="#ffffff"/>
+  <defs><marker id="a12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#1f2937"/></marker></defs>
+  <circle cx="140" cy="90" r="72" fill="#e0f2fe" stroke="#1f2937" stroke-width="1.4"/>
+  <ellipse cx="140" cy="90" rx="72" ry="22" fill="none" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <circle cx="88" cy="112" r="4" fill="#1d4ed8"/>
+  <circle cx="195" cy="72" r="4" fill="#dc2626"/>
+  <path d="M 88 112 Q 125 58 195 72" fill="none" stroke="#1f2937" stroke-width="1.4" marker-end="url(#a12)"/>
+  <path d="M 88 112 Q 150 135 195 72" fill="none" stroke="#dc2626" stroke-width="1.4" marker-end="url(#a12)"/>
+  <path d="M 136 88 L 152 102" fill="none" stroke="#059669" stroke-width="1.3" marker-end="url(#a12)"/>
+</svg>
