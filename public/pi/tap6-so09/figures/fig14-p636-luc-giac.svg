@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260">
+<rect width="280" height="260" fill="#fff"/>
+<circle cx="140" cy="130" r="95" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="115,38 52,188 228,188" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="140" cy="130" r="3" fill="#1e293b"/>
+<text x="143" y="126" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O</text>
+<text x="110" y="30" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">A</text>
+<text x="36" y="196" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">B</text>
+<text x="234" y="196" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">C</text>
+<polygon points="105,188 170,188 195,144 146,79 84,113 71,143" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<line x1="140" y1="130" x2="105" y2="188" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="140" y1="130" x2="170" y2="188" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="140" y1="130" x2="195" y2="144" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="140" y1="130" x2="146" y2="79" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="140" y1="130" x2="84" y2="113" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="140" y1="130" x2="71" y2="143" stroke="#1e293b" stroke-width="1.1"/>
+<text x="101" y="203" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">M</text>
+<text x="166" y="203" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">N</text>
+<text x="202" y="146" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">P</text>
+<text x="150" y="75" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">Q</text>
+<text x="70" y="110" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">R</text>
+<text x="56" y="145" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">S</text>
+</svg>

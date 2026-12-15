@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230">
+  <rect width="280" height="230" fill="#ffffff"/>
+<polygon points="140,115 221.3,148.7 197.5,172.5" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 197.5,172.5 173.7,196.3" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 173.7,196.3 140.0,196.3" fill="#cbd5e1" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 140.0,196.3 106.3,196.3" fill="#ffffff" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 106.3,196.3 82.5,172.5" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 82.5,172.5 58.7,148.7" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 58.7,148.7 58.7,115.0" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 58.7,115.0 58.7,81.3" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 58.7,81.3 82.5,57.5" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 82.5,57.5 106.3,33.7" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 106.3,33.7 140.0,33.7" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 140.0,33.7 173.7,33.7" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 173.7,33.7 197.5,57.5" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 197.5,57.5 221.3,81.3" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 221.3,81.3 221.3,115.0" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="140,115 221.3,115.0 221.3,148.7" fill="none" stroke="#333" stroke-width="1"/>
+<polygon points="221.3,148.7 173.7,196.3 106.3,196.3 58.7,148.7 58.7,81.3 106.3,33.7 173.7,33.7 221.3,81.3" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="207.4" y="186.4" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">C</text>
+<text x="140.0" y="214.3" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">B</text>
+<text x="72.6" y="186.4" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">A</text>
+<text x="44.7" y="119.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">D</text>
+<text x="72.6" y="51.6" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">C</text>
+<text x="140.0" y="23.7" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">B</text>
+<text x="207.4" y="51.6" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">A</text>
+<text x="235.3" y="119.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#1e40af">D</text>
+<text x="148" y="182" font-family="serif" font-size="12" font-style="italic" fill="#111">T</text>
+<text x="148" y="52" font-family="serif" font-size="12" font-style="italic" fill="#111">T'</text>
+</svg>

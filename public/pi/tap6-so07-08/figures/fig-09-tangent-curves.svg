@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190">
+  <rect width="260" height="190" fill="#fff"/>
+  <line x1="30" y1="155" x2="245" y2="155" stroke="#111" stroke-width="1.5"/>
+  <line x1="40" y1="168" x2="40" y2="15" stroke="#111" stroke-width="1.5"/>
+  <polygon points="247,155 240,152 240,158" fill="#111"/>
+  <polygon points="40,13 37,20 43,20" fill="#111"/>
+  <path d="M 55 45 Q 130 135 205 35" fill="none" stroke="#111" stroke-width="1.6"/>
+  <path d="M 50 145 Q 130 45 215 95" fill="none" stroke="#111" stroke-width="1.6"/>
+  <line x1="45" y1="120" x2="215" y2="55" stroke="#234d8c" stroke-width="1.4"/>
+  <circle cx="130" cy="88" r="3" fill="#b22222"/>
+  <g stroke="#555" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="130" y1="88" x2="130" y2="155"/>
+    <line x1="40" y1="88" x2="130" y2="88"/>
+  </g>
+  <g font-family="serif" font-size="12" font-style="italic" fill="#111">
+    <text x="28" y="168">O</text><text x="240" y="170">x</text><text x="25" y="22">y</text>
+    <text x="125" y="170">x₀</text><text x="20" y="92">y₀</text>
+    <text x="125" y="78">M₀</text>
+    <text x="180" y="34">y = g(x)</text><text x="195" y="108">y = f(x)</text>
+  </g>
+</svg>

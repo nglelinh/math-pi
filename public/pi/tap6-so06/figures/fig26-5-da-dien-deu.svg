@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 180" width="350" height="180">
+  <style>text { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #111; } .lbl { font-style: italic; font-weight: bold; }</style>
+
+  <!-- Tetrahedron -->
+  <polygon points="22,22 92,18 62,78" fill="#15803d" stroke="#111" stroke-width="1.2"/>
+  <polygon points="92,18 112,48 62,78" fill="#b45309" stroke="#111" stroke-width="1.2"/>
+  <!-- Cube -->
+  <polygon points="145,25 188,12 218,30 175,43" fill="#d97706" stroke="#111" stroke-width="1.2"/>
+  <polygon points="145,25 175,43 166,78 136,60" fill="#4d7c0f" stroke="#111" stroke-width="1.2"/>
+  <polygon points="175,43 218,30 209,65 166,78" fill="#65a30d" stroke="#111" stroke-width="1.2"/>
+  <!-- Octahedron -->
+  <polygon points="285,10 245,48 285,58" fill="#65a30d" stroke="#111" stroke-width="1.2"/>
+  <polygon points="285,10 285,58 325,48" fill="#ea580c" stroke="#111" stroke-width="1.2"/>
+  <polygon points="245,48 285,58 285,88" fill="#4d7c0f" stroke="#111" stroke-width="1.2"/>
+  <polygon points="285,58 325,48 285,88" fill="#c2410c" stroke="#111" stroke-width="1.2"/>
+  <!-- Dodecahedron -->
+  <polygon points="105,98 135,108 148,136 125,162 85,162 62,136 75,108" fill="#15803d" stroke="#111" stroke-width="1.2"/>
+  <polygon points="105,98 128,118 118,144 92,144 82,118" fill="#65a30d" stroke="#111" stroke-width="1.1"/>
+  <polygon points="105,98 135,108 128,118" fill="#f59e0b" stroke="#111" stroke-width="1.1"/>
+  <polygon points="128,118 135,108 148,136 118,144" fill="#d97706" stroke="#111" stroke-width="1.1"/>
+  <!-- Icosahedron -->
+  <polygon points="225,98 262,115 262,150 225,168 188,150 188,115" fill="#166534" stroke="#111" stroke-width="1.2"/>
+  <polygon points="225,115 248,148 202,148" fill="#65a30d" stroke="#111" stroke-width="1.1"/>
+  <line x1="225" y1="98" x2="225" y2="115" stroke="#111" stroke-width="1"/>
+  <line x1="188" y1="115" x2="225" y2="115" stroke="#111" stroke-width="1"/>
+  <line x1="262" y1="115" x2="225" y2="115" stroke="#111" stroke-width="1"/>
+  <line x1="188" y1="150" x2="202" y2="148" stroke="#111" stroke-width="1"/>
+  <line x1="262" y1="150" x2="248" y2="148" stroke="#111" stroke-width="1"/>
+  <line x1="225" y1="168" x2="202" y2="148" stroke="#111" stroke-width="1"/>
+  <line x1="225" y1="168" x2="248" y2="148" stroke="#111" stroke-width="1"/>
+</svg>

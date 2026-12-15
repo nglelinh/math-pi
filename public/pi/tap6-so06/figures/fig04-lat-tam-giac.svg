@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 165" width="495" height="165">
+  <rect width="495" height="165" fill="#ffffff"/>
+<polygon points="18.0,30.0 52.0,30.0 35.0,59.4" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="52.0,30.0 69.0,59.4 35.0,59.4" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="52.0,30.0 86.0,30.0 69.0,59.4" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="86.0,30.0 103.0,59.4 69.0,59.4" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="86.0,30.0 120.0,30.0 103.0,59.4" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="120.0,30.0 137.0,59.4 103.0,59.4" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="120.0,30.0 154.0,30.0 137.0,59.4" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="154.0,30.0 171.0,59.4 137.0,59.4" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="35.0,59.4 69.0,59.4 52.0,88.9" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="69.0,59.4 86.0,88.9 52.0,88.9" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="69.0,59.4 103.0,59.4 86.0,88.9" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="103.0,59.4 120.0,88.9 86.0,88.9" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="103.0,59.4 137.0,59.4 120.0,88.9" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="137.0,59.4 154.0,88.9 120.0,88.9" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="137.0,59.4 171.0,59.4 154.0,88.9" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="171.0,59.4 188.0,88.9 154.0,88.9" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="18.0,88.9 52.0,88.9 35.0,118.3" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="52.0,88.9 69.0,118.3 35.0,118.3" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="52.0,88.9 86.0,88.9 69.0,118.3" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="86.0,88.9 103.0,118.3 69.0,118.3" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="86.0,88.9 120.0,88.9 103.0,118.3" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="120.0,88.9 137.0,118.3 103.0,118.3" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="120.0,88.9 154.0,88.9 137.0,118.3" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="154.0,88.9 171.0,118.3 137.0,118.3" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<text x="95" y="140" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#222">Tam giác đều</text>
+<rect x="205" y="30" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="205" y1="30" x2="237" y2="62" stroke="#333" stroke-width="1"/>
+<rect x="237" y="30" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="269" y1="30" x2="237" y2="62" stroke="#333" stroke-width="1"/>
+<rect x="269" y="30" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="269" y1="30" x2="301" y2="62" stroke="#333" stroke-width="1"/>
+<rect x="301" y="30" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="333" y1="30" x2="301" y2="62" stroke="#333" stroke-width="1"/>
+<rect x="205" y="62" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="237" y1="62" x2="205" y2="94" stroke="#333" stroke-width="1"/>
+<rect x="237" y="62" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="237" y1="62" x2="269" y2="94" stroke="#333" stroke-width="1"/>
+<rect x="269" y="62" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="301" y1="62" x2="269" y2="94" stroke="#333" stroke-width="1"/>
+<rect x="301" y="62" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="301" y1="62" x2="333" y2="94" stroke="#333" stroke-width="1"/>
+<rect x="205" y="94" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="205" y1="94" x2="237" y2="126" stroke="#333" stroke-width="1"/>
+<rect x="237" y="94" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="269" y1="94" x2="237" y2="126" stroke="#333" stroke-width="1"/>
+<rect x="269" y="94" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="269" y1="94" x2="301" y2="126" stroke="#333" stroke-width="1"/>
+<rect x="301" y="94" width="32" height="32" fill="none" stroke="#333" stroke-width="1"/>
+<line x1="333" y1="94" x2="301" y2="126" stroke="#333" stroke-width="1"/>
+<text x="269" y="140" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#222">Tam giác 45–45–90</text>
+<polygon points="415,78 467.0,78.0 454.0,100.5" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 454.0,100.5 441.0,123.0" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 441.0,123.0 415.0,123.0" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 415.0,123.0 389.0,123.0" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 389.0,123.0 376.0,100.5" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 376.0,100.5 363.0,78.0" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 363.0,78.0 376.0,55.5" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 376.0,55.5 389.0,33.0" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 389.0,33.0 415.0,33.0" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 415.0,33.0 441.0,33.0" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 441.0,33.0 454.0,55.5" fill="#f8fafc" stroke="#333" stroke-width="1"/>
+<polygon points="415,78 454.0,55.5 467.0,78.0" fill="#e2e8f0" stroke="#333" stroke-width="1"/>
+<text x="415" y="148" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#222">Tam giác 30–60–90</text>
+</svg>

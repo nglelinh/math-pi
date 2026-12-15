@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 145">
+  <rect width="280" height="145" fill="#fff"/>
+  <line x1="40" y1="30" x2="40" y2="115" stroke="#111" stroke-width="1.6"/>
+  <line x1="40" y1="115" x2="250" y2="115" stroke="#111" stroke-width="1.6"/>
+  <line x1="40" y1="30" x2="250" y2="115" stroke="#111" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polyline points="40,105 50,105 50,115" fill="none" stroke="#111" stroke-width="1.2"/>
+  <text x="36" y="23" font-family="serif" font-size="14" font-style="italic">A</text>
+  <text x="36" y="132" font-family="serif" font-size="14" font-style="italic">N</text>
+  <text x="248" y="132" font-family="serif" font-size="14" font-style="italic">P</text>
+</svg>

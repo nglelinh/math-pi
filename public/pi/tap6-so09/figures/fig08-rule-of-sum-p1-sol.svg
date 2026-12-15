@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+<rect width="360" height="230" fill="#fff"/>
+<defs><marker id="pk2" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><polygon points="0,0 7,3.5 0,7" fill="#db2777"/></marker></defs>
+<rect x="50" y="35" width="160" height="160" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+<line x1="130" y1="35" x2="130" y2="195" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="50" y1="115" x2="210" y2="115" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="50" y1="35" x2="210" y2="195" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="130" y1="35" x2="210" y2="115" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="50" y1="115" x2="130" y2="195" stroke="#1e293b" stroke-width="1.5"/>
+<text x="32" y="38" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">A</text>
+<text x="218" y="198" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">B</text>
+<text x="50" y="25" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+<text x="130" y="25" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+<text x="210" y="25" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+<text x="36" y="120" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+<text x="140" y="106" font-family="sans-serif" font-size="14" fill="#1e293b">3</text>
+<text x="220" y="120" font-family="sans-serif" font-size="14" fill="#1e293b">5</text>
+<text x="36" y="200" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+<text x="130" y="215" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1e293b">5</text>
+<rect x="196" y="202" width="28" height="20" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="210" y="217" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">13</text>
+<line x1="270" y1="45" x2="315" y2="45" stroke="#db2777" stroke-width="1.8" marker-end="url(#pk2)"/>
+<line x1="270" y1="45" x2="270" y2="90" stroke="#db2777" stroke-width="1.8" marker-end="url(#pk2)"/>
+<line x1="270" y1="45" x2="305" y2="80" stroke="#db2777" stroke-width="1.8" marker-end="url(#pk2)"/>
+</svg>

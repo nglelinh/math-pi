@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<rect width="420" height="300" fill="#fefce8"/>
+<path d="M40,80 Q110,120 180,180 Q250,230 330,275" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M90,20 Q150,90 210,160 Q260,220 330,275" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<text x="72" y="128" font-family="sans-serif" font-size="12" fill="#1d4ed8" transform="rotate(28,72,128)">Euphrates</text>
+<text x="122" y="65" font-family="sans-serif" font-size="12" fill="#1d4ed8" transform="rotate(42,122,65)">Tigris</text>
+<circle cx="155" cy="160" r="4" fill="#b91c1c"/>
+<text x="105" y="164" font-family="sans-serif" font-size="12" font-weight="bold" fill="#7f1d1d">Babylon</text>
+<circle cx="245" cy="235" r="3.5" fill="#b91c1c"/>
+<text x="253" y="239" font-family="sans-serif" font-size="11" fill="#1e293b">Ur</text>
+<circle cx="218" cy="222" r="3.5" fill="#b91c1c"/>
+<text x="180" y="226" font-family="sans-serif" font-size="11" fill="#1e293b">Uruk</text>
+<circle cx="175" cy="182" r="3.5" fill="#b91c1c"/>
+<text x="183" y="186" font-family="sans-serif" font-size="11" fill="#1e293b">Nippur</text>
+<circle cx="110" cy="38" r="3.5" fill="#b91c1c"/>
+<text x="68" y="42" font-family="sans-serif" font-size="11" fill="#1e293b">Aszur</text>
+<text x="305" y="150" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f" transform="rotate(75,305,150)">Elam</text>
+</svg>
