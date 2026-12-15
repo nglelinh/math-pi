@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="100%" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="720" height="300" fill="#ffffff"/>
+  <text x="360" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Đẳng thức cơ bản trong nhóm bện: aba = bab</text>
+
+  <!-- Left: aba -->
+  <g transform="translate(50, 50)">
+    <rect x="0" y="0" width="260" height="220" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="130" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">Dải bện aba</text>
+    <!-- 3 strands from left (x=30) to right (x=230), y=75, 125, 175 -->
+    <!-- Strand 1: starts top(75) -> goes to bottom(175) -->
+    <!-- a: top crosses over mid; b: mid crosses over bot; a: top crosses over mid -->
+    <path d="M 30 75 C 60 75, 70 125, 100 125 C 130 125, 140 175, 170 175 L 230 175" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 30 125 C 60 125, 70 75, 100 75 L 160 75 C 190 75, 200 125, 230 125" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 30 175 L 100 175 C 130 175, 140 125, 170 125 C 195 125, 205 75, 230 75" fill="none" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#1e293b">
+      <circle cx="30" cy="75" r="4"/><circle cx="30" cy="125" r="4"/><circle cx="30" cy="175" r="4"/>
+      <circle cx="230" cy="75" r="4"/><circle cx="230" cy="125" r="4"/><circle cx="230" cy="175" r="4"/>
+    </g>
+    <text x="65" y="205" text-anchor="middle" font-size="12" fill="#475569">a</text>
+    <text x="135" y="205" text-anchor="middle" font-size="12" fill="#475569">b</text>
+    <text x="200" y="205" text-anchor="middle" font-size="12" fill="#475569">a</text>
+  </g>
+
+  <text x="360" y="165" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">=</text>
+
+  <!-- Right: bab -->
+  <g transform="translate(410, 50)">
+    <rect x="0" y="0" width="260" height="220" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="130" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">Dải bện bab</text>
+    <path d="M 30 75 L 95 75 C 125 75, 135 125, 165 125 C 195 125, 205 175, 230 175" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 30 125 C 55 125, 65 175, 95 175 L 165 175 C 195 175, 205 125, 230 125" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 30 175 C 55 175, 65 125, 95 125 C 125 125, 135 75, 165 75 L 230 75" fill="none" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#1e293b">
+      <circle cx="30" cy="75" r="4"/><circle cx="30" cy="125" r="4"/><circle cx="30" cy="175" r="4"/>
+      <circle cx="230" cy="75" r="4"/><circle cx="230" cy="125" r="4"/><circle cx="230" cy="175" r="4"/>
+    </g>
+    <text x="65" y="205" text-anchor="middle" font-size="12" fill="#475569">b</text>
+    <text x="135" y="205" text-anchor="middle" font-size="12" fill="#475569">a</text>
+    <text x="200" y="205" text-anchor="middle" font-size="12" fill="#475569">b</text>
+  </g>
+</svg>

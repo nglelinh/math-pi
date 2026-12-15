@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#ffffff"/>
+
+  <circle cx="115" cy="115" r="55" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="25" y1="115" x2="225" y2="115" stroke="#64748b" stroke-width="1.0"/>
+  <line x1="145" y1="20" x2="145" y2="205" stroke="#64748b" stroke-width="1.0"/>
+  <!-- Hyperbola branches -->
+  <path d="M 148,25 C 148,95 160,112 225,113" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <path d="M 45,117 C 110,118 142,135 142,200" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <!-- Parabolas -->
+  <path d="M 70,35 Q 240,115 70,195" fill="none" stroke="#991b1b" stroke-width="1.2"/>
+  <path d="M 60,70 Q 145,230 215,70" fill="none" stroke="#991b1b" stroke-width="1.2"/>
+  <circle cx="115" cy="115" r="2.2" fill="#1e293b"/>
+  <circle cx="145" cy="115" r="2.2" fill="#1e293b"/>
+  <text x="106" y="108" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">O</text>
+  <text x="150" y="108" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">C</text>
+  <text x="148" y="64" font-family="serif" font-size="11" fill="#1e293b">P₁</text>
+  <text x="48" y="110" font-family="serif" font-size="11" fill="#1e293b">P₂</text>
+  <text x="148" y="176" font-family="serif" font-size="11" fill="#1e293b">P₃</text>
+  <text x="174" y="128" font-family="serif" font-size="11" fill="#1e293b">P₄</text>
+  <text x="200" y="72" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">A</text>
+  <text x="240" y="175" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">B</text>
+
+</svg>

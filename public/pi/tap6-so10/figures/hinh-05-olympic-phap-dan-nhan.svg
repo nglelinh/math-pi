@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="100%" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="600" height="280" fill="#ffffff"/>
+  <text x="300" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Ví dụ dán nhãn duyên dáng (6 đỉnh, 7 cạnh)</text>
+  <!-- Vertices:
+       0: (140, 80)
+       3: (300, 80)
+       2: (460, 80)
+       7: (140, 210)
+       1: (300, 210)
+       6: (460, 210)
+  -->
+  <!-- Edges:
+       0-3 (w=3), 3-2 (w=1), 0-7 (w=7), 3-1 (w=2), 2-6 (w=4), 7-1 (w=6), 1-6 (w=5)
+  -->
+  <g stroke="#334155" stroke-width="2.5">
+    <line x1="140" y1="80" x2="300" y2="80"/>
+    <line x1="300" y1="80" x2="460" y2="80"/>
+    <line x1="140" y1="80" x2="140" y2="210"/>
+    <line x1="300" y1="80" x2="300" y2="210"/>
+    <line x1="460" y1="80" x2="460" y2="210"/>
+    <line x1="140" y1="210" x2="300" y2="210"/>
+    <line x1="300" y1="210" x2="460" y2="210"/>
+  </g>
+  <!-- Edge weight badges -->
+  <g font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">
+    <rect x="208" y="66" width="24" height="20" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="220" y="80">3</text>
+    <rect x="368" y="66" width="24" height="20" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="380" y="80">1</text>
+    <rect x="128" y="135" width="24" height="20" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="140" y="149">7</text>
+    <rect x="288" y="135" width="24" height="20" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="300" y="149">2</text>
+    <rect x="448" y="135" width="24" height="20" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="460" y="149">4</text>
+    <rect x="208" y="196" width="24" height="20" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="220" y="210">6</text>
+    <rect x="368" y="196" width="24" height="20" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="380" y="210">5</text>
+  </g>
+  <!-- Vertex circles -->
+  <g fill="#2563eb" stroke="#ffffff" stroke-width="2">
+    <circle cx="140" cy="80" r="16"/>
+    <circle cx="300" cy="80" r="16"/>
+    <circle cx="460" cy="80" r="16"/>
+    <circle cx="140" cy="210" r="16"/>
+    <circle cx="300" cy="210" r="16"/>
+    <circle cx="460" cy="210" r="16"/>
+  </g>
+  <g fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle" dominant-baseline="central">
+    <text x="140" y="80">0</text>
+    <text x="300" y="80">3</text>
+    <text x="460" y="80">2</text>
+    <text x="140" y="210">7</text>
+    <text x="300" y="210">1</text>
+    <text x="460" y="210">6</text>
+  </g>
+  <text x="300" y="258" text-anchor="middle" font-size="12" fill="#475569">Trọng số các cạnh lần lượt là 1, 2, 3, 4, 5, 6, 7</text>
+</svg>

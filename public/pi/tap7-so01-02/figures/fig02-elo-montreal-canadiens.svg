@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210">
+<rect width="380" height="210" fill="#fff"/>
+<rect x="50" y="15" width="310" height="150" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="46" y1="156.4" x2="50" y2="156.4" stroke="#1e293b" stroke-width="1"/>
+<text x="42" y="160.4" font-family="sans-serif" font-size="10" text-anchor="end" fill="#1e293b">1400</text>
+<line x1="46" y1="135.0" x2="50" y2="135.0" stroke="#1e293b" stroke-width="1"/>
+<text x="42" y="139.0" font-family="sans-serif" font-size="10" text-anchor="end" fill="#1e293b">1450</text>
+<line x1="46" y1="113.6" x2="50" y2="113.6" stroke="#1e293b" stroke-width="1"/>
+<text x="42" y="117.6" font-family="sans-serif" font-size="10" text-anchor="end" fill="#1e293b">1500</text>
+<line x1="46" y1="92.1" x2="50" y2="92.1" stroke="#1e293b" stroke-width="1"/>
+<text x="42" y="96.1" font-family="sans-serif" font-size="10" text-anchor="end" fill="#1e293b">1550</text>
+<line x1="46" y1="70.7" x2="50" y2="70.7" stroke="#1e293b" stroke-width="1"/>
+<text x="42" y="74.7" font-family="sans-serif" font-size="10" text-anchor="end" fill="#1e293b">1600</text>
+<line x1="46" y1="49.3" x2="50" y2="49.3" stroke="#1e293b" stroke-width="1"/>
+<text x="42" y="53.3" font-family="sans-serif" font-size="10" text-anchor="end" fill="#1e293b">1650</text>
+<line x1="46" y1="27.9" x2="50" y2="27.9" stroke="#1e293b" stroke-width="1"/>
+<text x="42" y="31.9" font-family="sans-serif" font-size="10" text-anchor="end" fill="#1e293b">1700</text>
+<line x1="64.1" y1="165" x2="64.1" y2="169" stroke="#1e293b" stroke-width="1"/>
+<text x="64.1" y="185" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">1920</text>
+<line x1="120.5" y1="165" x2="120.5" y2="169" stroke="#1e293b" stroke-width="1"/>
+<text x="120.5" y="185" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">1940</text>
+<line x1="176.8" y1="165" x2="176.8" y2="169" stroke="#1e293b" stroke-width="1"/>
+<text x="176.8" y="185" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">1960</text>
+<line x1="233.2" y1="165" x2="233.2" y2="169" stroke="#1e293b" stroke-width="1"/>
+<text x="233.2" y="185" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">1980</text>
+<line x1="289.5" y1="165" x2="289.5" y2="169" stroke="#1e293b" stroke-width="1"/>
+<text x="289.5" y="185" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">2000</text>
+<line x1="345.9" y1="165" x2="345.9" y2="169" stroke="#1e293b" stroke-width="1"/>
+<text x="345.9" y="185" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">2020</text>
+<polyline points="55.6,158.6 64.1,143.6 75.4,96.4 83.8,109.3 92.3,75.0 100.7,117.9 109.2,137.1 117.6,152.1 126.1,132.9 134.5,47.1 143.0,96.4 151.5,120.0 159.9,79.3 165.5,60.0 171.2,66.4 176.8,62.1 185.3,92.1 193.7,64.3 202.2,66.4 210.6,81.4 219.1,53.6 224.7,21.4 230.4,36.4 238.8,66.4 247.3,83.6 252.9,64.3 261.4,55.7 269.8,81.4 278.3,96.4 286.7,109.3 295.2,128.6 303.6,107.1 312.1,96.4 320.5,109.3 329.0,87.9 337.5,98.6 343.1,117.9 348.7,98.6 351.5,124.3" fill="none" stroke="#7f1d1d" stroke-width="1.4"/>
+</svg>
