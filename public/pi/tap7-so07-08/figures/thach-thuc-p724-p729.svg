@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280">
+  <rect width="660" height="280" fill="#ffffff"/>
+  <!-- P724 -->
+  <text x="165" y="22" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">Bài P724: Đường tròn (AYZ)</text>
+  <polygon points="135,50 65,225 255,225" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- D on BC: t=0.65 -> (188.5, 225); F on AB: (100, 137.5); E on AC: (223.5, 137.5) -->
+  <!-- Parallelogram AEDF: A=(135,50), F=(107,120), E=(215,167), D=(187,225) approx -->
+  <polygon points="135,50 107,120 187,225 215,155" fill="#eff6ff" fill-opacity="0.5" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- Y symmetric to B across DF, Z symmetric to C across DE -->
+  <circle cx="155" cy="135" r="87" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="65" y1="225" x2="232" y2="95" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="255" y1="225" x2="128" y2="185" stroke="#64748b" stroke-width="1.2"/>
+  <g fill="#1e293b">
+    <circle cx="135" cy="50" r="3"/><text x="132" y="42" font-family="sans-serif" font-size="13" font-style="italic">A</text>
+    <circle cx="65" cy="225" r="3"/><text x="52" y="240" font-family="sans-serif" font-size="13" font-style="italic">B</text>
+    <circle cx="255" cy="225" r="3"/><text x="260" y="240" font-family="sans-serif" font-size="13" font-style="italic">C</text>
+    <circle cx="187" cy="225" r="3"/><text x="184" y="242" font-family="sans-serif" font-size="13" font-style="italic">D</text>
+    <circle cx="215" cy="155" r="3"/><text x="222" y="154" font-family="sans-serif" font-size="13" font-style="italic">E</text>
+    <circle cx="107" cy="120" r="3"/><text x="92" y="120" font-family="sans-serif" font-size="13" font-style="italic">F</text>
+    <circle cx="232" cy="95" r="3" fill="#dc2626"/><text x="239" y="92" font-family="sans-serif" font-size="13" font-style="italic" fill="#dc2626">Y</text>
+    <circle cx="128" cy="185" r="3" fill="#dc2626"/><text x="115" y="198" font-family="sans-serif" font-size="13" font-style="italic" fill="#dc2626">Z</text>
+  </g>
+
+  <!-- P729 -->
+  <text x="495" y="22" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">Bài P729: Đường tròn (ACM) &amp; (ABE)</text>
+  <!-- A=(485,60), B=(430,225), C=(590,225), M=(510,225), E=(532,134) -->
+  <polygon points="485,60 430,225 590,225" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="485" y1="60" x2="510" y2="225" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="430" y1="225" x2="532" y2="134" stroke="#2563eb" stroke-width="1.4"/>
+  <!-- Circumcircle of ACM approx center (540,145) r=92 -->
+  <circle cx="540" cy="145" r="95" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <!-- Circumcircle of ABE approx center (450,145) r=88 -->
+  <circle cx="450" cy="145" r="88" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- N intersection of AM and BE approx (498,164); line CN meets (ACM) at D=(448,125) -->
+  <line x1="590" y1="225" x2="448" y2="125" stroke="#7c3aed" stroke-width="1.4"/>
+  <line x1="448" y1="125" x2="435" y2="144" stroke="#dc2626" stroke-width="1.5"/>
+  <g fill="#1e293b">
+    <circle cx="485" cy="60" r="3"/><text x="480" y="50" font-family="sans-serif" font-size="13" font-style="italic">A</text>
+    <circle cx="430" cy="225" r="3"/><text x="418" y="242" font-family="sans-serif" font-size="13" font-style="italic">B</text>
+    <circle cx="590" cy="225" r="3"/><text x="595" y="242" font-family="sans-serif" font-size="13" font-style="italic">C</text>
+    <circle cx="510" cy="225" r="3"/><text x="506" y="242" font-family="sans-serif" font-size="13" font-style="italic">M</text>
+    <circle cx="532" cy="134" r="3"/><text x="539" y="132" font-family="sans-serif" font-size="13" font-style="italic">E</text>
+    <circle cx="498" cy="164" r="3"/><text x="482" y="168" font-family="sans-serif" font-size="13" font-style="italic">N</text>
+    <circle cx="448" cy="125" r="3" fill="#7c3aed"/><text x="434" y="122" font-family="sans-serif" font-size="13" font-style="italic" fill="#7c3aed">D</text>
+  </g>
+</svg>

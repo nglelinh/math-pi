@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
+  <rect width="640" height="270" fill="#ffffff"/>
+  <text x="155" y="26" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">Hình lập phương 6 màu (Bài 7–8)</text>
+  <!-- Cube isometric -->
+  <polygon points="155,55 235,95 155,135 75,95" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+  <polygon points="75,95 155,135 155,220 75,180" fill="#fde68a" stroke="#1e3a8a" stroke-width="2"/>
+  <polygon points="235,95 155,135 155,220 235,180" fill="#fca5a5" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="155" y1="55" x2="155" y2="140" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="75" y1="180" x2="155" y2="140" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="235" y1="180" x2="155" y2="140" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="155" y="100" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Mặt 1</text>
+  <text x="115" y="162" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#92400e">Mặt 2</text>
+  <text x="195" y="162" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#991b1b">Mặt 3</text>
+  <text x="155" y="250" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#475569">Số cách tô 6 mặt: 5!/4 = 30 cách</text>
+
+  <!-- 5x5 grid with L-tetromino -->
+  <text x="470" y="26" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">Bảng 5×5 đặt mảnh chữ L (Bài 9)</text>
+  <g transform="translate(380,45)">
+    <rect x="0" y="0" width="180" height="180" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <rect x="36" y="36" width="36" height="108" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+    <rect x="72" y="108" width="36" height="36" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+    <g stroke="#64748b" stroke-width="1">
+      <line x1="36" y1="0" x2="36" y2="180"/>
+      <line x1="72" y1="0" x2="72" y2="180"/>
+      <line x1="108" y1="0" x2="108" y2="180"/>
+      <line x1="144" y1="0" x2="144" y2="180"/>
+      <line x1="0" y1="36" x2="180" y2="36"/>
+      <line x1="0" y1="72" x2="180" y2="72"/>
+      <line x1="0" y1="108" x2="180" y2="108"/>
+      <line x1="0" y1="144" x2="180" y2="144"/>
+    </g>
+    <rect x="36" y="36" width="72" height="108" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3"/>
+  </g>
+  <text x="470" y="250" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#475569">8 hướng × 12 hình 2×3 = 96 cách đặt</text>
+</svg>

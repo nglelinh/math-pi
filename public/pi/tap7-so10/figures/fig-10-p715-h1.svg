@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 275" width="340" height="275">
+  <rect width="340" height="275" fill="#ffffff"/>
+  <circle cx="170.0" cy="140.0" r="95.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="64.0" cy="156.2" r="107.3" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
+  <polygon points="115.5,62.2 80.7,172.5 259.3,172.5" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+  <line x1="115.5" y1="62.2" x2="198.7" y2="230.6" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="115.5" y1="62.2" x2="141.3" y2="230.6" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="141.3" y1="230.6" x2="198.7" y2="230.6" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="170.0" y1="140.0" x2="141.3" y2="230.6" stroke="#1f2937" stroke-width="1.1"/>
+  <line x1="170.0" y1="140.0" x2="198.7" y2="230.6" stroke="#1f2937" stroke-width="1.1"/>
+  <line x1="170.0" y1="140.0" x2="170.0" y2="230.6" stroke="#b91c1c" stroke-width="1.2"/>
+  <line x1="141.3" y1="230.6" x2="170.0" y2="172.5" stroke="#1f2937" stroke-width="1.1"/>
+  <!-- Right angle at F -->
+  <polyline points="164.0,230.6 164.0,224.6 170.0,224.6" fill="none" stroke="#b91c1c" stroke-width="1"/>
+  <circle cx="170.0" cy="140.0" r="2.3" fill="#1f2937"/>
+  <circle cx="115.5" cy="62.2" r="2.5" fill="#1f2937"/>
+  <circle cx="80.7" cy="172.5" r="2.5" fill="#1f2937"/>
+  <circle cx="259.3" cy="172.5" r="2.5" fill="#1f2937"/>
+  <circle cx="170.0" cy="172.5" r="2.5" fill="#1f2937"/>
+  <circle cx="141.3" cy="230.6" r="2.5" fill="#1f2937"/>
+  <circle cx="198.7" cy="230.6" r="2.5" fill="#1f2937"/>
+  <text x="107.5" y="55.2" font-family="serif" font-style="italic" font-size="14" fill="#1f2937">A</text>
+  <text x="65.7" y="177.5" font-family="serif" font-style="italic" font-size="14" fill="#1f2937">B</text>
+  <text x="265.3" y="178.5" font-family="serif" font-style="italic" font-size="14" fill="#1f2937">C</text>
+  <text x="176.0" y="136.0" font-family="serif" font-style="italic" font-size="14" fill="#1f2937">O</text>
+  <text x="175.0" y="167.5" font-family="serif" font-style="italic" font-size="14" fill="#1f2937">M</text>
+  <text x="133.3" y="246.6" font-family="serif" font-style="italic" font-size="14" fill="#1f2937">D</text>
+  <text x="203.7" y="244.6" font-family="serif" font-style="italic" font-size="14" fill="#1f2937">E</text>
+  <text x="170" y="264" font-family="serif" font-style="italic" font-size="13" fill="#374151" text-anchor="middle">Hình 1</text>
+</svg>

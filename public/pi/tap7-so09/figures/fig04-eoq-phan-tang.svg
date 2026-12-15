@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.3" fill="none">
+    <line x1="35" y1="185" x2="35" y2="15"/>
+    <line x1="25" y1="170" x2="285" y2="170"/>
+    <line x1="35" y1="100" x2="275" y2="100" stroke-dasharray="3 3" stroke="#64748b"/>
+    <line x1="100" y1="100" x2="100" y2="170" stroke-dasharray="3 3" stroke="#64748b"/>
+    <line x1="180" y1="100" x2="180" y2="170" stroke-dasharray="3 3" stroke="#64748b"/>
+    <path d="M 42,18 C 52,85 72,100 100,100 C 140,100 200,78 270,46" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 42,43 C 52,110 72,125 100,125 C 140,125 200,103 270,71" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="100" y="186">Q*</text>
+    <text x="180" y="186">Q<tspan dy="3" font-size="9" font-style="normal">1</tspan></text>
+    <text x="278" y="49">T<tspan dy="3" font-size="9" font-style="normal">1</tspan></text>
+    <text x="278" y="74">T<tspan dy="3" font-size="9" font-style="normal">2</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260">
+  <rect width="680" height="260" fill="#ffffff"/>
+  <style>
+    .title { font-family: sans-serif; font-size: 13px; font-weight: bold; fill: #1f2937; text-anchor: middle; }
+    .lbl { font-family: sans-serif; font-size: 11px; fill: #374151; text-anchor: middle; }
+    .dim { font-family: sans-serif; font-size: 10px; fill: #b91c1c; text-anchor: middle; }
+  </style>
+
+  <!-- Step 1-2: Chia giay 4 phan & cat hinh kim cuong -->
+  <g transform="translate(20, 20)">
+    <text x="95" y="14" class="title">Bước 1–2: Cắt hình kim cương</text>
+    <rect x="10" y="30" width="170" height="120" fill="#dcfce7" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <!-- Vertical 1/4 guides -->
+    <line x1="52.5" y1="30" x2="52.5" y2="150" stroke="#9ca3af" stroke-width="0.9" stroke-dasharray="3,3"/>
+    <line x1="95" y1="30" x2="95" y2="150" stroke="#9ca3af" stroke-width="0.9" stroke-dasharray="3,3"/>
+    <line x1="137.5" y1="30" x2="137.5" y2="150" stroke="#9ca3af" stroke-width="0.9" stroke-dasharray="3,3"/>
+    <!-- Axis of symmetry -->
+    <line x1="4" y1="90" x2="186" y2="90" stroke="#dc2626" stroke-width="1" stroke-dasharray="5,3"/>
+    <!-- Diamond kite -->
+    <polygon points="10,90 137.5,30 180,90 137.5,150" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="2"/>
+    <!-- Dimension arrows -->
+    <line x1="10" y1="168" x2="137.5" y2="168" stroke="#b91c1c" stroke-width="1.2"/>
+    <line x1="137.5" y1="168" x2="180" y2="168" stroke="#b91c1c" stroke-width="1.2"/>
+    <line x1="10" y1="163" x2="10" y2="173" stroke="#b91c1c" stroke-width="1.2"/>
+    <line x1="137.5" y1="163" x2="137.5" y2="173" stroke="#b91c1c" stroke-width="1.2"/>
+    <line x1="180" y1="163" x2="180" y2="173" stroke="#b91c1c" stroke-width="1.2"/>
+    <text x="73" y="185" class="dim">Phần đáy (3/4)</text>
+    <text x="159" y="185" class="dim">Đầu (1/4)</text>
+    <text x="95" y="206" class="lbl">Trục đối xứng ngang</text>
+  </g>
+
+  <!-- Step 3-4: Khung tre hinh thanh gia -->
+  <g transform="translate(245, 20)">
+    <text x="95" y="14" class="title">Bước 3–4: Gắn khung tre</text>
+    <polygon points="10,90 137.5,30 180,90 137.5,150" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="2"/>
+    <!-- Bamboo cross -->
+    <line x1="10" y1="90" x2="180" y2="90" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="137.5" y1="30" x2="137.5" y2="150" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <!-- Center tie -->
+    <circle cx="137.5" cy="90" r="5" fill="#fbbf24" stroke="#78350f" stroke-width="1.5"/>
+    <!-- 4 corner holes -->
+    <circle cx="13" cy="90" r="2.5" fill="#1f2937"/>
+    <circle cx="177" cy="90" r="2.5" fill="#1f2937"/>
+    <circle cx="137.5" cy="33" r="2.5" fill="#1f2937"/>
+    <circle cx="137.5" cy="147" r="2.5" fill="#1f2937"/>
+    <text x="95" y="185" class="lbl">Buộc khung chữ thập vuông góc</text>
+    <text x="95" y="202" class="lbl">và cố định tại 4 góc</text>
+  </g>
+
+  <!-- Step 5-6: Day tha va dai duoi -->
+  <g transform="translate(470, 20)">
+    <text x="95" y="14" class="title">Bước 5–6: Buộc dây &amp; dán đuôi</text>
+    <!-- Streamers / tails -->
+    <path d="M 35,90 Q 15,82 0,88" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 35,90 Q 15,98 0,94" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 140,32 Q 110,20 75,26" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 140,148 Q 110,160 75,154" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Kite body -->
+    <polygon points="35,90 140,32 180,90 140,148" fill="#4ade80" fill-opacity="0.75" stroke="#15803d" stroke-width="2"/>
+    <line x1="35" y1="90" x2="180" y2="90" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="140" y1="32" x2="140" y2="148" stroke="#92400e" stroke-width="3.5"/>
+    <!-- String 1 across kite -->
+    <path d="M 140,32 Q 112,90 140,148" fill="none" stroke="#f59e0b" stroke-width="2"/>
+    <!-- Main flying string -->
+    <path d="M 126,90 Q 100,130 65,165" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
+    <circle cx="126" cy="90" r="3.5" fill="#b45309"/>
+    <text x="95" y="185" class="lbl">Sợi dây số 1 vắt ngang</text>
+    <text x="95" y="202" class="lbl">&amp; dải giấy màu ở các góc</text>
+  </g>
+</svg>

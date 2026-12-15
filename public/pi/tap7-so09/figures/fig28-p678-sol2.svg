@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="320" height="220" fill="#ffffff"/>
+  <circle cx="115.0" cy="110.0" r="77.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="203.0" cy="110.0" r="77.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="249.2,171.6 249.2,48.4 38.0,110.0" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="38.0" y1="110.0" x2="249.2" y2="110.0" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="203.0" y1="110.0" x2="249.2" y2="171.6" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="203.0" y1="110.0" x2="249.2" y2="48.4" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="38.0" cy="110.0" r="2.6" fill="#1e293b"/>
+  <text x="22.0" y="115.0" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#1e293b">C</text>
+  <circle cx="115.0" cy="110.0" r="2.6" fill="#1e293b"/>
+  <text x="111.0" y="100.0" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#1e293b">J</text>
+  <circle cx="203.0" cy="110.0" r="2.6" fill="#1e293b"/>
+  <text x="199.0" y="100.0" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#1e293b">I</text>
+  <circle cx="249.2" cy="110.0" r="2.6" fill="#1e293b"/>
+  <text x="257.2" y="115.0" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#1e293b">H</text>
+  <circle cx="249.2" cy="48.4" r="2.6" fill="#1e293b"/>
+  <text x="253.2" y="40.4" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#1e293b">B</text>
+  <circle cx="249.2" cy="171.6" r="2.6" fill="#1e293b"/>
+  <text x="253.2" y="187.6" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#1e293b">A</text>
+</svg>

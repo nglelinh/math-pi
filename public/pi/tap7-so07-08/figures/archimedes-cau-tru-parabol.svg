@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 265" width="650" height="265">
+  <rect width="650" height="265" fill="#ffffff"/>
+  <!-- Left: Sphere in Cylinder -->
+  <text x="155" y="24" font-family="sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1e293b">Hình cầu nội tiếp hình trụ (tỉ số 2:3)</text>
+  <rect x="85" y="55" width="140" height="140" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <ellipse cx="155" cy="55" rx="70" ry="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+  <ellipse cx="155" cy="195" rx="70" ry="16" fill="#dbeafe" fill-opacity="0.5" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="155" cy="125" r="70" fill="#fde68a" fill-opacity="0.55" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="155" cy="125" rx="70" ry="18" fill="none" stroke="#b45309" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="155" y1="125" x2="225" y2="125" stroke="#b45309" stroke-width="1.5"/>
+  <text x="188" y="120" font-family="sans-serif" font-size="12" font-style="italic" fill="#92400e">R</text>
+  <line x1="240" y1="55" x2="240" y2="195" stroke="#334155" stroke-width="1.2"/>
+  <text x="255" y="130" font-family="sans-serif" font-size="12" fill="#334155">h = 2R</text>
+  <text x="155" y="242" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#475569">V(cầu) = (2/3) V(trụ), S(cầu) = (2/3) S_tp(trụ)</text>
+
+  <!-- Right: Quadrature of Parabola -->
+  <text x="475" y="24" font-family="sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1e293b">Cầu phương parabol (Phương pháp vét kiệt)</text>
+  <!-- Parabola y = 55 + 0.015*(x-475)^2 from x=365 to 585 -->
+  <path d="M 365 215 Q 475 -55 585 215" fill="#f0fdf4" stroke="#15803d" stroke-width="2.2"/>
+  <!-- Base chord AB: A=(365,215), B=(585,215), vertex C=(475,80) -->
+  <polygon points="365,215 585,215 475,80" fill="#86efac" fill-opacity="0.65" stroke="#166534" stroke-width="1.6"/>
+  <!-- Sub-triangles -->
+  <polygon points="365,215 475,80 420,113.75" fill="#4ade80" fill-opacity="0.7" stroke="#14532d" stroke-width="1.2"/>
+  <polygon points="475,80 585,215 530,113.75" fill="#4ade80" fill-opacity="0.7" stroke="#14532d" stroke-width="1.2"/>
+  <circle cx="365" cy="215" r="3" fill="#1e293b"/><text x="352" y="220" font-family="sans-serif" font-size="12" font-style="italic">A</text>
+  <circle cx="585" cy="215" r="3" fill="#1e293b"/><text x="593" y="220" font-family="sans-serif" font-size="12" font-style="italic">B</text>
+  <circle cx="475" cy="80" r="3" fill="#1e293b"/><text x="475" y="70" font-family="sans-serif" font-size="12" font-style="italic" text-anchor="middle">C</text>
+  <text x="475" y="168" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">S</text>
+  <text x="475" y="242" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#475569">Diện tích = S(1 + 1/4 + 1/16 + ...) = (4/3)S</text>
+</svg>

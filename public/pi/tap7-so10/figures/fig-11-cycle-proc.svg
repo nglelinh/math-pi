@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+  <rect width="460" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrd" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <!-- Left diagram: V2..V5 around v -->
+  <g transform="translate(110, 100)">
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+    <!-- 4 color sets -->
+    <ellipse cx="-48" cy="48" rx="22" ry="16" fill="#eff6ff" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="-74" y="68" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">V₂</text>
+    <ellipse cx="48" cy="48" rx="22" ry="16" fill="#eff6ff" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="64" y="68" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">V₃</text>
+    <ellipse cx="48" cy="-48" rx="22" ry="16" fill="#eff6ff" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="64" y="-60" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">V₄</text>
+    <ellipse cx="-48" cy="-48" rx="22" ry="16" fill="#eff6ff" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="-74" y="-60" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">V₅</text>
+    <!-- Center v -->
+    <circle cx="0" cy="0" r="3.5" fill="#dc2626"/>
+    <text x="8" y="4" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">v</text>
+    <!-- Directed path v -> V2 -> V3 -> V4 -> V5 -->
+    <path d="M -3,3 Q -25,28 -44,44" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M -30,52 Q 0,66 30,52" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M 52,32 Q 66,0 52,-32" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M 30,-52 Q 0,-66 -30,-52" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <circle cx="-48" cy="-48" r="3" fill="#1f2937"/>
+    <text x="-58" y="-32" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">w</text>
+  </g>
+  <!-- Transition arrow -->
+  <line x1="208" y1="100" x2="248" y2="100" stroke="#1f2937" stroke-width="1.8" marker-end="url(#ar)"/>
+  <!-- Right diagram: W2..W5 shifted + edge w-v -->
+  <g transform="translate(348, 100)">
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+    <ellipse cx="-48" cy="48" rx="22" ry="16" fill="#fef2f2" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="-76" y="68" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">W₂</text>
+    <ellipse cx="48" cy="48" rx="22" ry="16" fill="#fef2f2" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="64" y="68" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">W₃</text>
+    <ellipse cx="48" cy="-48" rx="22" ry="16" fill="#fef2f2" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="64" y="-60" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">W₄</text>
+    <ellipse cx="-48" cy="-48" rx="22" ry="16" fill="#fef2f2" stroke="#1f2937" stroke-width="1.2"/>
+    <text x="-76" y="-60" font-family="serif" font-style="italic" font-size="12" fill="#1f2937">W₅</text>
+    <circle cx="0" cy="0" r="3.5" fill="#dc2626"/>
+    <text x="8" y="4" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">v</text>
+    <path d="M -3,3 Q -25,28 -44,44" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M -30,52 Q 0,66 30,52" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M 52,32 Q 66,0 52,-32" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M 30,-52 Q 0,-66 -30,-52" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M -45,-45 L -5,-5" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arrd)"/>
+    <circle cx="-48" cy="-48" r="3" fill="#dc2626"/>
+    <text x="-58" y="-32" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">w</text>
+  </g>
+  <text x="230" y="206" font-family="serif" font-style="italic" font-size="12" fill="#374151" text-anchor="middle">Hình 3. Quy trình xây dựng chu trình.</text>
+</svg>
