@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <rect x="40" y="40" width="140" height="140"/>
+    <line x1="135" y1="40" x2="135" y2="125"/>
+    <line x1="40" y1="100" x2="100" y2="100"/>
+    <line x1="100" y1="75" x2="100" y2="180"/>
+    <line x1="100" y1="75" x2="180" y2="75"/>
+    <line x1="100" y1="125" x2="135" y2="125"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">
+    <text x="88" y="30">a<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+    <text x="158" y="30">a<tspan dy="3" font-size="10" font-style="normal">2</tspan></text>
+    <text x="196" y="60">a<tspan dy="3" font-size="10" font-style="normal">3</tspan></text>
+    <text x="196" y="132">a<tspan dy="3" font-size="10" font-style="normal">4</tspan></text>
+    <text x="140" y="198">a<tspan dy="3" font-size="10" font-style="normal">5</tspan></text>
+    <text x="70" y="198">a<tspan dy="3" font-size="10" font-style="normal">6</tspan></text>
+    <text x="24" y="145">a<tspan dy="3" font-size="10" font-style="normal">7</tspan></text>
+    <text x="24" y="75">a<tspan dy="3" font-size="10" font-style="normal">8</tspan></text>
+    <text x="118" y="64">a<tspan dy="3" font-size="10" font-style="normal">9</tspan></text>
+    <text x="120" y="106">a<tspan dy="3" font-size="10" font-style="normal">10</tspan></text>
+  </g>
+</svg>

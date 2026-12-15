@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180">
+  <rect width="260" height="180" fill="#ffffff"/>
+  <polygon points="35,30 225,25 185,155 85,155" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M 60,29 A 25,25 0 0,1 46,53" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <path d="M 200,26 A 25,25 0 0,0 218,48" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <path d="M 76,134 A 22,22 0 0,1 107,155" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <path d="M 163,155 A 22,22 0 0,1 191,134" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="52" y="54" font-family="serif" font-style="italic" font-size="14" fill="#0f172a"><tspan text-decoration="overline">ab</tspan>°</text>
+  <text x="186" y="48" font-family="serif" font-style="italic" font-size="14" fill="#0f172a"><tspan text-decoration="overline">ac</tspan>°</text>
+  <text x="90" y="144" font-family="serif" font-style="italic" font-size="14" fill="#0f172a"><tspan text-decoration="overline">cd</tspan>°</text>
+  <text x="155" y="144" font-family="serif" font-style="italic" font-size="14" fill="#0f172a"><tspan text-decoration="overline">bd</tspan>°</text>
+</svg>

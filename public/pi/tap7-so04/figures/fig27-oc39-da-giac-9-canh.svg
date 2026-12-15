@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <!-- Regular 9-gon ABCDEFGHI, center (110,110), R=75 -->
+  <!-- Vertices starting at A bottom-left, going counter-clockwise: A, B, C, D, E, F, G, H, I -->
+  <!-- Angles (deg): A=110, B=70, C=30, D=-10, E=-50, F=-90, G=-130, H=-170, I=150 (in SVG y-down: +sin) -->
+  <!-- Wait: let's place F at top (-90 deg -> (110, 35)):
+       F=(110, 35)
+       G=(-130 deg): x=110+75*cos(-130)=61.8, y=110+75*sin(-130)=52.5
+       H=(-170 deg): x=110+75*cos(-170)=36.1, y=110+75*sin(-170)=97.0
+       I=(150 deg): x=110+75*cos(150)=45.0, y=110+75*sin(150)=147.5
+       A=(110 deg): x=110+75*cos(110)=84.3, y=110+75*sin(110)=180.5
+       B=(70 deg): x=110+75*cos(70)=135.7, y=110+75*sin(70)=180.5
+       C=(30 deg): x=110+75*cos(30)=175.0, y=110+75*sin(30)=147.5
+       D=(-10 deg): x=110+75*cos(-10)=183.9, y=110+75*sin(-10)=97.0
+       E=(-50 deg): x=110+75*cos(-50)=158.2, y=110+75*sin(-50)=52.5
+  -->
+  <g stroke="#1e293b" stroke-width="1.4" fill="none">
+    <polygon points="84.3,180.5 135.7,180.5 175.0,147.5 183.9,97.0 158.2,52.5 110.0,35.0 61.8,52.5 36.1,97.0 45.0,147.5"/>
+    <line x1="84.3" y1="180.5" x2="175.0" y2="147.5"/>
+    <line x1="84.3" y1="180.5" x2="158.2" y2="52.5"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">
+    <text x="80" y="198">A</text>
+    <text x="140" y="198">B</text>
+    <text x="188" y="155">C</text>
+    <text x="198" y="99">D</text>
+    <text x="166" y="45">E</text>
+    <text x="110" y="25">F</text>
+    <text x="53" y="45">G</text>
+    <text x="22" y="99">H</text>
+    <text x="33" y="155">I</text>
+  </g>
+</svg>

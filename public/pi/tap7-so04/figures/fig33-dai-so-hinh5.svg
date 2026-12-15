@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <rect width="240" height="210" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch5" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#475569" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- a = 110, b = 35 -> a+b = 145, a-b = 75 -->
+  <g stroke="#1e293b" stroke-width="1.3" fill="none">
+    <rect x="40" y="38" width="35" height="110" fill="url(#hatch5)"/>
+    <rect x="75" y="38" width="110" height="110"/>
+    <rect x="75" y="113" width="35" height="35" fill="#ffffff"/>
+    <rect x="110" y="113" width="75" height="35" fill="url(#hatch5)"/>
+    <!-- Top dimension a+b -->
+    <line x1="40" y1="24" x2="185" y2="24"/>
+    <polyline points="46,21 40,24 46,27"/>
+    <polyline points="179,21 185,24 179,27"/>
+    <!-- Right dimension a-b -->
+    <line x1="198" y1="38" x2="198" y2="113"/>
+    <polyline points="195,44 198,38 201,44"/>
+    <polyline points="195,107 198,113 201,107"/>
+    <!-- Bottom dimension a -->
+    <line x1="75" y1="164" x2="185" y2="164"/>
+    <polyline points="81,161 75,164 81,167"/>
+    <polyline points="179,161 185,164 179,167"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">
+    <rect x="94" y="14" width="38" height="16" fill="#ffffff"/>
+    <text x="113" y="28">a + b</text>
+    <text x="218" y="80">a – b</text>
+    <rect x="120" y="155" width="20" height="16" fill="#ffffff"/>
+    <text x="130" y="168">a</text>
+    <rect x="49" y="83" width="17" height="18" fill="#ffffff"/>
+    <text x="58" y="97">b</text>
+    <text x="92" y="135">b<tspan dy="-5" font-size="10" font-style="normal">2</tspan></text>
+  </g>
+</svg>

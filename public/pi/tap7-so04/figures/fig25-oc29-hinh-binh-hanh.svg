@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <rect width="280" height="180" fill="#ffffff"/>
+  <!-- Parallelogram ABCD: A=(40,145), D=(185,145), B=(105,40), C=(250,40) -->
+  <!-- K on AD near A: K=(72,145), E on AD: E=(153,145) -->
+  <!-- L on CD near C: L=(228,69), F on CD: F=(207,97) -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <polygon points="40,145 105,40 250,40 185,145"/>
+    <line x1="40" y1="145" x2="207" y2="97"/>
+    <line x1="250" y1="40" x2="153" y2="145"/>
+    <!-- Tick marks on AK=ED and CL=FD -->
+    <line x1="56" y1="141" x2="56" y2="149"/>
+    <line x1="169" y1="141" x2="169" y2="149"/>
+    <line x1="235" y1="52" x2="243" y2="57"/>
+    <line x1="233" y1="55" x2="241" y2="60"/>
+    <line x1="192" y1="118" x2="200" y2="123"/>
+    <line x1="190" y1="121" x2="198" y2="126"/>
+    <!-- Angle arcs at A and C -->
+    <path d="M 60,139 A 22,22 0 0 0 51,126"/>
+    <path d="M 229,40 A 21,21 0 0 0 235,55"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="72" cy="145" r="2.2"/>
+    <circle cx="153" cy="145" r="2.2"/>
+    <circle cx="228" cy="69" r="2.2"/>
+    <circle cx="207" cy="97" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="24" y="152">A</text>
+    <text x="100" y="30">B</text>
+    <text x="252" y="32">C</text>
+    <text x="188" y="158">D</text>
+    <text x="68" y="162">K</text>
+    <text x="148" y="162">E</text>
+    <text x="234" y="75">L</text>
+    <text x="213" y="103">F</text>
+  </g>
+</svg>

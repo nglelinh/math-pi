@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280">
+  <rect width="760" height="280" fill="#ffffff" rx="8"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1e293b">
+    <!-- Panel 1: Bai 2 -->
+    <text x="105" y="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">Bài 2 (UMC)</text>
+    <g transform="translate(20,55)" stroke="#1e293b" stroke-width="1.5">
+      <!-- Row 1: A,B,C,D,E -->
+      <rect x="0" y="0" width="32" height="32" fill="#f8fafc"/><text x="16" y="21" text-anchor="middle" stroke="none">A</text>
+      <rect x="32" y="0" width="32" height="32" fill="#f8fafc"/><text x="48" y="21" text-anchor="middle" stroke="none">B</text>
+      <rect x="64" y="0" width="32" height="32" fill="#f8fafc"/><text x="80" y="21" text-anchor="middle" stroke="none">C</text>
+      <rect x="96" y="0" width="32" height="32" fill="#f8fafc"/><text x="112" y="21" text-anchor="middle" stroke="none">D</text>
+      <rect x="128" y="0" width="32" height="32" fill="#f8fafc"/><text x="144" y="21" text-anchor="middle" stroke="none">E</text>
+      <!-- Row 2: F,G,H,I,J -->
+      <rect x="32" y="32" width="32" height="32" fill="#f8fafc"/><text x="48" y="53" text-anchor="middle" stroke="none">F</text>
+      <rect x="64" y="32" width="32" height="32" fill="#fef3c7"/><text x="80" y="53" text-anchor="middle" stroke="none" font-weight="bold">G</text>
+      <rect x="96" y="32" width="32" height="32" fill="#f8fafc"/><text x="112" y="53" text-anchor="middle" stroke="none">H</text>
+      <rect x="128" y="32" width="32" height="32" fill="#f8fafc"/><text x="144" y="53" text-anchor="middle" stroke="none">I</text>
+      <rect x="160" y="32" width="32" height="32" fill="#f8fafc"/><text x="176" y="53" text-anchor="middle" stroke="none">J</text>
+      <!-- Row 3: K,L -->
+      <rect x="32" y="64" width="32" height="32" fill="#f8fafc"/><text x="48" y="85" text-anchor="middle" stroke="none">K</text>
+      <rect x="64" y="64" width="32" height="32" fill="#f8fafc"/><text x="80" y="85" text-anchor="middle" stroke="none">L</text>
+    </g>
+
+    <!-- Panel 2: Bai 5 -->
+    <line x1="230" y1="20" x2="230" y2="260" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="365" y="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">Bài 5 (UMC)</text>
+    <rect x="260" y="75" width="210" height="125" fill="#fff7ed" stroke="#1e293b" stroke-width="2"/>
+    <line x1="260" y1="75" x2="345" y2="120" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="470" y1="75" x2="345" y2="120" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="260" y1="200" x2="345" y2="120" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="470" y1="200" x2="345" y2="120" stroke="#1e293b" stroke-width="1.6"/>
+    <text x="358" y="102" text-anchor="middle" font-weight="bold">2</text>
+    <text x="295" y="138" text-anchor="middle" font-weight="bold">3</text>
+    <text x="358" y="176" text-anchor="middle" font-weight="bold">5</text>
+    <text x="418" y="142" text-anchor="middle" font-weight="bold" font-style="italic" fill="#c2410c">x</text>
+
+    <!-- Panel 3: Bai 6 -->
+    <line x1="500" y1="20" x2="500" y2="260" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="630" y="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">Bài 6 (UMC)</text>
+    <!-- Apex A(630,55), Base left (530,225), Base right (730,225) -->
+    <polygon points="630,55 530,225 730,225" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+    <!-- 2 internal rays from apex to base -->
+    <line x1="630" y1="55" x2="625" y2="225" stroke="#1e293b" stroke-width="1.4"/>
+    <line x1="630" y1="55" x2="695" y2="225" stroke="#1e293b" stroke-width="1.4"/>
+    <!-- 4 horizontal lines dividing height into 5 parts -->
+    <line x1="610" y1="89" x2="650" y2="89" stroke="#1e293b" stroke-width="1.3"/>
+    <line x1="590" y1="123" x2="670" y2="123" stroke="#1e293b" stroke-width="1.3"/>
+    <line x1="570" y1="157" x2="690" y2="157" stroke="#1e293b" stroke-width="1.3"/>
+    <line x1="550" y1="191" x2="710" y2="191" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="630" y="252" text-anchor="middle" font-size="12" fill="#475569">5 đáy × 3 cạnh phải × 2 cạnh trái = 30</text>
+  </g>
+</svg>

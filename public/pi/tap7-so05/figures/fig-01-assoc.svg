@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="260" height="240" fill="#ffffff"/>
+  <rect x="40" y="35" width="180" height="170" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <line x1="130" y1="35" x2="85" y2="205" stroke="#2563eb" stroke-width="1.6"/>
+  <line x1="175" y1="35" x2="130" y2="205" stroke="#2563eb" stroke-width="1.6"/>
+  <circle cx="40" cy="35" r="4" fill="#0f172a"/>
+  <circle cx="130" cy="35" r="4" fill="#0f172a"/>
+  <circle cx="175" cy="35" r="4" fill="#0f172a"/>
+  <circle cx="220" cy="35" r="4" fill="#0f172a"/>
+  <circle cx="40" cy="205" r="4" fill="#0f172a"/>
+  <circle cx="85" cy="205" r="4" fill="#0f172a"/>
+  <circle cx="130" cy="205" r="4" fill="#0f172a"/>
+  <circle cx="220" cy="205" r="4" fill="#0f172a"/>
+  <text x="82" y="24" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">f</text>
+  <text x="150" y="24" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">g</text>
+  <text x="195" y="24" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">h</text>
+  <text x="60" y="226" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">f</text>
+  <text x="105" y="226" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">g</text>
+  <text x="172" y="226" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">h</text>
+</svg>

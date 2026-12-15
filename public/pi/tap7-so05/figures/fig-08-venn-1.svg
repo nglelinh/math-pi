@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 180" width="380" height="180">
+  <rect width="380" height="180" fill="#ffffff"/>
+  <rect x="10" y="10" width="360" height="160" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="190" cy="92" r="60" fill="#fef3c7" fill-opacity="0.65" stroke="#d97706" stroke-width="2"/>
+  <text x="190" y="75" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#92400e">Solitary</text>
+  <text x="190" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#78350f">leopards, giant pandas</text>
+  <text x="65" y="95" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">squirrels</text>
+  <text x="315" y="95" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">primates</text>
+  <text x="65" y="34" text-anchor="middle" font-family="sans-serif" font-style="italic" font-size="12" fill="#475569">Sociable</text>
+</svg>

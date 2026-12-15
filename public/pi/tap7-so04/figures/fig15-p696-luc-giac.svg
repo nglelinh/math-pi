@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <rect width="280" height="260" fill="#ffffff"/>
+  <!-- Regular hexagon ABCDEF: center (140, 130), radius 90 -->
+  <!-- A=(95,208), B=(185,208), C=(230,130), D=(185,52), E=(95,52), F=(50,130) -->
+  <!-- M=(145,172) -->
+  <g stroke="#1e293b" stroke-width="1.6" fill="none">
+    <polygon points="95,208 185,208 230,130 185,52 95,52 50,130"/>
+    <line x1="145" y1="172" x2="95" y2="208"/>
+    <line x1="145" y1="172" x2="185" y2="208"/>
+    <line x1="145" y1="172" x2="230" y2="130"/>
+    <line x1="145" y1="172" x2="185" y2="52"/>
+    <line x1="145" y1="172" x2="95" y2="52"/>
+    <line x1="145" y1="172" x2="50" y2="130"/>
+  </g>
+  <circle cx="145" cy="172" r="2.8" fill="#0f172a"/>
+  <g font-family="serif" font-style="italic" font-size="16" fill="#0f172a" text-anchor="middle">
+    <text x="86" y="226">A</text>
+    <text x="194" y="226">B</text>
+    <text x="244" y="135">C</text>
+    <text x="194" y="42">D</text>
+    <text x="86" y="42">E</text>
+    <text x="36" y="135">F</text>
+    <text x="145" y="191">M</text>
+  </g>
+</svg>

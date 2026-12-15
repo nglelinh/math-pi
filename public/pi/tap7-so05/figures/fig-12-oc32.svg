@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 245" width="300" height="245">
+  <rect width="300" height="245" fill="#ffffff"/>
+  <polygon points="90.0,210.0 210.0,210.0 247.1,95.9 150.0,25.3 52.9,95.9" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M 210.0,210.0 A 120.0,120.0 0 0,0 -24.0,172.8" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <path d="M 265.1,143.9 A 120.0,120.0 0 0,0 90.0,210.0" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <line x1="90.0" y1="210.0" x2="150.0" y2="106.1" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="210.0" y1="210.0" x2="150.0" y2="106.1" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="52.9" y1="95.9" x2="150.0" y2="106.1" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="150.0" cy="106.1" r="3" fill="#dc2626"/>
+  <text x="74.0" y="224.0" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">A</text>
+  <text x="216.0" y="224.0" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">B</text>
+  <text x="255.1" y="99.9" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">C</text>
+  <text x="146.0" y="15.3" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">D</text>
+  <text x="34.9" y="99.9" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">E</text>
+  <text x="146.0" y="96.1" font-family="serif" font-style="italic" font-size="14" fill="#dc2626">X</text>
+</svg>

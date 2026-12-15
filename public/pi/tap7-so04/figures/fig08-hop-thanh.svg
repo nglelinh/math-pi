@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165" width="340" height="165">
+  <rect width="340" height="165" fill="#ffffff"/>
+  <defs><marker id="a8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 z" fill="#1f2937"/></marker></defs>
+  <!-- Object A (L-tetromino left) -->
+  <g stroke="#1f2937" stroke-width="1.2">
+    <rect x="30" y="95" width="20" height="20" fill="#86efac"/>
+    <rect x="50" y="95" width="20" height="20" fill="#86efac"/>
+    <rect x="30" y="115" width="20" height="20" fill="#86efac"/>
+  </g>
+  <!-- Object B (top) -->
+  <g stroke="#1f2937" stroke-width="1.2">
+    <rect x="150" y="15" width="20" height="20" fill="#86efac"/>
+    <rect x="170" y="15" width="20" height="20" fill="#86efac"/>
+    <rect x="150" y="35" width="20" height="20" fill="#f87171"/>
+    <rect x="150" y="55" width="20" height="20" fill="#f87171"/>
+  </g>
+  <!-- Object C (right) -->
+  <g stroke="#1f2937" stroke-width="1.2">
+    <rect x="275" y="95" width="20" height="20" fill="#86efac"/>
+    <rect x="255" y="115" width="20" height="20" fill="#f87171"/>
+    <rect x="275" y="115" width="20" height="20" fill="#f87171"/>
+  </g>
+  <!-- Arrows -->
+  <path d="M 78 96 Q 110 62 142 52" fill="none" stroke="#1f2937" stroke-width="1.4" marker-end="url(#a8)"/>
+  <path d="M 198 52 Q 230 62 262 96" fill="none" stroke="#1f2937" stroke-width="1.4" marker-end="url(#a8)"/>
+  <path d="M 80 120 Q 170 132 248 120" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#a8)"/>
+  <text x="102" y="65" font-family="serif" font-size="16" font-style="italic" fill="#111827">f</text>
+  <text x="234" y="65" font-family="serif" font-size="16" font-style="italic" fill="#111827">g</text>
+  <text x="170" y="148" text-anchor="middle" font-family="serif" font-size="15" font-style="italic" fill="#111827">g ∘ f</text>
+</svg>

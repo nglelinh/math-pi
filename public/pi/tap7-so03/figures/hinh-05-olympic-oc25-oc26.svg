@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" width="700" height="280">
+  <rect width="700" height="280" fill="#ffffff" rx="8"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1e293b">
+    <!-- Left: OC25 -->
+    <text x="175" y="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">OC25: Tam giác nhọn ABC nội tiếp Γ</text>
+    <circle cx="175" cy="148" r="88" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- C(165,61), A(112,208), B(242,205) -->
+    <polygon points="165,61 112,208 242,205" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- E on minor arc AC: (89,130), D on minor arc BC: (253,108) -->
+    <line x1="112" y1="208" x2="253" y2="108" stroke="#0f766e" stroke-width="1.5"/>
+    <line x1="242" y1="205" x2="89" y2="130" stroke="#0f766e" stroke-width="1.5"/>
+    <line x1="89" y1="130" x2="253" y2="108" stroke="#c2410c" stroke-width="1.8"/>
+    <line x1="165" y1="61" x2="89" y2="130" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <line x1="165" y1="61" x2="253" y2="108" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <circle cx="165" cy="61" r="3" fill="#1e293b"/><text x="165" y="51" text-anchor="middle" font-weight="bold">C</text>
+    <circle cx="112" cy="208" r="3" fill="#1e293b"/><text x="102" y="225" font-weight="bold">A</text>
+    <circle cx="242" cy="205" r="3" fill="#1e293b"/><text x="247" y="224" font-weight="bold">B</text>
+    <circle cx="89" cy="130" r="3" fill="#0f766e"/><text x="74" y="133" font-weight="bold" fill="#0f766e">E</text>
+    <circle cx="253" cy="108" r="3" fill="#0f766e"/><text x="262" y="108" font-weight="bold" fill="#0f766e">D</text>
+
+    <!-- Right: OC26 4x4 T-tetromino tiling -->
+    <line x1="350" y1="20" x2="350" y2="260" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="525" y="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">OC26: Phủ bảng 4×4 bằng 4 chữ T</text>
+    <g transform="translate(425,52)">
+      <!-- T1 (top-left, red): (0,0),(0,1),(0,2),(1,1) -> wait 4x4 T tiling:
+           T1 (red): (0,0),(1,0),(2,0),(1,1) in col,row -> (0,0),(0,1),(0,2),(1,1)
+           T2 (orange): (0,3),(1,3),(2,3),(1,2)
+           T3 (blue): (1,0),(2,0),(3,0),(2,1)? Let's use exact standard 4x4 T-tiling:
+           Row 0: A A A B
+           Row 1: C A B B
+           Row 2: C C D B
+           Row 3: C D D D
+           Check each T:
+           A: (0,0),(0,1),(0,2),(1,1) -> T!
+           B: (0,3),(1,3),(2,3),(1,2) -> T!
+           C: (1,0),(2,0),(3,0),(2,1) -> T!
+           D: (2,2),(3,1),(3,2),(3,3) -> T!
+      -->
+      <!-- Draw cells 48x48 -->
+      <rect x="0" y="0" width="48" height="48" fill="#ef4444" stroke="#1e293b"/>
+      <rect x="48" y="0" width="48" height="48" fill="#ef4444" stroke="#1e293b"/>
+      <rect x="96" y="0" width="48" height="48" fill="#ef4444" stroke="#1e293b"/>
+      <rect x="48" y="48" width="48" height="48" fill="#ef4444" stroke="#1e293b"/>
+
+      <rect x="144" y="0" width="48" height="48" fill="#3b82f6" stroke="#1e293b"/>
+      <rect x="144" y="48" width="48" height="48" fill="#3b82f6" stroke="#1e293b"/>
+      <rect x="144" y="96" width="48" height="48" fill="#3b82f6" stroke="#1e293b"/>
+      <rect x="96" y="48" width="48" height="48" fill="#3b82f6" stroke="#1e293b"/>
+
+      <rect x="0" y="48" width="48" height="48" fill="#f59e0b" stroke="#1e293b"/>
+      <rect x="0" y="96" width="48" height="48" fill="#f59e0b" stroke="#1e293b"/>
+      <rect x="0" y="144" width="48" height="48" fill="#f59e0b" stroke="#1e293b"/>
+      <rect x="48" y="96" width="48" height="48" fill="#f59e0b" stroke="#1e293b"/>
+
+      <rect x="96" y="96" width="48" height="48" fill="#10b981" stroke="#1e293b"/>
+      <rect x="48" y="144" width="48" height="48" fill="#10b981" stroke="#1e293b"/>
+      <rect x="96" y="144" width="48" height="48" fill="#10b981" stroke="#1e293b"/>
+      <rect x="144" y="144" width="48" height="48" fill="#10b981" stroke="#1e293b"/>
+      <rect x="0" y="0" width="192" height="192" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

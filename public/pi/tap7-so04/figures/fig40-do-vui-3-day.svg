@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" width="420" height="180">
+  <rect width="420" height="180" fill="#ffffff"/>
+  <!-- Left: 3 strings held in hand (represented by rounded rectangle grip) -->
+  <g stroke="#334155" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <!-- 3 strings -->
+    <path d="M 45,135 Q 75,90 105,40"/>
+    <path d="M 55,142 Q 80,95 120,46"/>
+    <path d="M 70,148 Q 88,100 128,62"/>
+  </g>
+  <!-- Hand grip -->
+  <rect x="68" y="82" width="28" height="24" rx="7" fill="#fde047" stroke="#ca8a04" stroke-width="1.5"/>
+  <!-- Arrow -->
+  <line x1="138" y1="92" x2="178" y2="92" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="178,87 188,92 178,97" fill="#1e293b"/>
+
+  <!-- Middle: Tied at top and bottom -->
+  <g stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M 205,135 Q 230,90 250,45"/>
+    <path d="M 218,140 Q 238,95 262,48"/>
+    <path d="M 232,145 Q 248,100 272,62"/>
+    <!-- Knot top & bottom -->
+    <circle cx="256" cy="52" r="5" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="212" cy="137" r="5" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+  </g>
+  <rect x="224" y="82" width="28" height="24" rx="7" fill="#fde047" stroke="#ca8a04" stroke-width="1.5"/>
+
+  <!-- Arrows to two outcomes -->
+  <line x1="286" y1="80" x2="322" y2="50" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="319,46 328,45 324,53" fill="#1e293b"/>
+  <line x1="286" y1="104" x2="322" y2="134" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="324,131 328,139 319,138" fill="#1e293b"/>
+
+  <!-- Outcome 1: One long chain of 3 -->
+  <g stroke="#334155" stroke-width="2" fill="none">
+    <path d="M 345,20 C 340,40 340,60 345,75"/>
+    <path d="M 358,20 C 362,40 362,60 358,75"/>
+    <path d="M 372,20 C 378,40 378,60 372,75"/>
+    <circle cx="351" cy="20" r="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+    <circle cx="365" cy="75" r="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+  </g>
+  <!-- Outcome 2: One loop of 2 + 1 separate -->
+  <g stroke="#334155" stroke-width="2" fill="none">
+    <path d="M 346,112 C 340,130 340,148 346,164"/>
+    <path d="M 358,112 C 364,130 364,148 358,164"/>
+    <path d="M 378,112 C 382,130 382,148 378,164"/>
+    <circle cx="352" cy="112" r="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+    <circle cx="352" cy="164" r="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+  </g>
+</svg>

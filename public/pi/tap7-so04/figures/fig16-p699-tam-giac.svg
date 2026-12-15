@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" width="360" height="340">
+  <rect width="360" height="340" fill="#ffffff"/>
+  <!-- Circle (O): center (210, 200), radius 105 -->
+  <!-- Triangle ABC: A=(195,96), B=(128,265), C=(295,260) -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <circle cx="210" cy="200" r="105"/>
+    <polygon points="195,96 128,265 295,260"/>
+    <!-- Altitudes BE, CF intersecting at H -->
+    <!-- Let's compute approximate realistic positions: B=(128,265), C=(295,260), A=(195,96) -->
+    <!-- Altitude from B to AC: AC vector (100, 164). H=(188,215), E=(228,150), F=(168,164) -->
+    <line x1="128" y1="265" x2="228" y2="150"/>
+    <line x1="295" y1="260" x2="168" y2="164"/>
+    <!-- P symmetric to B wrt F: P=(208, 63)? Wait: F=(168,164), B=(128,265) -> P=(208, 63). Let's place P inside/near upper part like PDF: A=(205,105), B=(128,265), C=(295,260), F=(163,192) -> P=(198,119) wait on p-31 P is below A inside triangle! Wait: if B is obtuse or acute? In p-31, P is on AB extended? No, P is on segment AF? If P is symmetric to B wrt F, then F is midpoint of BP. On p-31, P is between A and F! Because F is closer to B than to A. Let's place A=(205,97), B=(125,260), C=(305,255). -->
+    <!-- If F=(158, 193), P = 2F - B = (191, 126) which is between A and F! -->
+    <!-- If E=(248, 165), C=(305, 255), Q = 2E - C = (191, 75) which is above A on CA extended! Matches p-31.png! -->
+    <!-- H intersection of BE and CF: line BE from (125,260) to (248,165); line CF from (305,255) to (158,193) -> H=(190,208) -->
+    <line x1="190" y1="208" x2="191" y2="126"/>
+    <line x1="190" y1="208" x2="191" y2="75"/>
+    <!-- HP meets AC at M? Wait: on p-31, HP meets AC at M, HQ meets AB at N. Line through H=(190,208) and P=(182,126) -> extended upward meets AC extended at M; HQ meets AB at N. -->
+    <line x1="195" y1="96" x2="168" y2="48" stroke-dasharray="4 3"/>
+    <line x1="190" y1="208" x2="165" y2="42"/>
+    <line x1="190" y1="208" x2="178" y2="75"/>
+    <!-- Dashed circle through M, N, P, Q with center on HK -->
+    <circle cx="132" cy="145" r="78" stroke-dasharray="5 4"/>
+    <line x1="212" y1="258" x2="132" y2="145" stroke-dasharray="4 4"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="215" cy="195" r="2.2"/>
+    <circle cx="132" cy="145" r="2.2"/>
+    <circle cx="212" cy="258" r="2.2"/>
+    <circle cx="190" cy="208" r="2.2"/>
+    <circle cx="182" cy="140" r="2.2"/>
+    <circle cx="165" cy="65" r="2.2"/>
+    <circle cx="176" cy="95" r="2.2"/>
+    <circle cx="168" cy="168" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="206" y="102">A</text>
+    <text x="114" y="275">B</text>
+    <text x="299" y="272">C</text>
+    <text x="220" y="192">O</text>
+    <text x="184" y="226">H</text>
+    <text x="234" y="152">E</text>
+    <text x="150" y="176">F</text>
+    <text x="210" y="275">K</text>
+    <text x="190" y="145">P</text>
+    <text x="154" y="55">Q</text>
+    <text x="180" y="88">M</text>
+    <text x="154" y="162">N</text>
+  </g>
+</svg>

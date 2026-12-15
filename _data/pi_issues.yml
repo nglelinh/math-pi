@@ -5014,3 +5014,353 @@ issues:
     title: Đố vui và Lời giải, đáp án
     pages: 60, 63–64
     url: /pi/tap7-so01-02/do-vui-va-loi-giai-dap-an/
+- slug: tap7-so03
+  volume: 7
+  issue: '3'
+  year: 2023
+  label: Tập 7 · Số 3
+  title: Tạp chí Pi — Tập 7 · Số 3 (Tháng 3/2023)
+  pages: '68'
+  cover: /public/pi/tap7-so03/photos/cover.webp
+  url: /pi/tap7-so03/
+  articles:
+  - slug: 01-nghe-trac-dia-thoi-la-ma-co-dai
+    section: Toán học và cuộc sống
+    title: Nghề trắc địa thời La Mã cổ đại
+    pages: 2–9
+    url: /pi/tap7-so03/nghe-trac-dia-thoi-la-ma-co-dai/
+  - slug: 02-mot-chung-minh-dep-6-trang-mo-ra-su-xuat-hien-cua-cau-truc-ngau-nhien
+    section: Đường vào Toán học
+    title: Một chứng minh đẹp 6 trang mở ra sự xuất hiện của cấu trúc ngẫu nhiên
+    pages: 10–15
+    url: /pi/tap7-so03/mot-chung-minh-dep-6-trang-mo-ra-su-xuat-hien-cua-cau-truc-ngau-nhien/
+  - slug: 03-mot-cuoc-tham-van-dac-biet
+    section: Toán của Bi
+    title: Một cuộc thẩm vấn đặc biệt
+    pages: 16, 60
+    url: /pi/tap7-so03/mot-cuoc-tham-van-dac-biet/
+  - slug: 04-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi & Lời giải số 11/2022
+    pages: 17–20
+    url: /pi/tap7-so03/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 05-double-counting
+    section: Toán của Bi
+    title: Double Counting
+    pages: 21–22
+    url: /pi/tap7-so03/double-counting/
+  - slug: 06-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P681–P690) & Giải bài kỳ trước (P651–P660)
+    pages: 24–36
+    url: /pi/tap7-so03/thach-thuc-toan-hoc/
+  - slug: 07-mot-so-bai-toan-trong-cuoc-thi-chon-lop-4-umc-nam-2020
+    section: Các kỳ thi Toán
+    title: Một số bài toán trong cuộc thi chọn lớp 4 UMC năm 2020
+    pages: 38–41
+    url: /pi/tap7-so03/mot-so-bai-toan-trong-cuoc-thi-chon-lop-4-umc-nam-2020/
+  - slug: 08-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc Toán Olympic (Olympic Trẻ Canada 2022 & Khối Pháp ngữ 2022)
+    pages: 42–43
+    url: /pi/tap7-so03/goc-toan-olympic/
+  - slug: 09-tinh-so-pi-xua-va-nay-phan-1
+    section: Lịch sử Toán học
+    title: 'Tính số Pi: Xưa và nay — Phần I: Tính số Pi – Xưa'
+    pages: 44–51
+    url: /pi/tap7-so03/tinh-so-pi-xua-va-nay-phan-1/
+  - slug: 10-nobel-y-hoc-2022-phan-2-tai-sao-loai-nguoi-song-sot
+    section: Tìm hiểu Khoa học
+    title: 'Nobel y học 2022 — Phần II: Tại sao loài người sống sót'
+    pages: 52–60
+    url: /pi/tap7-so03/nobel-y-hoc-2022-phan-2-tai-sao-loai-nguoi-song-sot/
+  - slug: 11-hau-chong-xe
+    section: Góc cờ
+    title: Hậu chống Xe
+    pages: 61–63
+    url: /pi/tap7-so03/hau-chong-xe/
+  - slug: 12-do-vui-va-ban-bien-tap
+    section: Đố vui & Ban biên tập
+    title: Đố vui (Tiết mục múa nón) & Ban biên tập
+    pages: 60, 64, bìa trong
+    url: /pi/tap7-so03/do-vui-va-ban-bien-tap/
+- slug: tap7-so04
+  volume: 7
+  issue: '4'
+  year: 2023
+  label: Tập 7 · Số 4
+  title: Tạp chí Pi — Tập 7 · Số 4 (Tháng 4/2023)
+  pages: '68'
+  cover: /public/pi/tap7-so04/photos/cover.webp
+  url: /pi/tap7-so04/
+  articles:
+  - slug: 01-tranh-kham-thiele
+    section: Toán học và Cuộc sống
+    title: Tranh khảm Thiele
+    pages: 2–7
+    url: /pi/tap7-so04/tranh-kham-thiele/
+  - slug: 02-ly-thuyet-pham-tru-vo-cuc-mang-lai-tam-nhin-tu-tren-xuong-duoi-cho-toan-hoc
+    section: Đường vào Toán học
+    title: Lý thuyết phạm trù vô cực mang lại tầm nhìn “Từ trên xuống dưới” cho toán học
+    pages: 8–17
+    url: /pi/tap7-so04/ly-thuyet-pham-tru-vo-cuc-mang-lai-tam-nhin-tu-tren-xuong-duoi-cho-toan-hoc/
+  - slug: 03-danh-ngon-toan-hoc-khong-co-con-duong-hoang-gia-dan-toi-hinh-hoc
+    section: Quán Toán
+    title: Danh ngôn Toán học “Không có con đường hoàng gia dẫn tới hình học” (Euclid)
+    pages: 18–19
+    url: /pi/tap7-so04/danh-ngon-toan-hoc-khong-co-con-duong-hoang-gia-dan-toi-hinh-hoc/
+  - slug: 04-su-that-duoc-lam-ro
+    section: Toán của Bi
+    title: Sự thật được làm rõ
+    pages: '20'
+    url: /pi/tap7-so04/su-that-duoc-lam-ro/
+  - slug: 05-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: '21'
+    url: /pi/tap7-so04/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 06-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 12 năm 2022)
+    pages: 22–24
+    url: /pi/tap7-so04/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-translation-is-fun
+    section: Toán của Bi
+    title: Translation is fun
+    pages: 25-27
+    url: /pi/tap7-so04/translation-is-fun/
+  - slug: 08-thach-thuc-toan-hoc-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Thách thức kỳ này (P691–P700)
+    pages: 28-29
+    url: /pi/tap7-so04/thach-thuc-toan-hoc-de-ra-ky-nay/
+  - slug: 09-thach-thuc-toan-hoc-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P661–P670)
+    pages: 29-38
+    url: /pi/tap7-so04/thach-thuc-toan-hoc-giai-bai-ky-truoc/
+  - slug: 10-olympic-toan-mat-xco-va
+    section: Các kỳ thi Toán
+    title: Olympic Toán Mát-xcơ-va
+    pages: 39-41
+    url: /pi/tap7-so04/olympic-toan-mat-xco-va/
+  - slug: 11-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc Toán Olympic
+    pages: 42-43
+    url: /pi/tap7-so04/goc-toan-olympic/
+  - slug: 12-giai-thuong-abel-nam-2023
+    section: Đời sống Toán học
+    title: Giải thưởng Abel năm 2023
+    pages: 44-45
+    url: /pi/tap7-so04/giai-thuong-abel-nam-2023/
+  - slug: 13-tim-hieu-ve-hien-tuong-cong-huong
+    section: Tìm hiểu Khoa học
+    title: Tìm hiểu về hiện tượng cộng hưởng
+    pages: 46-53
+    url: /pi/tap7-so04/tim-hieu-ve-hien-tuong-cong-huong/
+  - slug: 14-cac-nha-toan-hoc-hy-lap-phan-iv-tu-plato-den-euclid
+    section: Lịch sử Toán học
+    title: 'Các nhà Toán học Hy Lạp từ Pythagoras tới Euclid (Thế kỷ V đến thế kỷ III trước Công nguyên) — Phần IV: Từ Plato đến Euclid'
+    pages: 54-60
+    url: /pi/tap7-so04/cac-nha-toan-hoc-hy-lap-phan-iv-tu-plato-den-euclid/
+  - slug: 15-tan-phao-chot-mot-so-diem-can-luu-y
+    section: Góc Cờ
+    title: Tàn Pháo Chốt – Một số điểm cần lưu ý
+    pages: 61-63
+    url: /pi/tap7-so04/tan-phao-chot-mot-so-diem-can-luu-y/
+  - slug: 16-do-vui
+    section: Đố vui
+    title: Đố vui
+    pages: '64'
+    url: /pi/tap7-so04/do-vui/
+- slug: tap7-so05
+  volume: 7
+  issue: '5'
+  year: 2023
+  label: Tập 7 · Số 5
+  title: Tạp chí Pi — Tập 7 · Số 5 (Tháng 5/2023)
+  pages: '68'
+  cover: /public/pi/tap7-so05/photos/cover.webp
+  url: /pi/tap7-so05/
+  articles:
+  - slug: 01-topo-so-hoc-so-nguyen-to-giong-nut-nhu-the-nao-phan-i
+    section: Đường vào Toán học
+    title: 'Tôpô số học: Số nguyên tố giống nút như thế nào? (Phần I)'
+    pages: 2–7
+    url: /pi/tap7-so05/topo-so-hoc-so-nguyen-to-giong-nut-nhu-the-nao-phan-i/
+  - slug: 02-nhung-cau-noi-cuoi-cung-huyen-thoai-cua-archimedes
+    section: Quán Toán
+    title: Những câu nói cuối cùng huyền thoại của Archimedes
+    pages: 8–9
+    url: /pi/tap7-so05/nhung-cau-noi-cuoi-cung-huyen-thoai-cua-archimedes/
+  - slug: 03-bai-toan-thap-ha-noi
+    section: Quán Toán
+    title: Bài toán tháp Hà Nội
+    pages: 10–11
+    url: /pi/tap7-so05/bai-toan-thap-ha-noi/
+  - slug: 04-gelfand-noi-ve-toan-hoc
+    section: Quán Toán
+    title: Gelfand nói về Toán học
+    pages: 12–13
+    url: /pi/tap7-so05/gelfand-noi-ve-toan-hoc/
+  - slug: 05-mot-chuyen-tham-trien-lam
+    section: Toán của Bi
+    title: Một chuyến thăm triển lãm
+    pages: '14'
+    url: /pi/tap7-so05/mot-chuyen-tham-trien-lam/
+  - slug: 06-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 14–15
+    url: /pi/tap7-so05/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-1-2-nam-2023
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 1-2 năm 2023)
+    pages: 16–17
+    url: /pi/tap7-so05/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-1-2-nam-2023/
+  - slug: 08-viewing-animals-via-venn-diagram
+    section: Toán của Bi
+    title: Viewing animals via Venn diagram
+    pages: 18–19
+    url: /pi/tap7-so05/viewing-animals-via-venn-diagram/
+  - slug: 09-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Đề ra kỳ này
+    pages: 20–21
+    url: /pi/tap7-so05/de-ra-ky-nay/
+  - slug: 10-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước
+    pages: 21–33
+    url: /pi/tap7-so05/giai-bai-ky-truoc/
+  - slug: 11-ky-thi-chon-hoc-sinh-gioi-quoc-gia-thpt-mon-toan-nam-hoc-2022-2023
+    section: Các kỳ thi Toán
+    title: Kỳ thi chọn học sinh giỏi quốc gia THPT môn Toán năm học 2022-2023
+    pages: 34–37
+    url: /pi/tap7-so05/ky-thi-chon-hoc-sinh-gioi-quoc-gia-thpt-mon-toan-nam-hoc-2022-2023/
+  - slug: 12-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc Toán Olympic
+    pages: 38–39
+    url: /pi/tap7-so05/goc-toan-olympic/
+  - slug: 13-chung-ket-va-trao-giai-cuoc-thi-bai-giang-va-bai-viet-ve-toan-hoc-mang-ten-hoang-tuy-lan-thu-hai
+    section: Đời sống Toán học
+    title: Chung kết và trao giải cuộc thi "Bài giảng và bài viết về Toán học, mang tên Hoàng Tụy" lần thứ hai
+    pages: 40–43
+    url: /pi/tap7-so05/chung-ket-va-trao-giai-cuoc-thi-bai-giang-va-bai-viet-ve-toan-hoc-mang-ten-hoang-tuy-lan-thu-hai/
+  - slug: 14-lam-the-nao-de-can-trai-dat
+    section: Tìm hiểu Khoa học
+    title: Làm thế nào để cân Trái Đất?
+    pages: 44–51
+    url: /pi/tap7-so05/lam-the-nao-de-can-trai-dat/
+  - slug: 15-cac-nha-toan-hoc-hy-lap-bai-4-euclid
+    section: Lịch sử Toán học
+    title: 'Các nhà Toán học Hy Lạp - Bài 4: Euclid'
+    pages: 52–60
+    url: /pi/tap7-so05/cac-nha-toan-hoc-hy-lap-bai-4-euclid/
+  - slug: 16-hau-chong-cac-quan-nhe
+    section: Góc cờ
+    title: Hậu chống các quân nhẹ
+    pages: 61–63
+    url: /pi/tap7-so05/hau-chong-cac-quan-nhe/
+  - slug: 17-do-vui
+    section: Đố vui
+    title: Đố vui
+    pages: '64'
+    url: /pi/tap7-so05/do-vui/
+- slug: tap7-so06
+  volume: 7
+  issue: '6'
+  year: 2023
+  label: Tập 7 · Số 6
+  title: Tạp chí Pi — Tập 7 · Số 6 (Tháng 6/2023)
+  pages: '68'
+  cover: /public/pi/tap7-so06/photos/cover.webp
+  url: /pi/tap7-so06/
+  articles:
+  - slug: 01-topo-so-hoc-so-nguyen-to-giong-nut-nhu-the-nao-phan-2
+    section: Đường vào Toán học
+    title: 'Tôpô số học: Số nguyên tố giống nút như thế nào? (Phần II)'
+    pages: 2–9
+    url: /pi/tap7-so06/topo-so-hoc-so-nguyen-to-giong-nut-nhu-the-nao-phan-2/
+  - slug: 02-chiec-coc-pythagoras
+    section: Quán Toán
+    title: Chiếc cốc Pythagoras
+    pages: 10–11
+    url: /pi/tap7-so06/chiec-coc-pythagoras/
+  - slug: 03-mot-so-bai-toan-ve-to-hop-dem-trong-cac-ky-thi-hsg-thcs-phan-1
+    section: Toán của Bi
+    title: Một số bài toán về tổ hợp đếm trong các kỳ thi học sinh giỏi cấp THCS (Phần I)
+    pages: 12–15
+    url: /pi/tap7-so06/mot-so-bai-toan-ve-to-hop-dem-trong-cac-ky-thi-hsg-thcs-phan-1/
+  - slug: 04-tham-tu-va-50-ten-cuop
+    section: Toán của Bi
+    title: Thám tử và 50 tên cướp
+    pages: '16'
+    url: /pi/tap7-so06/tham-tu-va-50-ten-cuop/
+  - slug: 05-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 16–17
+    url: /pi/tap7-so06/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 06-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-3-2023
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 3 năm 2023)
+    pages: 18–20
+    url: /pi/tap7-so06/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-3-2023/
+  - slug: 07-cung-choi-voi-cac-hinh-doi-xung
+    section: Toán của Bi
+    title: Cùng chơi với các hình đối xứng
+    pages: 21–22
+    url: /pi/tap7-so06/cung-choi-voi-cac-hinh-doi-xung/
+  - slug: 08-venn-diagrams
+    section: Maths & English
+    title: Venn Diagrams
+    pages: 23–25
+    url: /pi/tap7-so06/venn-diagrams/
+  - slug: 09-de-ra-ky-nay-p711-p720
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P711–P720)
+    pages: 26–27
+    url: /pi/tap7-so06/de-ra-ky-nay-p711-p720/
+  - slug: 10-giai-bai-ky-truoc-p681-p690
+    section: Thách thức toán học
+    title: Giải bài kỳ trước (P681, P683, P684, P686–P689)
+    pages: 25, 28–33
+    url: /pi/tap7-so06/giai-bai-ky-truoc-p681-p690/
+  - slug: 11-bo-de-hai-doan-thang-va-mot-so-ung-dung
+    section: Học cùng Pi
+    title: Bổ đề hai đoạn thẳng và một số ứng dụng
+    pages: 34–43
+    url: /pi/tap7-so06/bo-de-hai-doan-thang-va-mot-so-ung-dung/
+  - slug: 12-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc Toán Olympic (OC34–OC36, OC43–OC45)
+    pages: 44–45
+    url: /pi/tap7-so06/goc-toan-olympic/
+  - slug: 13-day-toan-viec-dau-tien-la-day-toan
+    section: Diễn đàn Dạy và Học Toán
+    title: Dạy Toán, việc đầu tiên là dạy Toán!
+    pages: 46–48
+    url: /pi/tap7-so06/day-toan-viec-dau-tien-la-day-toan/
+  - slug: 14-sofia-kovalevskaya-mot-nha-tho-trong-tam-hon
+    section: Lịch sử Toán học
+    title: Sofia Kovalevskaya - Một nhà thơ trong tâm hồn
+    pages: 50–54
+    url: /pi/tap7-so06/sofia-kovalevskaya-mot-nha-tho-trong-tam-hon/
+  - slug: 15-nguyen-ly-pascal-ve-ap-suat-trong-long-chat-long
+    section: Tìm hiểu khoa học
+    title: Nguyên lý Pascal về áp suất trong lòng chất lỏng
+    pages: 55–61
+    url: /pi/tap7-so06/nguyen-ly-pascal-ve-ap-suat-trong-long-chat-long/
+  - slug: 16-quan-va-the
+    section: Góc cờ
+    title: Quân và thế
+    pages: 62–64
+    url: /pi/tap7-so06/quan-va-the/
+  - slug: 17-do-vui-va-loi-giai-dap-an
+    section: Đố vui & Lời giải, đáp án
+    title: Đố vui và Lời giải, đáp án
+    pages: 9, 66
+    url: /pi/tap7-so06/do-vui-va-loi-giai-dap-an/
