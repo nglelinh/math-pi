@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 190" width="330" height="190">
+  <style>text { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #111; } .lbl { font-style: italic; font-weight: bold; } .cap { font-style: italic; font-size: 12px; }</style>
+  <line x1="20" y1="22" x2="310" y2="22" stroke="#b91c1c" stroke-width="1.1"/>
+  <line x1="20" y1="95" x2="310" y2="95" stroke="#b91c1c" stroke-width="1.1"/>
+  <line x1="20" y1="168" x2="310" y2="168" stroke="#b91c1c" stroke-width="1.1"/>
+  <polygon points="217.6,121.2 174.7,157.2 122.1,138.0 112.4,82.8 155.3,46.8 207.9,66.0" fill="#93c5fd" fill-opacity="0.75" stroke="#111" stroke-width="1.4"/>
+  <circle cx="217.6" cy="121.2" r="2.3" fill="#b91c1c" stroke="#111" stroke-width="0.7"/>
+  <circle cx="174.7" cy="157.2" r="2.3" fill="#b91c1c" stroke="#111" stroke-width="0.7"/>
+  <circle cx="122.1" cy="138.0" r="2.3" fill="#b91c1c" stroke="#111" stroke-width="0.7"/>
+  <circle cx="112.4" cy="82.8" r="2.3" fill="#b91c1c" stroke="#111" stroke-width="0.7"/>
+  <circle cx="155.3" cy="46.8" r="2.3" fill="#b91c1c" stroke="#111" stroke-width="0.7"/>
+  <circle cx="207.9" cy="66.0" r="2.3" fill="#b91c1c" stroke="#111" stroke-width="0.7"/>
+</svg>

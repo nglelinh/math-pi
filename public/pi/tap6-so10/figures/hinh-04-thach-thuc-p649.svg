@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="600" height="360" fill="#ffffff"/>
+  <text x="300" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Hình minh họa bài P649</text>
+  <!-- Triangle A(250,55), B(110,265), C(470,265) -->
+  <!-- Circle through B(110,265), C(470,265): center (290, 215), R = sqrt(180^2 + 50^2) = 186.8 -->
+  <circle cx="290" cy="215" r="186.8" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <polygon points="250,55 110,265 470,265" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- D on BC: (320, 265) -->
+  <line x1="250" y1="55" x2="320" y2="265" stroke="#059669" stroke-width="1.5"/>
+  <!-- Approximate intersections E on AB, F on AC -->
+  <!-- E approx (168, 178), F approx (406, 204) -->
+  <line x1="110" y1="265" x2="168" y2="178" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="110" y1="265" x2="406" y2="204" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- Actually BE goes from B to E, wait: G = BE cap AD? In P649, E on AB, F on AC, wait: BE is AB! -->
+  <!-- Let's check P649 text: G is intersection of BF and AD (not BE)! -->
+  <!-- BF from B(110,265) to F(406,204) meets AD at G -->
+  <!-- Let's compute G = intersection of BF and AD: A(250,55)->D(320,265) and B(110,265)->F(406,204) -->
+  <!-- Line AD: x = 250 + 70t, y = 55 + 210t. Line BF: y = 265 - (61/296)(x-110) -->
+  <!-- At t=0.81: x=306.7, y=225.1 -->
+  <line x1="168" y1="178" x2="406" y2="204" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="168" y1="178" x2="307" y2="225" stroke="#ef4444" stroke-width="1.8"/>
+
+  <circle cx="250" cy="55" r="4" fill="#1e293b"/>
+  <circle cx="110" cy="265" r="4" fill="#1e293b"/>
+  <circle cx="470" cy="265" r="4" fill="#1e293b"/>
+  <circle cx="320" cy="265" r="4" fill="#059669"/>
+  <circle cx="168" cy="178" r="4" fill="#2563eb"/>
+  <circle cx="406" cy="204" r="4" fill="#2563eb"/>
+  <circle cx="307" cy="225" r="4" fill="#ef4444"/>
+
+  <text x="250" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">A</text>
+  <text x="95" y="275" font-size="13" font-weight="700" fill="#1e293b">B</text>
+  <text x="478" y="275" font-size="13" font-weight="700" fill="#1e293b">C</text>
+  <text x="320" y="284" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">D</text>
+  <text x="150" y="176" font-size="13" font-weight="700" fill="#2563eb">E</text>
+  <text x="415" y="204" font-size="13" font-weight="700" fill="#2563eb">F</text>
+  <text x="315" y="220" font-size="13" font-weight="700" fill="#ef4444">G</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180">
+  <style>text { font-family: "Times New Roman", Times, serif; font-size: 12px; fill: #111; } .lbl { font-weight: bold; } .cap { font-style: italic; font-size: 12px; }</style>
+
+  <circle cx="130" cy="95" r="68" fill="none" stroke="#111" stroke-width="1.5"/>
+  <!-- Ruler strip tilted -->
+  <polygon points="35,112 225,52 238,94 48,154" fill="#cbd5e1" fill-opacity="0.45" stroke="#111" stroke-width="1.2"/>
+  <!-- Intersections A, B, C, D -->
+  <line x1="65" y1="102" x2="188" y2="110" stroke="#111" stroke-width="1.1"/>
+  <line x1="78" y1="145" x2="175" y2="68" stroke="#111" stroke-width="1.1"/>
+  <circle cx="122" cy="106" r="2.3" fill="#b91c1c"/>
+  <text x="54" y="102" class="lbl">A</text>
+  <text x="192" y="114" class="lbl">B</text>
+  <text x="120" y="122" class="lbl">Z</text>
+</svg>

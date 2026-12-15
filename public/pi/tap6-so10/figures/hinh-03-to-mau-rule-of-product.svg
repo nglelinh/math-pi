@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="100%" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="640" height="280" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Bài toán tô màu bản đồ (Rule of Product)</text>
+  <g transform="translate(80, 50)">
+    <rect x="0" y="0" width="220" height="190" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+    <!-- Left strip A -->
+    <rect x="0" y="0" width="55" height="190" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+    <!-- Right strip E -->
+    <rect x="165" y="0" width="55" height="190" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
+    <!-- Middle top B, mid C, bot D -->
+    <rect x="55" y="0" width="110" height="63" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="55" y="63" width="110" height="64" fill="#fee2e2" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="55" y="127" width="110" height="63" fill="#ede9fe" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="27" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">A</text>
+    <text x="110" y="37" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">B</text>
+    <text x="110" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">C</text>
+    <text x="110" y="164" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">D</text>
+    <text x="192" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">E</text>
+  </g>
+  <g transform="translate(340, 65)">
+    <rect x="0" y="0" width="260" height="160" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="16" y="28" font-size="13" font-weight="700" fill="#1e293b">Tô 3 màu (kề nhau khác màu):</text>
+    <text x="16" y="54" font-size="12" fill="#334155">• Miền A: 3 cách chọn</text>
+    <text x="16" y="76" font-size="12" fill="#334155">• Miền B (khác A): 2 cách</text>
+    <text x="16" y="98" font-size="12" fill="#334155">• Miền C (khác A, B): 1 cách?</text>
+    <text x="16" y="122" font-size="12" fill="#334155">Tổng số cách tô: 3 × 2⁴ = 48</text>
+    <text x="16" y="144" font-size="11" fill="#64748b">(khi tô theo thứ tự A → B → C → D → E)</text>
+  </g>
+</svg>

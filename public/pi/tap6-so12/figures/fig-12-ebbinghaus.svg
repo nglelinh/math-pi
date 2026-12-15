@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 180" width="340" height="180">
+  <rect width="340" height="180" fill="#ffffff"/>
+  <circle cx="90" cy="90" r="12" fill="#0f172a"/>
+  <circle cx="136.0" cy="90.0" r="20" fill="#94a3b8"/>
+  <circle cx="113.0" cy="129.8" r="20" fill="#94a3b8"/>
+  <circle cx="67.0" cy="129.8" r="20" fill="#94a3b8"/>
+  <circle cx="44.0" cy="90.0" r="20" fill="#94a3b8"/>
+  <circle cx="67.0" cy="50.2" r="20" fill="#94a3b8"/>
+  <circle cx="113.0" cy="50.2" r="20" fill="#94a3b8"/>
+  <circle cx="250" cy="90" r="12" fill="#0f172a"/>
+  <circle cx="278.0" cy="90.0" r="7" fill="#94a3b8"/>
+  <circle cx="269.8" cy="109.8" r="7" fill="#94a3b8"/>
+  <circle cx="250.0" cy="118.0" r="7" fill="#94a3b8"/>
+  <circle cx="230.2" cy="109.8" r="7" fill="#94a3b8"/>
+  <circle cx="222.0" cy="90.0" r="7" fill="#94a3b8"/>
+  <circle cx="230.2" cy="70.2" r="7" fill="#94a3b8"/>
+  <circle cx="250.0" cy="62.0" r="7" fill="#94a3b8"/>
+  <circle cx="269.8" cy="70.2" r="7" fill="#94a3b8"/>
+</svg>

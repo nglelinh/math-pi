@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <rect width="280" height="210" fill="#ffffff"/>
+
+  <circle cx="120" cy="110" r="45" fill="none" stroke="#991b1b" stroke-width="1.5"/>
+  <line x1="20" y1="100" x2="260" y2="122" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <path d="M 35,101 C 60,90 100,110 120,110 C 145,110 180,85 160,55 C 140,30 110,60 120,110 C 130,160 175,185 250,155" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="120" cy="110" r="2.5" fill="#1e293b"/>
+  <text x="112" y="103" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">O</text>
+  <text x="122" y="58" font-family="serif" font-size="11" fill="#1e293b">P₁</text>
+  <text x="168" y="114" font-family="serif" font-size="11" fill="#1e293b">P₂</text>
+  <text x="128" y="166" font-family="serif" font-size="11" fill="#1e293b">P₃</text>
+  <text x="64" y="96" font-family="serif" font-size="11" fill="#1e293b">P₄</text>
+  <text x="172" y="45" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">A</text>
+  <text x="178" y="182" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">B</text>
+
+</svg>

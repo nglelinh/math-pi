@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<rect width="240" height="240" fill="#fff"/>
+<defs><marker id="ax" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#7f1d1d"/></marker></defs>
+<path d="M55,45 Q120,325 185,45" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+<ellipse cx="120" cy="45" rx="65" ry="18" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+<path d="M74,115 A46,13 0 0,0 166,115" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<path d="M74,115 A46,13 0 0,1 166,115" fill="none" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+<line x1="120" y1="185" x2="120" y2="18" stroke="#7f1d1d" stroke-width="1.2" marker-end="url(#ax)"/>
+<line x1="50" y1="185" x2="215" y2="185" stroke="#7f1d1d" stroke-width="1.2" marker-end="url(#ax)"/>
+<line x1="120" y1="185" x2="88" y2="222" stroke="#7f1d1d" stroke-width="1.2" marker-end="url(#ax)"/>
+<circle cx="120" cy="185" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.3"/>
+<text x="126" y="22" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">z</text>
+<text x="218" y="189" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">x</text>
+<text x="80" y="232" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">y</text>
+<text x="128" y="198" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O</text>
+</svg>

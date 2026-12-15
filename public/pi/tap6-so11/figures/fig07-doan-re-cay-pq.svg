@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 145" width="310" height="145">
+  <style>text { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #111; } .lbl { font-style: italic; font-weight: bold; } .cap { font-style: italic; font-size: 12px; }</style>
+
+  <line x1="45" y1="42" x2="265" y2="112" stroke="#111" stroke-width="1.6"/>
+  <line x1="88" y1="68" x2="132" y2="38" stroke="#111" stroke-width="1.6"/>
+  <circle cx="45" cy="42" r="2.2" fill="#111"/>
+  <circle cx="265" cy="112" r="2.2" fill="#111"/>
+  <circle cx="88" cy="68" r="2.2" fill="#111"/>
+  <circle cx="132" cy="38" r="2.2" fill="#111"/>
+  <circle cx="110" cy="53" r="2.2" fill="#111"/>
+  <!-- Dashed bounding box -->
+  <path d="M 45,22 L 265,92 A 20,20 0 0 1 265,132 L 45,62 A 20,20 0 0 1 45,22 Z" fill="none" stroke="#111" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="32" y="42" class="lbl">M</text>
+  <text x="270" y="118" class="lbl">N</text>
+  <text x="82" y="82" class="lbl">P</text>
+  <text x="135" y="36" class="lbl">Q</text>
+  <text x="114" y="65" class="lbl">D</text>
+  <text x="100" y="42" style="font-size:11px">ΔR</text>
+  <text x="155" y="92" class="lbl">h</text>
+  <text x="165" y="66" style="font-size:11px">ΔR</text>
+</svg>
