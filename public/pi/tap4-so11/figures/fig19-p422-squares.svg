@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215" width="460" height="215">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="22" width="72" height="120" fill="#3f6212" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="92" y="22" width="96" height="96" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="92" y="118" width="24" height="24" fill="#b91c1c" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="20" y="142" width="48" height="48" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="68" y="142" width="48" height="48" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="116" y="118" width="72" height="72" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="250" y="22" width="72" height="120" fill="#3f6212" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="322" y="22" width="96" height="96" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="322" y="118" width="24" height="24" fill="#b91c1c" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="250" y="142" width="48" height="48" fill="#92400e" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="298" y="142" width="48" height="48" fill="#a855f7" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="346" y="118" width="72" height="72" fill="#facc15" stroke="#0f172a" stroke-width="1.4"/>
+<text x="286.0" y="16" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">2x-9</text>
+<text x="370" y="16" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">x+3</text>
+<text x="244" y="82.0" text-anchor="end" font-family="serif" font-style="italic" font-size="12">x+6</text>
+<text x="424" y="70" text-anchor="start" font-family="serif" font-style="italic" font-size="12">x+3</text>
+<text x="424" y="154.0" text-anchor="start" font-family="serif" font-style="italic" font-size="12">x</text>
+<text x="244" y="166" text-anchor="end" font-family="serif" font-style="italic" font-size="12">x-3</text>
+<text x="274" y="204" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">x-3</text>
+<text x="322" y="204" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">x-3</text>
+<text x="382.0" y="204" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">x</text>
+</svg>

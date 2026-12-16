@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="87.2" y="30" width="172.8" height="110" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+<polyline points="87.2,140.0 87.2,139.9 87.2,139.7 87.2,139.4 87.3,138.9 87.4,138.3 87.5,137.5 87.6,136.7 87.8,135.7 88.0,134.5 88.3,133.3 88.7,131.9 89.2,130.4 89.7,128.8 90.3,127.1 91.0,125.2 91.8,123.3 92.6,121.3 93.6,119.2 94.7,117.0 95.9,114.7 97.3,112.4 98.7,109.9 100.3,107.5 102.0,104.9 103.8,102.3 105.7,99.7 107.8,97.0 110.0,94.3 112.4,91.6 114.9,88.9 117.5,86.1 120.2,83.4 123.1,80.6 126.2,77.9 129.3,75.2 132.7,72.5 136.1,69.8 139.7,67.2 143.4,64.6 147.2,62.1 151.2,59.6 155.2,57.2 159.4,54.9 163.7,52.6 168.2,50.5 172.7,48.4 177.3,46.4 182.1,44.4 186.9,42.6 191.8,40.9 196.8,39.3 201.9,37.9 207.0,36.5 212.2,35.3 217.5,34.2 222.8,33.2 228.2,32.3 233.6,31.6 239.0,31.0 244.5,30.6 249.9,30.2 255.4,30.0 260.9,30.0" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<line x1="87.2" y1="140" x2="260" y2="30" stroke="#0f172a" stroke-width="1.2"/>
+<path d="M 260,30 A 55,55 0 0,0 260,140" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M 205,30 A 55,55 0 0,0 205,140" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+<path d="M 140,30 A 55,55 0 0,0 140,140" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="158" y1="52" x2="260" y2="52" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="94" y1="118" x2="260" y2="118" stroke="#0f172a" stroke-width="1.1"/>
+<text x="80" y="154" font-family="serif" font-size="12">A</text>
+<text x="263" y="28" font-family="serif" font-size="12">C</text>
+<text x="263" y="148" font-family="serif" font-size="12">F</text>
+<text x="264" y="88" font-family="serif" font-size="12">G</text>
+<text x="264" y="55" font-family="serif" font-size="12">H</text>
+<text x="264" y="122" font-family="serif" font-size="12">I</text>
+<text x="135" y="24" font-family="serif" font-size="12">M</text>
+<text x="200" y="24" font-family="serif" font-size="12">O</text>
+<text x="135" y="154" font-family="serif" font-size="12">N</text>
+<text x="200" y="154" font-family="serif" font-size="12">P</text>
+<text x="168" y="65" font-family="serif" font-size="12">B</text>
+<text x="80" y="120" font-family="serif" font-size="12">L</text>
+</svg>

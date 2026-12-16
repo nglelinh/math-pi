@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 226" width="360" height="226">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #1e293b; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .lbl { font-size: 15px; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .txt { font-size: 13px; }
+  </style>
+  <rect width="360" height="226" fill="#ffffff" rx="8"/>
+
+  <!-- Tangent plane at bottom -->
+  <polygon points="45,175 295,175 340,210 15,210" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Hemisphere -->
+  <path d="M 95 95 A 85 85 0 0 0 265 95" fill="#dbeafe" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+  <ellipse cx="180" cy="95" rx="85" ry="20" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <!-- Center O and tangent point N -->
+  <circle cx="180" cy="95" r="3.5" fill="#1e293b"/>
+  <circle cx="180" cy="180" r="3.5" fill="#1e293b"/>
+  <!-- Point M on plane and M' on hemisphere -->
+  <line x1="180" y1="95" x2="270" y2="195" stroke="#dc2626" stroke-width="1.6"/>
+  <circle cx="237" cy="158" r="4" fill="#dc2626"/>
+  <circle cx="270" cy="195" r="4" fill="#0f766e"/>
+  <text x="186" y="90" class="lbl">O</text>
+  <text x="165" y="196" class="lbl">N</text>
+  <text x="276" y="198" class="lbl" fill="#0f766e">M</text>
+  <text x="244" y="154" class="lbl" fill="#dc2626">M'</text>
+  <text x="180" y="65" text-anchor="middle" class="sans txt" fill="#1d4ed8">Xích đạo (hai điểm đối tâm đồng nhất)</text>
+
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; fill: #1a1a1a; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+  </style>
+  <rect width="260" height="260" fill="#ffffff"/>
+  <line x1="130" y1="35" x2="225" y2="130" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="225" y1="130" x2="130" y2="225" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="130" y1="225" x2="35" y2="130" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="35" y1="130" x2="130" y2="35" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="130" y1="35" x2="130" y2="225" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="225" y1="130" x2="35" y2="130" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="225" y1="35" x2="35" y2="225" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="225" y1="225" x2="35" y2="35" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="130" cy="130" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="130" y="134" text-anchor="middle" font-size="12" class="sans bold">1π</text>
+  <circle cx="130" cy="85" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="130" y="89" text-anchor="middle" font-size="12" class="sans bold">2π</text>
+  <circle cx="175" cy="85" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="175" y="89" text-anchor="middle" font-size="12" class="sans bold">1π</text>
+  <circle cx="175" cy="130" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="175" y="134" text-anchor="middle" font-size="12" class="sans bold">1π</text>
+  <circle cx="175" cy="175" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="175" y="179" text-anchor="middle" font-size="12" class="sans bold">2π</text>
+  <circle cx="130" cy="175" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="130" y="179" text-anchor="middle" font-size="12" class="sans bold">1π</text>
+  <circle cx="85" cy="175" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="85" y="179" text-anchor="middle" font-size="12" class="sans bold">1π</text>
+  <circle cx="85" cy="130" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="85" y="134" text-anchor="middle" font-size="12" class="sans bold">2π</text>
+  <circle cx="85" cy="85" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="85" y="89" text-anchor="middle" font-size="12" class="sans bold">1π</text>
+  <circle cx="130" cy="35" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="130" y="39" text-anchor="middle" font-size="12" class="sans bold">4π</text>
+  <circle cx="225" cy="35" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="225" y="39" text-anchor="middle" font-size="12" class="sans bold">4π</text>
+  <circle cx="225" cy="130" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="225" y="134" text-anchor="middle" font-size="12" class="sans bold">3π</text>
+  <circle cx="225" cy="225" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="225" y="229" text-anchor="middle" font-size="12" class="sans bold">4π</text>
+  <circle cx="130" cy="225" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="130" y="229" text-anchor="middle" font-size="12" class="sans bold">3π</text>
+  <circle cx="35" cy="225" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="35" y="229" text-anchor="middle" font-size="12" class="sans bold">4π</text>
+  <circle cx="35" cy="130" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="35" y="134" text-anchor="middle" font-size="12" class="sans bold">4π</text>
+  <circle cx="35" cy="35" r="16" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="35" y="39" text-anchor="middle" font-size="12" class="sans bold">3π</text>
+</svg>

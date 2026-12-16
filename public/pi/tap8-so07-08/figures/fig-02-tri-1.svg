@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150">
+  <rect width="420" height="150" fill="#ffffff"/>
+  <!-- Left: Triangle ABC with altitude AH -->
+  <polygon points="36,112 76,26 160,112" fill="#fce7f3" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="76" y1="26" x2="76" y2="112" stroke="#b91c1c" stroke-width="1.3"/>
+  <polyline points="76,104 84,104 84,112" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <text x="73" y="20" font-family="serif" font-style="italic" font-size="12">A</text>
+  <text x="26" y="122" font-family="serif" font-style="italic" font-size="12">B</text>
+  <text x="163" y="122" font-family="serif" font-style="italic" font-size="12">C</text>
+  <text x="72" y="126" font-family="serif" font-style="italic" font-size="12">H</text>
+  <text x="98" y="142" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">Hình 16 &amp; 18</text>
+
+  <!-- Right: Parallelogram ABCD via symmetry about midpoint O of AC -->
+  <polygon points="222,112 262,26 386,26 346,112" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="262" y1="26" x2="346" y2="112" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="304" cy="69" r="3" fill="#b91c1c"/>
+  <text x="256" y="20" font-family="serif" font-style="italic" font-size="12">A</text>
+  <text x="212" y="122" font-family="serif" font-style="italic" font-size="12">B</text>
+  <text x="349" y="122" font-family="serif" font-style="italic" font-size="12">C</text>
+  <text x="390" y="24" font-family="serif" font-style="italic" font-size="12">D</text>
+  <text x="311" y="66" font-family="serif" font-style="italic" font-size="12" fill="#b91c1c">O</text>
+  <text x="304" y="142" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">Hình 17 (Đối xứng tâm O)</text>
+</svg>

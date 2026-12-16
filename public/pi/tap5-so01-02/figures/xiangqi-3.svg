@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 302" width="274" height="302">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; fill: #1a1a1a; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+  </style>
+  <rect width="274" height="302" fill="#fef3c7"/>
+  <rect x="21" y="21" width="232" height="260" fill="none" stroke="#78350f" stroke-width="2"/>
+  <line x1="25" y1="25" x2="249" y2="25" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="53" x2="249" y2="53" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="81" x2="249" y2="81" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="109" x2="249" y2="109" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="137" x2="249" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="165" x2="249" y2="165" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="193" x2="249" y2="193" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="221" x2="249" y2="221" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="249" x2="249" y2="249" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="277" x2="249" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="25" y1="25" x2="25" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="53" y1="25" x2="53" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="53" y1="165" x2="53" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="81" y1="25" x2="81" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="81" y1="165" x2="81" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="109" y1="25" x2="109" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="109" y1="165" x2="109" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="137" y1="25" x2="137" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="137" y1="165" x2="137" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="165" y1="25" x2="165" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="165" y1="165" x2="165" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="193" y1="25" x2="193" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="193" y1="165" x2="193" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="221" y1="25" x2="221" y2="137" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="221" y1="165" x2="221" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="249" y1="25" x2="249" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="109" y1="25" x2="165" y2="81" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="165" y1="25" x2="109" y2="81" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="109" y1="221" x2="165" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <line x1="165" y1="221" x2="109" y2="277" stroke="#78350f" stroke-width="1.1"/>
+  <circle cx="53" cy="53" r="11.5" fill="#fffbeb" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="53" cy="53" r="9.5" fill="none" stroke="#111827" stroke-width="0.6"/>
+  <text x="53" y="57" text-anchor="middle" font-size="12" fill="#111827" class="bold">炮</text>
+  <circle cx="137" cy="53" r="11.5" fill="#fffbeb" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="137" cy="53" r="9.5" fill="none" stroke="#111827" stroke-width="0.6"/>
+  <text x="137" y="57" text-anchor="middle" font-size="12" fill="#111827" class="bold">將</text>
+  <circle cx="25" cy="81" r="11.5" fill="#fffbeb" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="25" cy="81" r="9.5" fill="none" stroke="#111827" stroke-width="0.6"/>
+  <text x="25" y="85" text-anchor="middle" font-size="12" fill="#111827" class="bold">象</text>
+  <circle cx="109" cy="81" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="109" cy="81" r="9.5" fill="none" stroke="#b91c1c" stroke-width="0.6"/>
+  <text x="109" y="85" text-anchor="middle" font-size="12" fill="#b91c1c" class="bold">兵</text>
+  <circle cx="81" cy="137" r="11.5" fill="#fffbeb" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="81" cy="137" r="9.5" fill="none" stroke="#111827" stroke-width="0.6"/>
+  <text x="81" y="141" text-anchor="middle" font-size="12" fill="#111827" class="bold">象</text>
+  <circle cx="193" cy="137" r="11.5" fill="#fffbeb" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="193" cy="137" r="9.5" fill="none" stroke="#111827" stroke-width="0.6"/>
+  <text x="193" y="141" text-anchor="middle" font-size="12" fill="#111827" class="bold">卒</text>
+  <circle cx="81" cy="221" r="11.5" fill="#fffbeb" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="81" cy="221" r="9.5" fill="none" stroke="#111827" stroke-width="0.6"/>
+  <text x="81" y="225" text-anchor="middle" font-size="12" fill="#111827" class="bold">卒</text>
+  <circle cx="193" cy="221" r="11.5" fill="#fffbeb" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="193" cy="221" r="9.5" fill="none" stroke="#111827" stroke-width="0.6"/>
+  <text x="193" y="225" text-anchor="middle" font-size="12" fill="#111827" class="bold">卒</text>
+  <circle cx="137" cy="249" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="137" cy="249" r="9.5" fill="none" stroke="#b91c1c" stroke-width="0.6"/>
+  <text x="137" y="253" text-anchor="middle" font-size="12" fill="#b91c1c" class="bold">仕</text>
+  <circle cx="165" cy="249" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="165" cy="249" r="9.5" fill="none" stroke="#b91c1c" stroke-width="0.6"/>
+  <text x="165" y="253" text-anchor="middle" font-size="12" fill="#b91c1c" class="bold">帥</text>
+  <circle cx="109" cy="277" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="109" cy="277" r="9.5" fill="none" stroke="#b91c1c" stroke-width="0.6"/>
+  <text x="109" y="281" text-anchor="middle" font-size="12" fill="#b91c1c" class="bold">仕</text>
+  <circle cx="221" cy="277" r="11.5" fill="#fffbeb" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="221" cy="277" r="9.5" fill="none" stroke="#b91c1c" stroke-width="0.6"/>
+  <text x="221" y="281" text-anchor="middle" font-size="12" fill="#b91c1c" class="bold">炮</text>
+</svg>

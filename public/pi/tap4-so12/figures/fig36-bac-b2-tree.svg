@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 145"><rect width="280" height="145" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.1">
+    <line x1="20" y1="72" x2="95" y2="40"/>
+    <line x1="20" y1="72" x2="95" y2="105"/>
+    <line x1="125" y1="36" x2="215" y2="20"/>
+    <line x1="125" y1="36" x2="215" y2="54"/>
+    <line x1="125" y1="108" x2="215" y2="90"/>
+    <line x1="125" y1="108" x2="215" y2="126"/>
+  </g>
+  <g font-family="serif" font-size="12" font-style="italic" fill="#0f172a">
+    <text x="52" y="48">aₙ</text>
+    <text x="52" y="102">. . .</text>
+    <text x="102" y="40">Aₙ</text>
+    <text x="102" y="112">Bₙ</text>
+    <text x="165" y="22">. . .</text>
+    <text x="165" y="56">. . .</text>
+    <text x="165" y="92">. . .</text>
+    <text x="165" y="128">. . .</text>
+    <text x="222" y="24">Aₙ₊₁</text>
+    <text x="222" y="58">Bₙ₊₁</text>
+    <text x="222" y="94">Aₙ₊₁</text>
+    <text x="222" y="130">Bₙ₊₁</text>
+  </g>
+</svg>

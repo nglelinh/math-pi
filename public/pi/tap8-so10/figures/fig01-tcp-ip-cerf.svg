@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 240" width="460" height="240">
+  <rect width="460" height="240" fill="#ffffff"/>
+  <!-- Mạng N1 -->
+  <path d="M 45,75 C 35,45 70,25 110,30 C 145,20 175,40 165,70 C 180,95 145,115 105,110 C 65,118 35,100 45,75 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="105" y="75" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e293b">N₁</text>
+  <!-- Mạng N2 -->
+  <path d="M 275,70 C 265,40 305,22 345,30 C 385,22 415,45 405,75 C 415,102 380,120 340,115 C 300,120 265,98 275,70 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="340" y="75" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e293b">N₂</text>
+  <!-- Mạng N3 -->
+  <path d="M 155,180 C 145,155 185,140 225,145 C 265,140 295,160 285,185 C 295,210 255,225 215,220 C 175,225 145,205 155,180 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="220" y="185" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e293b">N₃</text>
+
+  <!-- Gateway G12 (giữa N1 và N2) -->
+  <line x1="168" y1="58" x2="205" y2="58" stroke="#1e293b" stroke-width="2"/>
+  <line x1="239" y1="58" x2="274" y2="58" stroke="#1e293b" stroke-width="2"/>
+  <rect x="205" y="42" width="34" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="222" y="64" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#92400e">G</text>
+
+  <!-- Gateway G13 (giữa N1 và N3) -->
+  <line x1="120" y1="112" x2="128" y2="128" stroke="#1e293b" stroke-width="2"/>
+  <line x1="148" y1="158" x2="160" y2="170" stroke="#1e293b" stroke-width="2"/>
+  <rect x="115" y="128" width="34" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="132" y="150" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#92400e">G</text>
+
+  <!-- Gateway G23 (giữa N2 và N3) -->
+  <line x1="318" y1="114" x2="306" y2="130" stroke="#1e293b" stroke-width="2"/>
+  <line x1="286" y1="158" x2="278" y2="168" stroke="#1e293b" stroke-width="2"/>
+  <rect x="280" y="130" width="34" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="297" y="152" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#92400e">G</text>
+
+  <!-- Host H bên N2 -->
+  <line x1="378" y1="112" x2="395" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <rect x="382" y="132" width="34" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="399" y="154" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e40af">H</text>
+
+  <!-- Host H bên N3 -->
+  <line x1="265" y1="212" x2="285" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <rect x="285" y="196" width="34" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="302" y="218" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e40af">H</text>
+
+  <text x="395" y="215" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#334155">TCP/IP</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <rect width="280" height="260" fill="#ffffff"/>
+  <circle cx="140" cy="130" r="88" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#ffffff">
+    <!-- Bắc (top) -->
+    <ellipse cx="140" cy="42" rx="30" ry="16" fill="#1e293b"/>
+    <text x="140" y="42">Bắc</text>
+    <!-- Ân (top-right) -->
+    <ellipse cx="216" cy="86" rx="28" ry="16" fill="#1e293b"/>
+    <text x="216" y="86">Ân</text>
+    <!-- Giang (bottom-right) -->
+    <ellipse cx="216" cy="174" rx="32" ry="16" fill="#1e293b"/>
+    <text x="216" y="174">Giang</text>
+    <!-- Điệp (bottom) -->
+    <ellipse cx="140" cy="218" rx="30" ry="16" fill="#1e293b"/>
+    <text x="140" y="218">Điệp</text>
+    <!-- Chi (bottom-left) -->
+    <ellipse cx="64" cy="174" rx="28" ry="16" fill="#1e293b"/>
+    <text x="64" y="174">Chi</text>
+    <!-- Dũng (top-left) -->
+    <ellipse cx="64" cy="86" rx="30" ry="16" fill="#1e293b"/>
+    <text x="64" y="86">Dũng</text>
+  </g>
+</svg>

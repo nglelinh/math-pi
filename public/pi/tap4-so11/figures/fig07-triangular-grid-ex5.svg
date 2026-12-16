@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 205" width="510" height="205">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="80.0,52.1 35.0,130.0 125.0,130.0" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="57.5" y1="91.0" x2="102.5" y2="91.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="57.5" y1="91.0" x2="80.0" y2="130.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="102.5" y1="91.0" x2="80.0" y2="130.0" stroke="#0f172a" stroke-width="1.1"/>
+<text x="80" y="155" text-anchor="middle" font-family="serif" font-style="italic" font-size="14">Hình 23.</text>
+<polygon points="230.0,41.1 170.0,145.0 290.0,145.0" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="210.0" y1="75.7" x2="250.0" y2="75.7" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="210.0" y1="75.7" x2="210.0" y2="145.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="250.0" y1="75.7" x2="250.0" y2="145.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="190.0" y1="110.4" x2="270.0" y2="110.4" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="190.0" y1="110.4" x2="250.0" y2="145.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="270.0" y1="110.4" x2="210.0" y2="145.0" stroke="#0f172a" stroke-width="1.1"/>
+<text x="230" y="170" text-anchor="middle" font-family="serif" font-style="italic" font-size="14">Hình 24.</text>
+<polygon points="410.0,35.1 335.0,165.0 485.0,165.0" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="391.2" y1="67.6" x2="428.8" y2="67.6" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="391.2" y1="67.6" x2="372.5" y2="165.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="428.8" y1="67.6" x2="447.5" y2="165.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="372.5" y1="100.0" x2="447.5" y2="100.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="372.5" y1="100.0" x2="410.0" y2="165.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="447.5" y1="100.0" x2="410.0" y2="165.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="353.8" y1="132.5" x2="466.2" y2="132.5" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="353.8" y1="132.5" x2="447.5" y2="165.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="466.2" y1="132.5" x2="372.5" y2="165.0" stroke="#0f172a" stroke-width="1.1"/>
+<text x="410" y="190" text-anchor="middle" font-family="serif" font-style="italic" font-size="14">Hình 25.</text>
+</svg>

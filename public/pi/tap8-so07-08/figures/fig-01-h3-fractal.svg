@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 175" width="380" height="175">
+  <rect width="380" height="175" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#334155" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <!-- Left: Square with small dashed circle on right edge -->
+  <rect x="26" y="22" width="90" height="90" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <circle cx="116" cy="67" r="14" fill="none" stroke="#1a1a1a" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="71" y="132" font-family="serif" font-size="12" fill="#1a1a1a" text-anchor="middle">(a) Vol = m và Per = ℓ</text>
+
+  <!-- Arrow: Phóng to -->
+  <line x1="142" y1="67" x2="196" y2="67" stroke="#1a1a1a" stroke-width="1.3"/>
+  <polygon points="196,67 188,63 188,71" fill="#1a1a1a"/>
+  <text x="169" y="57" font-family="serif" font-size="11" font-style="italic" fill="#1a1a1a" text-anchor="middle">Phóng to</text>
+
+  <!-- Right: Magnified dashed ball centered at O=(282, 67), r=46 -->
+  <clipPath id="ballClip">
+    <circle cx="282" cy="67" r="46"/>
+  </clipPath>
+  <g clip-path="url(#ballClip)">
+    <!-- Original left half of ball (inside square) -->
+    <!-- Modified boundary: zigzag indentation + protrusion of equal area -->
+    <polygon points="220,10 282,10 282,42 252,67 312,67 282,92 282,125 220,125" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1.4"/>
+  </g>
+  <circle cx="282" cy="67" r="46" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Original vertical line segment inside ball -->
+  <line x1="282" y1="21" x2="282" y2="113" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <!-- Points A, O, A' -->
+  <circle cx="252" cy="67" r="2.2" fill="#1a1a1a"/>
+  <circle cx="282" cy="67" r="2.2" fill="#1a1a1a"/>
+  <circle cx="312" cy="67" r="2.2" fill="#1a1a1a"/>
+  <g font-family="serif" font-style="italic" font-size="12" fill="#1a1a1a">
+    <text x="238" y="71">A</text>
+    <text x="278" y="61">O</text>
+    <text x="317" y="71">A'</text>
+  </g>
+  <text x="282" y="132" font-family="serif" font-size="11.5" fill="#1a1a1a" text-anchor="middle">(b) Biến đổi bảo toàn diện tích,</text>
+  <text x="282" y="148" font-family="serif" font-size="11.5" fill="#1a1a1a" text-anchor="middle">AO = OA' = ε, chu vi tăng lên ℓ + ε</text>
+</svg>

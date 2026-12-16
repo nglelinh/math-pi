@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="320" height="260" fill="#ffffff"/>
+  <!-- Quadrilateral ABCD: A(70,85), B(210,35), C(285,220), D(35,220) -->
+  <!-- Diagonals AC: (70,85)-(285,220) and BD: (210,35)-(35,220) -->
+  <!-- Intersection O:
+       AC: x = 70 + 215t, y = 85 + 135t
+       BD: x = 210 - 175s, y = 35 + 185s
+       215t + 175s = 140; 135t - 185s = -50
+       Solve: t = (140*185 - 50*175)/(215*185 + 135*175) = (25900 - 8750)/(39775 + 23625) = 17150/63400 = 0.2705
+       O = (128.2, 121.5) -->
+  <polygon points="70,85 210,35 285,220 35,220" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="70" y1="85" x2="285" y2="220" stroke="#334155" stroke-width="1.3"/>
+  <line x1="210" y1="35" x2="35" y2="220" stroke="#334155" stroke-width="1.3"/>
+  <!-- Perpendiculars from O(128.2, 121.5) to:
+       AB (70,85)-(210,35): dx=140, dy=-50, len2=22100. t=((58.2)*140+(36.5)*(-50))/22100 = (8148-1825)/22100=0.2861 -> H_ab=(110.1, 70.7)
+       BC (210,35)-(285,220): dx=75, dy=185, len2=39850. t=((-81.8)*75+(86.5)*185)/39850 = (-6135+16002.5)/39850=0.2476 -> H_bc=(228.6, 80.8)
+       CD (285,220)-(35,220): H_cd=(128.2, 220)
+       DA (35,220)-(70,85): dx=35, dy=-135, len2=19450. t=((93.2)*35+(-98.5)*(-135))/19450 = (3262+13297.5)/19450=0.8514 -> H_da=(64.8, 105.1) -->
+  <g stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,3">
+    <line x1="128.2" y1="121.5" x2="110.1" y2="70.7"/>
+    <line x1="128.2" y1="121.5" x2="228.6" y2="80.8"/>
+    <line x1="128.2" y1="121.5" x2="128.2" y2="220"/>
+    <line x1="128.2" y1="121.5" x2="64.8" y2="105.1"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="70" cy="85" r="2.6"/><circle cx="210" cy="35" r="2.6"/>
+    <circle cx="285" cy="220" r="2.6"/><circle cx="35" cy="220" r="2.6"/>
+    <circle cx="128.2" cy="121.5" r="3"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="55" y="82">A</text><text x="212" y="28">B</text>
+    <text x="290" y="232">C</text><text x="20" y="232">D</text>
+    <text x="135" y="135">O</text>
+    <text x="138" y="54">a</text><text x="258" y="128">b</text>
+    <text x="165" y="236">c</text><text x="38" y="158">d</text>
+    <text x="95" y="96">k</text><text x="172" y="75">l</text>
+    <text x="200" y="182">m</text><text x="72" y="172">n</text>
+    <text x="122" y="94" fill="#2563eb">x</text>
+    <text x="182" y="112" fill="#2563eb">y</text>
+    <text x="116" y="178" fill="#2563eb">z</text>
+    <text x="88" y="124" fill="#2563eb">t</text>
+    <text x="125" y="112">α</text>
+  </g>
+</svg>

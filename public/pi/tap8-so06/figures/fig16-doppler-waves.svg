@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 228" width="485" height="228">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #1e293b; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .lbl { font-size: 15px; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .txt { font-size: 13px; }
+  </style>
+  <rect width="485" height="228" fill="#ffffff" rx="8"/>
+
+  <!-- Left: stationary -->
+  <g transform="translate(105,110)">
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="80" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="4.5" fill="#dc2626"/>
+    <text x="0" y="102" text-anchor="middle" class="sans txt" font-weight="600">Nguồn đứng yên (λ không đổi)</text>
+  </g>
+  <!-- Right: moving right -->
+  <g transform="translate(345,110)">
+    <circle cx="-30" cy="0" r="80" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="-15" cy="0" r="60" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="15" cy="0" r="20" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="30" cy="0" r="4.5" fill="#dc2626"/>
+    <line x1="36" y1="0" x2="62" y2="0" stroke="#dc2626" stroke-width="2"/>
+    <polygon points="62,-4 69,0 62,4" fill="#dc2626"/>
+    <text x="54" y="-8" class="lbl-sm" fill="#dc2626">v_s</text>
+    <text x="-76" y="-88" class="sans txt" fill="#0f766e">λ giãn (f giảm)</text>
+    <text x="48" y="-88" class="sans txt" fill="#dc2626">λ nén (f tăng)</text>
+    <text x="0" y="102" text-anchor="middle" class="sans txt" font-weight="600">Nguồn chuyển động sang phải</text>
+  </g>
+
+</svg>

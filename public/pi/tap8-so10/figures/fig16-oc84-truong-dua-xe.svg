@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+  <rect width="280" height="240" fill="#ffffff"/>
+  <!-- Outer circle diameter AC: center (140, 120), R=95 -> A=(45,120), C=(235,120) -->
+  <!-- B on AC: let AB=15, BC=25 -> ratio 15:40 = 0.375 -> B = 45 + 190*0.375 = 116.25 -->
+  <!-- Circle AB: center (80.625, 120), r=35.625 -->
+  <!-- Circle BC: center (175.625, 120), r=59.375 -->
+  <g stroke="#1e293b" stroke-width="1.6" fill="none">
+    <circle cx="140" cy="120" r="95"/>
+    <circle cx="80.6" cy="120" r="35.6"/>
+    <circle cx="175.6" cy="120" r="59.4"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="45" cy="120" r="3"/>
+    <circle cx="116.3" cy="120" r="3"/>
+    <circle cx="235" cy="120" r="3"/>
+  </g>
+  <g font-family="serif" font-size="14" font-style="italic" fill="#1e293b">
+    <text x="28" y="125">A</text>
+    <text x="121" y="125">B</text>
+    <text x="241" y="125">C</text>
+  </g>
+</svg>

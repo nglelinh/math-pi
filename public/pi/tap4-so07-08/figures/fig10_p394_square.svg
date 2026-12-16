@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111827; }
+    .lbl-sm { font-family: "Times New Roman", serif; font-size: 11px; fill: #374151; }
+    .lbl-it { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #111827; }
+    .lbl-b { font-family: "Times New Roman", serif; font-weight: bold; font-size: 13px; fill: #111827; }
+    .axis { stroke: #374151; stroke-width: 1.2; fill: none; }
+    .grid { stroke: #e5e7eb; stroke-width: 0.8; stroke-dasharray: 2,2; }
+    .curve { fill: none; stroke: #2563eb; stroke-width: 2; }
+    .curve2 { fill: none; stroke: #dc2626; stroke-width: 2; }
+    .geom { fill: none; stroke: #111827; stroke-width: 1.4; }
+    .geom-thin { fill: none; stroke: #4b5563; stroke-width: 1.0; }
+    .geom-red { fill: none; stroke: #dc2626; stroke-width: 1.5; }
+    .geom-blue { fill: none; stroke: #2563eb; stroke-width: 1.5; }
+    .dot { fill: #111827; }
+  </style>
+<rect x="120" y="30" width="160" height="160" class="geom"/>
+<line x1="120" y1="30" x2="280" y2="190" class="geom-thin"/>
+<line x1="280" y1="30" x2="120" y2="190" class="geom-thin"/>
+<line x1="48.0" y1="30.0" x2="120" y2="30" class="geom"/>
+<line x1="48.0" y1="30.0" x2="248.0" y2="190" class="geom"/>
+<line x1="155" y1="30" x2="280" y2="130" class="geom-blue"/>
+<line x1="155" y1="30" x2="200" y2="110" class="geom-thin"/>
+<line x1="120.0" y1="87.6" x2="200" y2="110" class="geom-thin"/>
+<line x1="280" y1="130" x2="200" y2="110" class="geom-thin"/>
+<line x1="248.0" y1="190.0" x2="200" y2="110" class="geom-thin"/>
+<line x1="120.0" y1="87.6" x2="280" y2="130" class="geom-thin"/>
+<text x="115" y="23" class="lbl-it">A</text>
+<text x="282" y="23" class="lbl-it">B</text>
+<text x="283" y="203" class="lbl-it">C</text>
+<text x="115" y="203" class="lbl-it">D</text>
+<text x="36.0" y="25" class="lbl-it">X</text>
+<text x="155" y="23" text-anchor="middle" class="lbl-it">E</text>
+<text x="106" y="91.6" class="lbl-it">F</text>
+<text x="286" y="134" class="lbl-it">G</text>
+<text x="248.0" y="205" text-anchor="middle" class="lbl-it">H</text>
+<text x="198" y="127" text-anchor="middle" class="lbl-it">O</text>
+</svg>

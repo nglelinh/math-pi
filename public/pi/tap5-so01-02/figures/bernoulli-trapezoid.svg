@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" width="340" height="230">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; fill: #1a1a1a; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+  </style>
+  <rect width="340" height="230" fill="#ffffff"/>
+  <line x1="45" y1="195" x2="315" y2="195" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="315,191 324,195 315,199" fill="#1e293b"/>
+  <line x1="45" y1="195" x2="45" y2="22" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="41,22 45,13 49,22" fill="#1e293b"/>
+  <text x="33" y="22" font-size="14" class="italic">S</text>
+  <polyline points="45,35.0 49,41.9 53,48.5 57,54.8 61,60.8 65,66.6 69,72.1 73,77.4 77,82.5 81,87.3 85,92.0 89,96.4 93,100.6 97,104.7 101,108.6 105,112.3 109,115.9 113,119.3 117,122.5 121,125.6 125,128.6 129,131.5 133,134.2 137,136.8 141,139.3 145,141.7 149,144.0 153,146.2 157,148.3 161,150.3 165,152.3 169,154.1 173,155.9 177,157.5 181,159.2 185,160.7 189,162.2 193,163.6 197,164.9 201,166.2 205,167.5 209,168.7 213,169.8 217,170.9 221,171.9 225,172.9 229,173.9 233,174.8 237,175.6 241,176.5 245,177.3 249,178.0 253,178.8 257,179.5 261,180.1 265,180.8 269,181.4 273,182.0 277,182.5 281,183.1 285,183.6 289,184.1 293,184.5 297,185.0 301,185.4 305,185.8 309,186.2" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <polygon points="135,195 135,135.5 215,170.3 215,195" fill="#93c5fd" fill-opacity="0.35"/>
+  <line x1="135" y1="195" x2="135" y2="135.5" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.2"/>
+  <line x1="215" y1="195" x2="215" y2="170.3" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.2"/>
+  <line x1="135" y1="135.5" x2="215" y2="170.3" stroke="#dc2626" stroke-dasharray="5,3" stroke-width="1.6"/>
+  <text x="135" y="213" text-anchor="middle" font-size="14" class="italic">x</text>
+  <text x="215" y="213" text-anchor="middle" font-size="14" class="italic">x + 1</text>
+</svg>

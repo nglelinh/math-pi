@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 220" width="230" height="220">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; fill: #1a1a1a; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+  </style>
+  <rect width="230" height="220" fill="#ffffff"/>
+  <rect x="50" y="35" width="140" height="140" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="50" y1="87" x2="190" y2="35" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="50" y1="87" x2="190" y2="175" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="36" y="39" font-size="13" class="italic">A</text>
+  <text x="198" y="39" font-size="13" class="italic">D</text>
+  <text x="36" y="181" font-size="13" class="italic">B</text>
+  <text x="198" y="181" font-size="13" class="italic">C</text>
+  <text x="34" y="91" font-size="13" class="italic">E</text>
+  <text x="120.0" y="27" text-anchor="middle" font-size="13">1</text>
+  <text x="36" y="65.0" text-anchor="end" font-size="13" class="italic">x</text>
+  <text x="36" y="135.0" text-anchor="end" font-size="13" class="italic">1 − x</text>
+</svg>
