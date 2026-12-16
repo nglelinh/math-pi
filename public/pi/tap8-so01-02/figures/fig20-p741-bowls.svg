@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 225" width="520" height="225">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #1e293b; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .lbl { font-size: 15px; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .txt { font-size: 13px; }
+  </style>
+  <rect width="520" height="225" fill="#ffffff" rx="8"/>
+
+  <path d="M 37 141 Q 41 181 59 185 L 91 185 Q 109 181 113 141 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.8"/>
+  <ellipse cx="75" cy="141" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 37 123 L 40 141 L 110 141 L 113 123 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="75" cy="123" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <line x1="127" y1="123" x2="127" y2="185" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="122" y1="123" x2="132" y2="123" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="122" y1="185" x2="132" y2="185" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="135" y="158.0" class="sans txt" fill="#2563eb" font-weight="600">11 cm</text>
+  <text x="75" y="207" text-anchor="middle" class="sans txt">2 tô phở</text>
+  <path d="M 197 141 Q 201 181 219 185 L 251 185 Q 269 181 273 141 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.8"/>
+  <ellipse cx="235" cy="141" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 197 123 L 200 141 L 270 141 L 273 123 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="235" cy="123" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 197 105 L 200 123 L 270 123 L 273 105 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="235" cy="105" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 197 87 L 200 105 L 270 105 L 273 87 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="235" cy="87" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <line x1="287" y1="87" x2="287" y2="185" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="282" y1="87" x2="292" y2="87" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="282" y1="185" x2="292" y2="185" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="295" y="140.0" class="sans txt" fill="#2563eb" font-weight="600">17 cm</text>
+  <text x="235" y="207" text-anchor="middle" class="sans txt">4 tô phở</text>
+  <path d="M 367 141 Q 371 181 389 185 L 421 185 Q 439 181 443 141 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.8"/>
+  <ellipse cx="405" cy="141" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 367 123 L 370 141 L 440 141 L 443 123 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="405" cy="123" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 367 105 L 370 123 L 440 123 L 443 105 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="405" cy="105" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 367 87 L 370 105 L 440 105 L 443 87 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="405" cy="87" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 367 69 L 370 87 L 440 87 L 443 69 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="405" cy="69" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <path d="M 367 51 L 370 69 L 440 69 L 443 51 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <ellipse cx="405" cy="51" rx="38" ry="8" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+  <line x1="457" y1="51" x2="457" y2="185" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="452" y1="51" x2="462" y2="51" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="452" y1="185" x2="462" y2="185" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="465" y="122.0" class="sans txt" fill="#2563eb" font-weight="600">23 cm</text>
+  <text x="405" y="207" text-anchor="middle" class="sans txt">6 tô phở</text>
+
+</svg>

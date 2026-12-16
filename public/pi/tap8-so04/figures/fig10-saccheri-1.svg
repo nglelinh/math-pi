@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .diag { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 18px; fill: #0f172a; }
+    .sq { fill: #e2e8f0; stroke: #475569; stroke-width: 1.2; }
+  </style>
+  <!-- Right angle marks at A(55,195) and B(345,195) -->
+  <rect x="55" y="180" width="15" height="15" class="sq"/>
+  <rect x="330" y="180" width="15" height="15" class="sq"/>
+  <!-- Quadrilateral ABCD -->
+  <polygon points="55,195 345,195 345,55 55,55" class="line"/>
+  <!-- Diagonals AC and BD -->
+  <line x1="55" y1="195" x2="345" y2="55" class="diag"/>
+  <line x1="345" y1="195" x2="55" y2="55" class="diag"/>
+  <!-- Points -->
+  <circle cx="55" cy="195" r="3" fill="#0f172a"/>
+  <circle cx="345" cy="195" r="3" fill="#0f172a"/>
+  <circle cx="345" cy="55" r="3" fill="#0f172a"/>
+  <circle cx="55" cy="55" r="3" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="34" y="202" class="lbl">A</text>
+  <text x="354" y="202" class="lbl">B</text>
+  <text x="354" y="58" class="lbl">C</text>
+  <text x="32" y="58" class="lbl">D</text>
+
+</svg>

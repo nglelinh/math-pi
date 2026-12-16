@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 268" width="540" height="268">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: Arial, sans-serif; font-size: 13.5px; font-weight: bold; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.4; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; }
+    .lbl { font-family: Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .val { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <text x="275" y="24" text-anchor="middle" class="title">Tiến gần chuẩn Huy chương Vàng Olympic (trên 30 bài IMO)</text>
+  <!-- Grid & Y-axis (0 to 30, y=220 to y=55, scale 5.5 px/unit) -->
+  <line x1="65" y1="220" x2="515" y2="220" class="axis"/>
+  <line x1="65" y1="55" x2="65" y2="220" class="axis"/>
+  <line x1="65" y1="165" x2="515" y2="165" class="grid"/>
+  <line x1="65" y1="110" x2="515" y2="110" class="grid"/>
+  <line x1="65" y1="55" x2="515" y2="55" class="grid"/>
+  <text x="55" y="224" text-anchor="end" class="lbl">0</text>
+  <text x="55" y="169" text-anchor="end" class="lbl">10</text>
+  <text x="55" y="114" text-anchor="end" class="lbl">20</text>
+  <text x="55" y="59" text-anchor="end" class="lbl">30</text>
+  <text x="20" y="140" text-anchor="middle" class="lbl" transform="rotate(-90 20 140)">Số bài giải được</text>
+
+  <!-- Bar 1: Previous State-of-the-Art (10) -->
+  <rect x="88" y="165" width="58" height="55" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <text x="117" y="159" text-anchor="middle" class="val">10</text>
+  <text x="117" y="236" text-anchor="middle" class="lbl">AI tốt nhất</text>
+  <text x="117" y="250" text-anchor="middle" class="lbl">trước đây</text>
+
+  <!-- Bar 2: Bronze Medalist (19.3) -->
+  <rect x="174" y="113.85" width="58" height="106.15" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="203" y="108" text-anchor="middle" class="val">19,3</text>
+  <text x="203" y="236" text-anchor="middle" class="lbl">Huy chương</text>
+  <text x="203" y="250" text-anchor="middle" class="lbl">Đồng</text>
+
+  <!-- Bar 3: Silver Medalist (22.9) -->
+  <rect x="260" y="94.05" width="58" height="125.95" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="289" y="88" text-anchor="middle" class="val">22,9</text>
+  <text x="289" y="236" text-anchor="middle" class="lbl">Huy chương</text>
+  <text x="289" y="250" text-anchor="middle" class="lbl">Bạc</text>
+
+  <!-- Bar 4: AlphaGeometry (25) -->
+  <rect x="346" y="82.5" width="58" height="137.5" fill="#15803d" stroke="#14532d" stroke-width="1"/>
+  <text x="375" y="76" text-anchor="middle" class="val" fill="#15803d">25</text>
+  <text x="375" y="236" text-anchor="middle" class="lbl" font-weight="bold">Alpha-</text>
+  <text x="375" y="250" text-anchor="middle" class="lbl" font-weight="bold">Geometry</text>
+
+  <!-- Bar 5: Gold Medalist (25.9) -->
+  <rect x="432" y="77.55" width="58" height="142.45" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="461" y="71" text-anchor="middle" class="val">25,9</text>
+  <text x="461" y="236" text-anchor="middle" class="lbl">Huy chương</text>
+  <text x="461" y="250" text-anchor="middle" class="lbl">Vàng</text>
+
+</svg>

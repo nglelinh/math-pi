@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 205" width="590" height="205">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .lbl { font-family: Arial, sans-serif; font-size: 11.5px; fill: #0f172a; font-weight: bold; }
+    .sub { font-family: Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+    .cut { stroke: #dc2626; stroke-width: 2; stroke-dasharray: 5,3; }
+    .fold { stroke: #0369a1; stroke-width: 1.2; stroke-dasharray: 3,3; }
+  </style>
+  <!-- Step 1-3: Square 14x14 with diagonals and cut marks -->
+  <rect x="28" y="32" width="120" height="120" fill="#bae6fd" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="28" y1="32" x2="148" y2="152" class="fold"/>
+  <line x1="148" y1="32" x2="28" y2="152" class="fold"/>
+  <!-- Cut segments along diagonals from corners stopping before center -->
+  <line x1="28" y1="32" x2="72" y2="76" class="cut"/>
+  <line x1="148" y1="32" x2="104" y2="76" class="cut"/>
+  <line x1="148" y1="152" x2="104" y2="108" class="cut"/>
+  <line x1="28" y1="152" x2="72" y2="108" class="cut"/>
+  <circle cx="88" cy="92" r="3" fill="#0f172a"/>
+  <!-- Corner dots to fold -->
+  <circle cx="42" cy="36" r="3.5" fill="#d97706"/>
+  <circle cx="144" cy="46" r="3.5" fill="#d97706"/>
+  <circle cx="134" cy="148" r="3.5" fill="#d97706"/>
+  <circle cx="32" cy="138" r="3.5" fill="#d97706"/>
+  <text x="88" y="22" text-anchor="middle" class="sub">14 cm</text>
+  <text x="88" y="174" text-anchor="middle" class="lbl">1. Gấp đường chéo &amp; cắt</text>
+  <text x="88" y="189" text-anchor="middle" class="sub">(chừa tâm, dán 4 góc chấm cam)</text>
+
+  <!-- Arrow -->
+  <path d="M 168 92 L 200 92" stroke="#475569" stroke-width="2" fill="none"/>
+  <polygon points="200,87 210,92 200,97" fill="#475569"/>
+
+  <!-- Step 5-6: Folded pinwheel -->
+  <g transform="translate(295, 92)">
+    <!-- 4 blades rotated by 90 deg each -->
+    <polygon points="0,0 -10,-62 46,-46" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="0,0 62,-10 46,46" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="0,0 10,62 -46,46" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="0,0 -62,10 -46,-46" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="10" fill="#facc15" stroke="#a16207" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+  </g>
+  <text x="295" y="174" text-anchor="middle" class="lbl">2. Dán 4 góc vào tâm</text>
+  <text x="295" y="189" text-anchor="middle" class="sub">và dán hình tròn chính giữa</text>
+
+  <!-- Arrow -->
+  <path d="M 380 92 L 412 92" stroke="#475569" stroke-width="2" fill="none"/>
+  <polygon points="412,87 422,92 412,97" fill="#475569"/>
+
+  <!-- Step 10: Finished pinwheel on stick -->
+  <rect x="498" y="92" width="6" height="82" rx="3" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+  <g transform="translate(501, 88) scale(0.88)">
+    <polygon points="0,0 -10,-62 46,-46" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="0,0 62,-10 46,46" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="0,0 10,62 -46,46" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="0,0 -62,10 -46,-46" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="10" fill="#facc15" stroke="#a16207" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="2.5" fill="#334155"/>
+  </g>
+  <text x="501" y="189" text-anchor="middle" class="lbl">3. Gắn trục &amp; hoàn thiện</text>
+
+</svg>

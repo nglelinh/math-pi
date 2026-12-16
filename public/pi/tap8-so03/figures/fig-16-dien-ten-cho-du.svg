@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200">
+  <rect width="360" height="200" fill="#fef3c7"/>
+  <!-- Laptop screen -->
+  <rect x="148" y="24" width="186" height="110" rx="8" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+  <rect x="158" y="34" width="166" height="90" rx="3" fill="#f8fafc"/>
+  <!-- Laptop keyboard base -->
+  <polygon points="148,134 334,134 316,174 126,174" fill="#cbd5e1" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="196" y="158" width="44" height="11" rx="2" fill="#94a3b8"/>
+  <!-- Text on screen -->
+  <g font-family="monospace" fill="#0f172a">
+    <text x="166" y="54" font-size="11" font-weight="bold">ENTER YOUR FULL NAME</text>
+    <rect x="165" y="62" width="152" height="52" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+    <text x="171" y="80" font-size="11">3.1415926535897</text>
+    <text x="171" y="98" font-size="11">9323846264338...</text>
+  </g>
+  <!-- Character Pi typing furiously -->
+  <g stroke="#0f172a" stroke-width="2.2" fill="#ffffff" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Pi top bar -->
+    <path d="M 48,76 Q 82,66 122,74 L 122,86 Q 82,78 48,88 Z"/>
+    <!-- Pi left leg -->
+    <path d="M 68,84 L 60,158 Q 52,162 48,158 L 54,150 L 58,85 Z"/>
+    <!-- Pi right leg -->
+    <path d="M 100,82 L 104,152 Q 112,160 120,154 L 114,146 L 110,83 Z"/>
+  </g>
+  <!-- Angry/stressed eyes and sweat squiggle -->
+  <circle cx="104" cy="100" r="3" fill="#0f172a"/>
+  <path d="M 96,93 L 109,97" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M 52,58 L 62,52 L 56,44 L 68,38" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Caption -->
+  <text x="180" y="192" font-family="sans-serif" font-size="11" fill="#475569" text-anchor="middle" font-style="italic">π đang gõ mãi không hết tên đầy đủ của mình!</text>
+</svg>

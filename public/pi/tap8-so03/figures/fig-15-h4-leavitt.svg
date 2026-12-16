@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270">
+  <rect width="320" height="270" fill="#ffffff"/>
+  <!-- Grid: x from 40 to 282 (11 cols of 22px: 0.0 to 2.2), y from 34 to 234 (5 rows of 40px: 11.5 to 16.5) -->
+  <!-- y=34 (11.5), y=54 (12), y=94 (13), y=134 (14), y=174 (15), y=214 (16), y=234 (16.5) -->
+  <g stroke="#222222" stroke-width="0.9" fill="none">
+    <rect x="40" y="34" width="242" height="200" stroke-width="1.6"/>
+    <!-- Vertical grid lines -->
+    <line x1="62" y1="34" x2="62" y2="234"/>
+    <line x1="84" y1="34" x2="84" y2="234"/>
+    <line x1="106" y1="34" x2="106" y2="234"/>
+    <line x1="128" y1="34" x2="128" y2="234"/>
+    <line x1="150" y1="34" x2="150" y2="234"/>
+    <line x1="172" y1="34" x2="172" y2="234"/>
+    <line x1="194" y1="34" x2="194" y2="234"/>
+    <line x1="216" y1="34" x2="216" y2="234"/>
+    <line x1="238" y1="34" x2="238" y2="234"/>
+    <line x1="260" y1="34" x2="260" y2="234"/>
+    <!-- Horizontal grid lines -->
+    <line x1="40" y1="54" x2="282" y2="54"/>
+    <line x1="40" y1="74" x2="282" y2="74" stroke="#888" stroke-width="0.5"/>
+    <line x1="40" y1="94" x2="282" y2="94"/>
+    <line x1="40" y1="114" x2="282" y2="114" stroke="#888" stroke-width="0.5"/>
+    <line x1="40" y1="134" x2="282" y2="134"/>
+    <line x1="40" y1="154" x2="282" y2="154" stroke="#888" stroke-width="0.5"/>
+    <line x1="40" y1="174" x2="282" y2="174"/>
+    <line x1="40" y1="194" x2="282" y2="194" stroke="#888" stroke-width="0.5"/>
+    <line x1="40" y1="214" x2="282" y2="214"/>
+  </g>
+  <!-- Trend lines (max brightness upper line, min brightness lower line) -->
+  <g stroke="#1a1a1a" stroke-width="1.5" fill="none">
+    <!-- Upper smooth trend line (maximum brightness) -->
+    <line x1="40" y1="190" x2="282" y2="40"/>
+    <!-- Lower smooth trend line (minimum brightness) -->
+    <line x1="40" y1="232" x2="282" y2="82"/>
+  </g>
+  <!-- Sample Cepheid data polylines & points (max & min) -->
+  <g stroke="#1d4ed8" stroke-width="1.2" fill="none">
+    <polyline points="51,170 64,174 71,160 88,154 106,156 122,135 142,118 164,110 198,90 220,76 244,62 271,44"/>
+  </g>
+  <g stroke="#b91c1c" stroke-width="1.2" fill="none">
+    <polyline points="51,218 64,214 71,200 88,194 106,196 122,175 142,162 164,148 198,132 220,120 244,104 271,90"/>
+  </g>
+  <g fill="#1d4ed8">
+    <circle cx="51" cy="170" r="2.2"/><circle cx="64" cy="174" r="2.2"/><circle cx="71" cy="160" r="2.2"/>
+    <circle cx="88" cy="154" r="2.2"/><circle cx="106" cy="156" r="2.2"/><circle cx="122" cy="135" r="2.2"/>
+    <circle cx="142" cy="118" r="2.2"/><circle cx="164" cy="110" r="2.2"/><circle cx="198" cy="90" r="2.2"/>
+    <circle cx="220" cy="76" r="2.2"/><circle cx="244" cy="62" r="2.2"/><circle cx="271" cy="44" r="2.2"/>
+  </g>
+  <g fill="#b91c1c">
+    <circle cx="51" cy="218" r="2.2"/><circle cx="64" cy="214" r="2.2"/><circle cx="71" cy="200" r="2.2"/>
+    <circle cx="88" cy="194" r="2.2"/><circle cx="106" cy="196" r="2.2"/><circle cx="122" cy="175" r="2.2"/>
+    <circle cx="142" cy="162" r="2.2"/><circle cx="164" cy="148" r="2.2"/><circle cx="198" cy="132" r="2.2"/>
+    <circle cx="220" cy="120" r="2.2"/><circle cx="244" cy="104" r="2.2"/><circle cx="271" cy="90" r="2.2"/>
+  </g>
+  <!-- Axis labels -->
+  <g font-family="sans-serif" font-size="9" fill="#1a1a1a" text-anchor="middle">
+    <!-- Top and bottom x labels -->
+    <text x="40" y="25">0.0</text><text x="62" y="25">0.2</text><text x="84" y="25">0.4</text>
+    <text x="106" y="25">0.6</text><text x="128" y="25">0.8</text><text x="150" y="25">1.0</text>
+    <text x="172" y="25">1.2</text><text x="194" y="25">1.4</text><text x="216" y="25">1.6</text>
+    <text x="238" y="25">1.8</text><text x="260" y="25">2.0</text><text x="282" y="25">2.2</text>
+
+    <text x="40" y="248">0.0</text><text x="62" y="248">0.2</text><text x="84" y="248">0.4</text>
+    <text x="106" y="248">0.6</text><text x="128" y="248">0.8</text><text x="150" y="248">1.0</text>
+    <text x="172" y="248">1.2</text><text x="194" y="248">1.4</text><text x="216" y="248">1.6</text>
+    <text x="238" y="248">1.8</text><text x="260" y="248">2.0</text><text x="282" y="248">2.2</text>
+    <text x="161" y="264" font-size="11" font-style="italic">log(chu kỳ P)</text>
+  </g>
+  <g font-family="sans-serif" font-size="10" fill="#1a1a1a" text-anchor="end">
+    <text x="34" y="58">12</text><text x="34" y="98">13</text><text x="34" y="138">14</text>
+    <text x="34" y="178">15</text><text x="34" y="218">16</text>
+  </g>
+  <g font-family="sans-serif" font-size="10" fill="#1a1a1a" text-anchor="start">
+    <text x="288" y="58">12</text><text x="288" y="98">13</text><text x="288" y="138">14</text>
+    <text x="288" y="178">15</text><text x="288" y="218">16</text>
+  </g>
+</svg>

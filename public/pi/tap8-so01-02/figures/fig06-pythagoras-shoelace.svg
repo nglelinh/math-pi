@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230">
+  <rect width="280" height="230" fill="#ffffff"/>
+  <line x1="25" y1="200" x2="235" y2="200" stroke="#475569" stroke-width="1.3"/>
+  <line x1="50" y1="220" x2="50" y2="25" stroke="#475569" stroke-width="1.3"/>
+  <polygon points="140,200 195,110 105,55 50,145" fill="#dbeafe" fill-opacity="0.65" stroke="#1d4ed8" stroke-width="2"/>
+  <polygon points="50,200 140,200 50,145" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <circle cx="50" cy="200" r="2.8" fill="#0f172a"/>
+  <text x="14" y="216" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">O(0,0)</text>
+  <circle cx="140" cy="200" r="2.8" fill="#0f172a"/>
+  <text x="134" y="218" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">A(a,0)</text>
+  <circle cx="50" cy="145" r="2.8" fill="#0f172a"/>
+  <text x="6" y="149" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">B(0,b)</text>
+  <circle cx="105" cy="55" r="2.8" fill="#0f172a"/>
+  <text x="95" y="45" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">C(b, a+b)</text>
+  <circle cx="195" cy="110" r="2.8" fill="#0f172a"/>
+  <text x="203" y="114" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">D(a+b, a)</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <rect width="460" height="190" fill="#ffffff"/>
+  <!-- Left: Hình 3 -->
+  <g transform="translate(10, 10)">
+    <line x1="12" y1="10" x2="12" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="34" y1="10" x2="34" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="56" y1="10" x2="56" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="78" y1="10" x2="78" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="100" y1="10" x2="100" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="122" y1="10" x2="122" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="144" y1="10" x2="144" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="166" y1="10" x2="166" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="188" y1="10" x2="188" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="10" x2="188" y2="10" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="32" x2="188" y2="32" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="54" x2="188" y2="54" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="76" x2="188" y2="76" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="98" x2="188" y2="98" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="120" x2="188" y2="120" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="142" x2="188" y2="142" stroke="#d1d5db" stroke-width="0.8"/>
+    <polygon points="34,120 56,76 100,120" fill="#fde68a" fill-opacity="0.45" stroke="#1f2937" stroke-width="1.5"/>
+    <polygon points="100,32 166,32 144,76" fill="#fde68a" fill-opacity="0.45" stroke="#1f2937" stroke-width="1.5"/>
+    <circle cx="100" cy="76" r="3" fill="#dc2626"/>
+    <text x="106" y="72" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">O</text>
+    <text x="100" y="168" font-family="serif" font-style="italic" font-size="12" fill="#374151" text-anchor="middle">Hình 3.</text>
+  </g>
+  <!-- Right: Hình 4 -->
+  <g transform="translate(235, 10)">
+    <line x1="12" y1="10" x2="12" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="34" y1="10" x2="34" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="56" y1="10" x2="56" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="78" y1="10" x2="78" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="100" y1="10" x2="100" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="122" y1="10" x2="122" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="144" y1="10" x2="144" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="166" y1="10" x2="166" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="188" y1="10" x2="188" y2="142" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="10" x2="188" y2="10" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="32" x2="188" y2="32" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="54" x2="188" y2="54" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="76" x2="188" y2="76" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="98" x2="188" y2="98" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="120" x2="188" y2="120" stroke="#d1d5db" stroke-width="0.8"/><line x1="12" y1="142" x2="188" y2="142" stroke="#d1d5db" stroke-width="0.8"/>
+    <polygon points="34,120 56,76 100,120" fill="#fde68a" fill-opacity="0.45" stroke="#1f2937" stroke-width="1.5"/>
+    <polygon points="100,32 166,32 144,76" fill="#fde68a" fill-opacity="0.45" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="34" y1="120" x2="166" y2="32" stroke="#2563eb" stroke-width="1.1"/>
+    <line x1="56" y1="76" x2="144" y2="76" stroke="#2563eb" stroke-width="1.1"/>
+    <line x1="100" y1="120" x2="100" y2="32" stroke="#2563eb" stroke-width="1.1"/>
+    <circle cx="100" cy="76" r="3" fill="#dc2626"/>
+    <text x="88" y="72" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">O</text>
+    <text x="100" y="168" font-family="serif" font-style="italic" font-size="12" fill="#374151" text-anchor="middle">Hình 4.</text>
+  </g>
+</svg>

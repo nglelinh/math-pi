@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 205" width="310" height="205">
+  <rect width="310" height="205" fill="#ffffff"/>
+  <ellipse cx="140" cy="105" rx="90" ry="62" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <polygon points="225.0,105.0 214.2,70.3 155.5,51.8 102.7,47.8 67.4,86.5 52.9,123.5 92.3,162.2 154.0,158.2 196.1,139.7" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <circle cx="225.0" cy="105.0" r="2.8" fill="#dc2626"/>
+  <text x="237.0" y="120.0" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#0f172a">C(t₀)=C(tₙ)</text>
+  <circle cx="214.2" cy="70.3" r="2.8" fill="#dc2626"/>
+  <text x="226.2" y="62.3" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#0f172a">C(t₁)</text>
+  <circle cx="155.5" cy="51.8" r="2.8" fill="#dc2626"/>
+  <text x="167.5" y="43.8" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#0f172a">C(t₂)</text>
+  <circle cx="102.7" cy="47.8" r="2.8" fill="#dc2626"/>
+  <text x="64.7" y="39.8" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#0f172a">C(t₃)</text>
+  <circle cx="67.4" cy="86.5" r="2.8" fill="#dc2626"/>
+  <text x="29.4" y="78.5" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#0f172a">C(t₄)</text>
+  <circle cx="52.9" cy="123.5" r="2.8" fill="#dc2626"/>
+  <circle cx="92.3" cy="162.2" r="2.8" fill="#dc2626"/>
+  <circle cx="154.0" cy="158.2" r="2.8" fill="#dc2626"/>
+  <text x="166.0" y="173.2" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#0f172a">C(tₙ₋₂)</text>
+  <circle cx="196.1" cy="139.7" r="2.8" fill="#dc2626"/>
+  <text x="208.1" y="154.7" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#0f172a">C(tₙ₋₁)</text>
+</svg>
