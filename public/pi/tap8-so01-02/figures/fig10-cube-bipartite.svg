@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 215" width="255" height="215">
+  <rect width="255" height="215" fill="#ffffff"/>
+  <line x1="60" y1="180" x2="150" y2="180" stroke="#334155" stroke-width="1.6"/>
+  <line x1="150" y1="180" x2="150" y2="90" stroke="#334155" stroke-width="1.6"/>
+  <line x1="150" y1="90" x2="60" y2="90" stroke="#334155" stroke-width="1.6"/>
+  <line x1="60" y1="90" x2="60" y2="180" stroke="#334155" stroke-width="1.6"/>
+  <line x1="105" y1="135" x2="195" y2="135" stroke="#334155" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="195" y1="135" x2="195" y2="45" stroke="#334155" stroke-width="1.6"/>
+  <line x1="195" y1="45" x2="105" y2="45" stroke="#334155" stroke-width="1.6"/>
+  <line x1="105" y1="45" x2="105" y2="135" stroke="#334155" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="60" y1="180" x2="105" y2="135" stroke="#334155" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="150" y1="180" x2="195" y2="135" stroke="#334155" stroke-width="1.6"/>
+  <line x1="150" y1="90" x2="195" y2="45" stroke="#334155" stroke-width="1.6"/>
+  <line x1="60" y1="90" x2="105" y2="45" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="60" cy="180" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="150" cy="180" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="150" cy="90" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="60" cy="90" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="105" cy="135" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="195" cy="135" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="195" cy="45" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="105" cy="45" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

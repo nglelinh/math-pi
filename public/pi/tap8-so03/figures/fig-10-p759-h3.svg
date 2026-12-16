@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" width="340" height="280">
+  <rect width="340" height="280" fill="#ffffff"/>
+  <!-- Acute scalene triangle ABC: A=(120,34), B=(80,204), C=(290,204) -->
+  <!-- D = (120,204) foot of A on BC. I = midpoint of BC = (185,204) -->
+  <!-- Line AC: (120,34)->(290,204), dx=170, dy=170 (45 deg!) -->
+  <!-- Foot E of B=(80,204) on AC: t=((80-120)*170 + (204-34)*170)/(2*170^2) = (-40+170)/340 = 130/340 = 0.3824 -->
+  <!-- E = (120 + 65, 34 + 65) = (185, 99) -->
+  <!-- Line AB: (120,34)->(80,204), dx=-40, dy=170, len^2=30500 -->
+  <!-- Foot F of C=(290,204) on AB: t=((290-120)*(-40)+(204-34)*170)/30500 = (-6800+28900)/30500 = 22100/30500 = 0.7246 -->
+  <!-- F = (120 - 0.7246*40, 34 + 0.7246*170) = (91.0, 157.2) -->
+  <!-- H = intersection of BE and x=120: B=(80,204), E=(185,99) (slope -1!) => at x=120, y = 204 - 40 = 164 -->
+  <!-- M midpoint of AH: (120, (34+164)/2) = (120, 99) -->
+  <!-- N midpoint of EF: ((185+91)/2, (99+157.2)/2) = (138.0, 128.1) -->
+  <!-- P reflection of N across BC (y=204): (138.0, 279.9 -> wait, slightly outside 280! Let's scale up slightly so P fits in 280!) -->
+  <!-- Let's shift y up by 14px and scale by 0.85:
+       A=(120,26), B=(86,170), C=(264,170).
+       D=(120,170), I=(175,170).
+       AC: dx=144, dy=144 (45 deg!).
+       E: t = ((-34)+144)/288 = 110/288 = 0.38194 => E = (120+55, 26+55) = (175, 81).
+       AB: dx=-34, dy=144, len^2=21892.
+       F: t = (144*(-34) + 144*144)/21892 = 15840/21892 = 0.72355 => F = (120 - 24.6, 26 + 104.2) = (95.4, 130.2).
+       H: BE has slope -1 from (86,170) to (175,81) => at x=120, y = 170 - 34 = 136.
+       M = midpoint(A,H) = (120, 81).
+       N = midpoint(E,F) = (135.2, 105.6).
+       P = reflection of N across y=170 => (135.2, 234.4).
+       Q = intersection of EF with x=120: E=(175,81), F=(95.4,130.2), slope = 49.2/(-79.6) = -0.6181
+           at x=120: y = 81 + (175-120)*0.6181 = 81 + 34.0 = 115.0 => Q=(120, 115.0).
+       S = intersection of EF with y=170: 170 - 81 = 89 = (175 - xS)*0.6181 => xS = 175 - 144.0 = 31.0 => S=(31.0, 170).
+       Circumcircle of B(86,170), C(264,170), M(120,81), P(135.2,234.4):
+       Center xO = (86+264)/2 = 175.
+       (175-86)^2 + (yO-170)^2 = (175-120)^2 + (yO-81)^2
+       7921 + yO^2 - 340yO + 28900 = 3025 + yO^2 - 162yO + 6561
+       178 yO = 36821 - 9586 = 27235 => yO = 153.0, R = sqrt(89^2 + 17^2) = 90.6!
+       Check P(135.2,234.4): dist^2 = (175-135.2)^2 + (153-234.4)^2 = 1584 + 6626 = 8210 ≈ 90.6^2 = 8210! Exact! -->
+  <g stroke="#1a1a1a" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Circle (BCMP) -->
+    <circle cx="175" cy="153" r="90.6" stroke="#333" stroke-width="1.2"/>
+    <!-- Triangle ABC -->
+    <polygon points="120,26 86,170 264,170" stroke-width="1.4"/>
+    <!-- Line SBC -->
+    <line x1="28" y1="170" x2="268" y2="170"/>
+    <!-- Altitude AD -->
+    <line x1="120" y1="26" x2="120" y2="170"/>
+    <!-- Altitudes BE, CF -->
+    <line x1="86" y1="170" x2="175" y2="81"/>
+    <line x1="264" y1="170" x2="95.4" y2="130.2"/>
+    <!-- Line SEF -->
+    <line x1="31.0" y1="170" x2="175" y2="81"/>
+    <!-- Segment NP -->
+    <line x1="135.2" y1="105.6" x2="135.2" y2="234.4"/>
+    <!-- Lines MB, MC, MI, MP, PB, PC -->
+    <line x1="120" y1="81" x2="86" y2="170"/>
+    <line x1="120" y1="81" x2="264" y2="170"/>
+    <line x1="120" y1="81" x2="175" y2="170"/>
+    <line x1="120" y1="81" x2="135.2" y2="234.4"/>
+    <line x1="86" y1="170" x2="135.2" y2="234.4"/>
+    <line x1="264" y1="170" x2="135.2" y2="234.4"/>
+    <!-- Right angle markers at D, NP perp BC, E, F -->
+    <polyline points="120,163 127,163 127,170" stroke-width="0.9"/>
+    <polyline points="135.2,163 142.2,163 142.2,170" stroke-width="0.9"/>
+    <polyline points="170,86 175,91 180,86" stroke-width="0.9"/>
+  </g>
+  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="1.2">
+    <circle cx="120" cy="26" r="2.3"/>
+    <circle cx="86" cy="170" r="2.3"/>
+    <circle cx="264" cy="170" r="2.3"/>
+    <circle cx="120" cy="170" r="2.3"/>
+    <circle cx="175" cy="170" r="2.3"/>
+    <circle cx="175" cy="81" r="2.3"/>
+    <circle cx="95.4" cy="130.2" r="2.3"/>
+    <circle cx="120" cy="136" r="2.3"/>
+    <circle cx="120" cy="81" r="2.3"/>
+    <circle cx="135.2" cy="105.6" r="2.3"/>
+    <circle cx="135.2" cy="234.4" r="2.3"/>
+    <circle cx="120" cy="115.0" r="2.3"/>
+    <circle cx="31.0" cy="170" r="2.3"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#1a1a1a">
+    <text x="122" y="20">A</text>
+    <text x="76" y="185">B</text>
+    <text x="270" y="176">C</text>
+    <text x="114" y="185">D</text>
+    <text x="174" y="185">I</text>
+    <text x="180" y="77">E</text>
+    <text x="82" y="129">F</text>
+    <text x="123" y="148">H</text>
+    <text x="110" y="77">M</text>
+    <text x="139" y="102">N</text>
+    <text x="138" y="249">P</text>
+    <text x="106" y="114">Q</text>
+    <text x="18" y="176">S</text>
+  </g>
+</svg>

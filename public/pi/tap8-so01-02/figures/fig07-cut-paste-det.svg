@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 220" width="290" height="220">
+  <rect width="290" height="220" fill="#ffffff"/>
+  <rect x="45" y="41" width="182" height="149" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polygon points="45,190 175,166 227,41 97,65" fill="#bfdbfe" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="175" y="41" width="52" height="24" fill="#fca5a5" fill-opacity="0.6" stroke="#dc2626" stroke-width="1.2"/>
+  <rect x="45" y="166" width="52" height="24" fill="#fca5a5" fill-opacity="0.6" stroke="#dc2626" stroke-width="1.2"/>
+  <circle cx="45" cy="190" r="2.8" fill="#0f172a"/>
+  <text x="17" y="205" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#0f172a">(0,0)</text>
+  <circle cx="175" cy="166" r="2.8" fill="#0f172a"/>
+  <text x="181" y="178" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#0f172a">(a,b)</text>
+  <circle cx="227" cy="41" r="2.8" fill="#0f172a"/>
+  <text x="212" y="33" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#0f172a">(a+c,b+d)</text>
+  <circle cx="97" cy="65" r="2.8" fill="#0f172a"/>
+  <text x="61" y="59" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#0f172a">(c,d)</text>
+</svg>

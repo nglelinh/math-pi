@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 145" width="420" height="145">
+  <rect width="420" height="145" fill="#ffffff"/>
+  <g>
+    <rect x="12" y="12" width="132" height="122" fill="none" stroke="#9ca3af" stroke-width="1"/>
+    <line x1="12" y1="116" x2="144" y2="116" stroke="#9ca3af" stroke-width="1"/>
+    <polygon points="78.0,26.0 41.6,47.0 41.6,89.0 78.0,110.0 114.4,89.0 114.4,47.0" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+    <polygon points="78.0,26.0 41.6,47.0 114.4,47.0" fill="#60a5fa" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="1.4"/>
+    <text x="78.0" y="19.0" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">A</text><text x="32.1" y="45.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">B</text><text x="32.1" y="98.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">C</text><text x="78.0" y="125.0" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">D</text><text x="123.9" y="98.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">E</text><text x="123.9" y="45.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">F</text>
+    <text x="78" y="130" font-family="serif" font-size="12" fill="#1f2937" text-anchor="middle">Type 1</text>
+  </g>
+  <g>
+    <rect x="144" y="12" width="132" height="122" fill="none" stroke="#9ca3af" stroke-width="1"/>
+    <line x1="144" y1="116" x2="276" y2="116" stroke="#9ca3af" stroke-width="1"/>
+    <polygon points="210.0,26.0 173.6,47.0 173.6,89.0 210.0,110.0 246.4,89.0 246.4,47.0" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+    <polygon points="173.6,47.0 246.4,89.0 246.4,47.0" fill="#60a5fa" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="1.4"/>
+    <text x="210.0" y="19.0" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">G</text><text x="164.1" y="45.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">H</text><text x="164.1" y="98.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">I</text><text x="210.0" y="125.0" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">J</text><text x="255.9" y="98.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">K</text><text x="255.9" y="45.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">L</text>
+    <text x="210" y="130" font-family="serif" font-size="12" fill="#1f2937" text-anchor="middle">Type 2</text>
+  </g>
+  <g>
+    <rect x="276" y="12" width="132" height="122" fill="none" stroke="#9ca3af" stroke-width="1"/>
+    <line x1="276" y1="116" x2="408" y2="116" stroke="#9ca3af" stroke-width="1"/>
+    <polygon points="342.0,26.0 305.6,47.0 305.6,89.0 342.0,110.0 378.4,89.0 378.4,47.0" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+    <polygon points="305.6,47.0 342.0,110.0 378.4,47.0" fill="#60a5fa" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="1.4"/>
+    <text x="342.0" y="19.0" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">M</text><text x="296.1" y="45.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">N</text><text x="296.1" y="98.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">O</text><text x="342.0" y="125.0" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">P</text><text x="387.9" y="98.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">Q</text><text x="387.9" y="45.5" font-family="serif" font-style="italic" font-size="12" fill="#1f2937" text-anchor="middle">R</text>
+    <text x="342" y="130" font-family="serif" font-size="12" fill="#1f2937" text-anchor="middle">Type 3</text>
+  </g>
+</svg>

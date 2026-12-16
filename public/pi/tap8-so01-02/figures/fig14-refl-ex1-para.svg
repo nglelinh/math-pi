@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 200" width="224" height="200">
+  <rect width="224" height="200" fill="#ffffff"/>
+  <line x1="16" y1="16" x2="16" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="40" y1="16" x2="40" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="64" y1="16" x2="64" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="88" y1="16" x2="88" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="112" y1="16" x2="112" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="136" y1="16" x2="136" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="160" y1="16" x2="160" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="184" y1="16" x2="184" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="208" y1="16" x2="208" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="16" x2="208" y2="16" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="40" x2="208" y2="40" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="64" x2="208" y2="64" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="88" x2="208" y2="88" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="112" x2="208" y2="112" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="136" x2="208" y2="136" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="160" x2="208" y2="160" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="184" x2="208" y2="184" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="16" y1="112" x2="208" y2="112" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+  <polygon points="40,88 88,40 184,40 136,88" fill="#f9a8d4" fill-opacity="0.55" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="40" cy="88" r="2.8" fill="#0f172a"/>
+  <text x="28" y="100" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">T</text>
+  <circle cx="88" cy="40" r="2.8" fill="#0f172a"/>
+  <text x="78" y="34" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">W</text>
+  <circle cx="184" cy="40" r="2.8" fill="#0f172a"/>
+  <text x="190" y="34" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">V</text>
+  <circle cx="136" cy="88" r="2.8" fill="#0f172a"/>
+  <text x="142" y="100" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">U</text>
+</svg>

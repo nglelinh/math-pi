@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 265" width="280" height="265">
+  <rect width="280" height="265" fill="#ffffff"/>
+  <!-- Quarter circle center O=(42, 224), radius R=192: B=(42, 32), A=(234, 224) -->
+  <!-- n = 12 strips of width 16 px. For j=1..12, x_j = 42 + 16*j, y_j = 224 - sqrt(192^2 - (16*j)^2) -->
+  <!-- j=1: dx=16, h=191.3, y=32.7
+       j=2: dx=32, h=189.3, y=34.7
+       j=3: dx=48, h=185.9, y=38.1
+       j=4: dx=64, h=181.0, y=43.0
+       j=5: dx=80, h=174.5, y=49.5
+       j=6: dx=96, h=166.3, y=57.7
+       j=7: dx=112, h=156.0, y=68.0
+       j=8: dx=128, h=143.1, y=80.9
+       j=9: dx=144, h=127.0, y=97.0
+       j=10: dx=160, h=106.5, y=117.5
+       j=11: dx=176, h=76.7, y=147.3
+       j=12: dx=192, h=0, y=224 -->
+  <!-- Fill quarter circle lightly to show dark slivers above inscribed rectangles -->
+  <path d="M 42,224 L 42,32 A 192,192 0 0 1 234,224 Z" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.5"/>
+  <!-- Inscribed white rectangles -->
+  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="1.2">
+    <rect x="42" y="32.7" width="16" height="191.3"/>
+    <rect x="58" y="34.7" width="16" height="189.3"/>
+    <rect x="74" y="38.1" width="16" height="185.9"/>
+    <rect x="90" y="43.0" width="16" height="181.0"/>
+    <rect x="106" y="49.5" width="16" height="174.5"/>
+    <rect x="122" y="57.7" width="16" height="166.3"/>
+    <rect x="138" y="68.0" width="16" height="156.0"/>
+    <rect x="154" y="80.9" width="16" height="143.1"/>
+    <rect x="170" y="97.0" width="16" height="127.0"/>
+    <rect x="186" y="117.5" width="16" height="106.5"/>
+    <rect x="202" y="147.3" width="16" height="76.7"/>
+  </g>
+  <!-- Radius line from O to top-right of j=6 strip (138, 57.7) -->
+  <line x1="42" y1="224" x2="138" y2="57.7" stroke="#1a1a1a" stroke-width="1.6"/>
+  <!-- Outer arc and axes -->
+  <path d="M 42,32 A 192,192 0 0 1 234,224" fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+  <line x1="42" y1="32" x2="42" y2="224" stroke="#1a1a1a" stroke-width="1.6"/>
+  <line x1="42" y1="224" x2="234" y2="224" stroke="#1a1a1a" stroke-width="1.6"/>
+  <!-- Labels -->
+  <g font-family="serif" font-size="15" fill="#1a1a1a">
+    <text x="24" y="37" font-style="italic">B</text>
+    <text x="240" y="229" font-style="italic">A</text>
+    <text x="28" y="242" font-style="italic">O</text>
+    <text x="53" y="242">1</text>
+    <text x="69" y="242">2</text>
+    <text x="85" y="242">3</text>
+    <text x="134" y="242" font-style="italic">j</text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .wall { fill: #fef3c7; stroke: #b45309; stroke-width: 2; rx: 14; }
+    .op { font-family: Georgia, serif; font-size: 24px; font-weight: bold; fill: #292524; }
+    .cap { font-family: Arial, sans-serif; font-size: 11.5px; fill: #57534e; }
+    .ink { stroke: #292524; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x="16" y="16" width="488" height="208" class="wall"/>
+  <!-- Row 1: Hunter + Spear + Beast = Full Hunter with Spear -->
+  <!-- Hunter -->
+  <circle cx="62" cy="54" r="7" class="ink"/>
+  <ellipse cx="62" cy="74" rx="7" ry="11" class="ink"/>
+  <line x1="55" y1="70" x2="46" y2="76" class="ink"/>
+  <line x1="69" y1="70" x2="78" y2="76" class="ink"/>
+  <line x1="59" y1="85" x2="57" y2="96" class="ink"/>
+  <line x1="65" y1="85" x2="67" y2="96" class="ink"/>
+  <text x="102" y="79" class="op">+</text>
+  <!-- Spear -->
+  <line x1="142" y1="95" x2="142" y2="48" class="ink"/>
+  <polygon points="142,42 136,53 148,53" fill="#292524"/>
+  <text x="174" y="79" class="op">+</text>
+  <!-- Beast -->
+  <path d="M 212 76 Q 228 60 250 68 Q 260 72 256 84 L 254 94 M 248 84 L 246 94 M 224 84 L 222 94 M 216 82 L 214 94" class="ink"/>
+  <path d="M 212 76 Q 222 86 248 84" class="ink"/>
+  <circle cx="255" cy="72" r="2" fill="#292524"/>
+  <text x="284" y="79" class="op">=</text>
+  <!-- Full Hunter + Spear -->
+  <circle cx="348" cy="52" r="7" class="ink"/>
+  <circle cx="348" cy="74" r="14" class="ink"/>
+  <line x1="334" y1="70" x2="324" y2="62" class="ink"/>
+  <line x1="362" y1="70" x2="374" y2="64" class="ink"/>
+  <line x1="342" y1="88" x2="340" y2="97" class="ink"/>
+  <line x1="354" y1="88" x2="356" y2="97" class="ink"/>
+  <line x1="382" y1="96" x2="382" y2="50" class="ink"/>
+  <polygon points="382,44 377,54 387,54" fill="#292524"/>
+  <text x="410" y="76" class="cap">(No bụng!)</text>
+
+  <!-- Row 2: Hunter - Spear + Beast = Full Beast -->
+  <circle cx="62" cy="144" r="7" class="ink"/>
+  <ellipse cx="62" cy="164" rx="7" ry="11" class="ink"/>
+  <line x1="55" y1="160" x2="46" y2="166" class="ink"/>
+  <line x1="69" y1="160" x2="78" y2="166" class="ink"/>
+  <line x1="59" y1="175" x2="57" y2="186" class="ink"/>
+  <line x1="65" y1="175" x2="67" y2="186" class="ink"/>
+  <text x="102" y="169" class="op">−</text>
+  <!-- Spear -->
+  <line x1="142" y1="185" x2="142" y2="138" class="ink"/>
+  <polygon points="142,132 136,143 148,143" fill="#292524"/>
+  <text x="174" y="169" class="op">+</text>
+  <!-- Beast -->
+  <path d="M 212 166 Q 228 150 250 158 Q 260 162 256 174 L 254 184 M 248 174 L 246 184 M 224 174 L 222 184 M 216 172 L 214 184" class="ink"/>
+  <path d="M 212 166 Q 222 176 248 174" class="ink"/>
+  <circle cx="255" cy="162" r="2" fill="#292524"/>
+  <text x="284" y="169" class="op">=</text>
+  <!-- Fat Beast -->
+  <path d="M 326 164 Q 346 138 378 152 Q 390 158 384 174 L 382 186 M 374 176 L 372 186 M 342 178 L 340 186 M 332 174 L 330 186" class="ink"/>
+  <path d="M 326 164 Q 350 190 378 176" class="ink"/>
+  <circle cx="383" cy="158" r="2" fill="#292524"/>
+  <text x="410" y="168" class="cap">(Thú no!)</text>
+
+</svg>

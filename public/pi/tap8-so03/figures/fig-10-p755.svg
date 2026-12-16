@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 180" width="340" height="180">
+  <rect width="340" height="180" fill="#ffffff"/>
+  <g stroke="#1a1a1a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Outer rectangle ABCD: B=(70,48), C=(310,48), D=(310,148), A=(70,148) -->
+    <rect x="70" y="48" width="240" height="100"/>
+    <!-- Sample grid lines: 2 horizontal, 2 vertical -->
+    <line x1="70" y1="68" x2="310" y2="68" stroke-width="1.1"/>
+    <line x1="70" y1="128" x2="310" y2="128" stroke-width="1.1"/>
+    <line x1="90" y1="48" x2="90" y2="148" stroke-width="1.1"/>
+    <line x1="290" y1="48" x2="290" y2="148" stroke-width="1.1"/>
+    <!-- Braces/ticks for 30 cột (top) and 15 hàng (left) -->
+    <path d="M 70,38 Q 70,32 78,32 L 182,32 Q 190,32 190,26 Q 190,32 198,32 L 302,32 Q 310,32 310,38" stroke="#444" stroke-width="1.1"/>
+    <path d="M 56,48 Q 50,48 50,56 L 50,90 Q 50,98 44,98 Q 50,98 50,106 L 50,140 Q 50,148 56,148" stroke="#444" stroke-width="1.1"/>
+  </g>
+  <!-- Dots inside grid -->
+  <g fill="#1a1a1a" font-family="serif" font-size="18" text-anchor="middle">
+    <text x="142" y="102">……</text>
+    <text x="238" y="102">……</text>
+    <text x="190" y="92">⋮</text>
+    <text x="190" y="120">⋮</text>
+  </g>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="15" fill="#1a1a1a">
+    <text x="58" y="46">B</text>
+    <text x="314" y="46">C</text>
+    <text x="58" y="164">A</text>
+    <text x="314" y="164">D</text>
+  </g>
+  <g font-family="serif" font-size="13" fill="#1a1a1a" text-anchor="middle">
+    <text x="190" y="20">30 cột</text>
+    <text x="22" y="102" transform="rotate(-90 22 102)">15 hàng</text>
+  </g>
+</svg>

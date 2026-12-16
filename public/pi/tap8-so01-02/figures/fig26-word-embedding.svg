@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 245" width="470" height="245">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #1e293b; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .lbl { font-size: 15px; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .txt { font-size: 13px; }
+  </style>
+  <rect width="470" height="245" fill="#ffffff" rx="8"/>
+
+  <!-- Axes -->
+  <line x1="45" y1="220" x2="415" y2="220" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="45" y1="220" x2="45" y2="30" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="418" y="224" class="sans txt" fill="#64748b">Giới tính</text>
+  <text x="52" y="34" class="sans txt" fill="#64748b">Địa vị</text>
+  <!-- Points -->
+  <!-- Nam (120,175), Nữ (265,175), Vua (145,75), Nữ hoàng (290,75) -->
+  <line x1="120" y1="175" x2="265" y2="175" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3"/>
+  <line x1="145" y1="75" x2="290" y2="75" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3"/>
+  <line x1="120" y1="175" x2="145" y2="75" stroke="#0f766e" stroke-width="2"/>
+  <line x1="265" y1="175" x2="290" y2="75" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="120" cy="175" r="5" fill="#1e293b"/>
+  <circle cx="265" cy="175" r="5" fill="#1e293b"/>
+  <circle cx="145" cy="75" r="5" fill="#dc2626"/>
+  <circle cx="290" cy="75" r="5" fill="#dc2626"/>
+  <text x="108" y="196" class="sans txt" font-weight="600">Đàn ông</text>
+  <text x="255" y="196" class="sans txt" font-weight="600">Phụ nữ</text>
+  <text x="132" y="62" class="sans txt" font-weight="700" fill="#dc2626">Vua</text>
+  <text x="275" y="62" class="sans txt" font-weight="700" fill="#dc2626">Nữ hoàng</text>
+  <text x="218" y="166" text-anchor="middle" class="sans txt" fill="#2563eb">v(Phụ nữ) − v(Đàn ông)</text>
+  <text x="218" y="66" text-anchor="middle" class="sans txt" fill="#2563eb">≈ v(Nữ hoàng) − v(Vua)</text>
+
+</svg>

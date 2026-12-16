@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 172" width="530" height="172">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #1e293b; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .lbl { font-size: 15px; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .txt { font-size: 13px; }
+  </style>
+  <rect width="530" height="172" fill="#ffffff" rx="8"/>
+
+  <text x="265" y="26" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1e293b">Ba giai đoạn huấn luyện mô hình ngôn ngữ lớn (ChatGPT)</text>
+  <rect x="20" y="54" width="142" height="96" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="91" y="78" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#1d4ed8">1. Tiền huấn luyện</text>
+  <text x="91" y="98" text-anchor="middle" class="sans" font-size="11">Dự đoán từ tiếp theo</text>
+  <text x="91" y="115" text-anchor="middle" class="sans" font-size="11">trên kho văn bản khổng lồ</text>
+  <text x="91" y="135" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#1e40af">(GPT nền tảng)</text>
+
+  <rect x="194" y="54" width="142" height="96" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="265" y="78" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#b45309">2. Tinh chỉnh (SFT)</text>
+  <text x="265" y="98" text-anchor="middle" class="sans" font-size="11">Học theo các cặp</text>
+  <text x="265" y="115" text-anchor="middle" class="sans" font-size="11">hỏi – đáp mẫu do</text>
+  <text x="265" y="135" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#92400e">chuyên gia biên soạn</text>
+
+  <rect x="368" y="54" width="142" height="96" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="439" y="78" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#15803d">3. Học tăng cường</text>
+  <text x="439" y="98" text-anchor="middle" class="sans" font-size="11">RLHF: tối ưu hóa từ</text>
+  <text x="439" y="115" text-anchor="middle" class="sans" font-size="11">phản hồi xếp hạng</text>
+  <text x="439" y="135" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#166534">của con người</text>
+
+  <line x1="162" y1="102" x2="190" y2="102" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="190,97 194,102 190,107" fill="#1e293b"/>
+  <line x1="336" y1="102" x2="364" y2="102" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="364,97 368,102 364,107" fill="#1e293b"/>
+
+</svg>

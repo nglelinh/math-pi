@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <rect width="460" height="190" fill="#ffffff"/>
+  <!-- Left panel: problem diagram (5 congruent 9x5 rectangles: top-right row of 2, middle-right? Wait: let's check page 31!) -->
+  <!-- Total width 27cm (3 units of 9), total height 15cm (3 units of 5).
+       Row 1 (top, y=0..5): rects at x=9..18 and x=18..27 (2 rects)
+       Row 2 (mid, y=5..10): rects at x=0..9 and x=9..18 (2 rects)
+       Row 3 (bot, y=10..15): rect at x=0..9 (1 rect)
+       Total 5 rects!
+       C = bottom-left (0, 15). B = top-right (27, 0). A = on top edge at (21, 0) since AB=6.
+       Scale: 1 cm = 6.4 px => 27cm = 172.8 px, 15cm = 96 px.
+       Left panel origin: (44, 34). Right panel origin: (264, 34). -->
+  <g stroke="#1a1a1a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left panel -->
+    <!-- Rectangles: (1,0), (2,0), (0,1), (1,1), (0,2) with w=57.6, h=32 -->
+    <rect x="101.6" y="34" width="57.6" height="32"/>
+    <rect x="159.2" y="34" width="57.6" height="32"/>
+    <rect x="44" y="66" width="57.6" height="32"/>
+    <rect x="101.6" y="66" width="57.6" height="32"/>
+    <rect x="44" y="98" width="57.6" height="32"/>
+    <!-- Segment AC: C=(44, 130), A=(44 + 21*6.4, 34) = (178.4, 34) -->
+    <line x1="44" y1="130" x2="178.4" y2="34" stroke-width="1.5"/>
+    <!-- Braces/dimensions for 15 cm and 27 cm -->
+    <line x1="36" y1="34" x2="36" y2="130" stroke="#555" stroke-width="1"/>
+    <line x1="33" y1="34" x2="39" y2="34" stroke="#555" stroke-width="1"/>
+    <line x1="33" y1="130" x2="39" y2="130" stroke="#555" stroke-width="1"/>
+    <line x1="44" y1="146" x2="216.8" y2="146" stroke="#555" stroke-width="1"/>
+    <line x1="44" y1="143" x2="44" y2="149" stroke="#555" stroke-width="1"/>
+    <line x1="216.8" y1="143" x2="216.8" y2="149" stroke="#555" stroke-width="1"/>
+
+    <!-- Right panel (solution with point D) -->
+    <rect x="321.6" y="34" width="57.6" height="32"/>
+    <rect x="379.2" y="34" width="57.6" height="32"/>
+    <rect x="264" y="66" width="57.6" height="32"/>
+    <rect x="321.6" y="66" width="57.6" height="32"/>
+    <rect x="264" y="98" width="57.6" height="32"/>
+    <!-- Dashed completion to D=(264, 34) -->
+    <line x1="264" y1="34" x2="321.6" y2="34" stroke-dasharray="5,4"/>
+    <line x1="264" y1="34" x2="264" y2="66" stroke-dasharray="5,4"/>
+    <!-- Segment AC -->
+    <line x1="264" y1="130" x2="398.4" y2="34" stroke-width="1.5"/>
+  </g>
+  <!-- Points -->
+  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="1.3">
+    <circle cx="44" cy="130" r="2.7"/>
+    <circle cx="178.4" cy="34" r="2.7"/>
+    <circle cx="216.8" cy="34" r="2.7"/>
+    <circle cx="264" cy="34" r="2.7"/>
+    <circle cx="264" cy="130" r="2.7"/>
+    <circle cx="398.4" cy="34" r="2.7"/>
+    <circle cx="436.8" cy="34" r="2.7"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="14" fill="#1a1a1a">
+    <text x="174" y="25">A</text>
+    <text x="213" y="25">B</text>
+    <text x="38" y="144">C</text>
+    <text x="252" y="29">D</text>
+    <text x="394" y="25">A</text>
+    <text x="433" y="25">B</text>
+    <text x="250" y="135">C</text>
+  </g>
+  <g font-family="serif" font-size="12" fill="#1a1a1a" text-anchor="middle">
+    <text x="18" y="86">15 cm</text>
+    <text x="130" y="164">27 cm</text>
+    <text x="130" y="182" font-style="italic">Hình đề bài</text>
+    <text x="350" y="182" font-style="italic">Hình lời giải</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .arc { fill: #cbd5e1; fill-opacity: 0.55; stroke: #475569; stroke-width: 1.2; }
+  </style>
+  <!-- Line l -->
+  <line x1="40" y1="210" x2="360" y2="210" class="line"/>
+  <!-- Line l'' (parallel to l through P) -->
+  <line x1="40" y1="78" x2="360" y2="78" class="line"/>
+  <!-- Line l' through P sloping down-right -->
+  <line x1="60" y1="48" x2="345" y2="148" class="line"/>
+  <!-- Transversal t through Q(105,210) and P(146,78) -->
+  <line x1="92" y1="252" x2="160" y2="33" class="line"/>
+  <!-- Angle arcs at P -->
+  <path d="M 146 78 L 139 100 A 23 23 0 0 0 168 85.7 Z" class="arc"/>
+  <path d="M 146 78 L 168 85.7 A 23 23 0 0 0 169 78 Z" fill="#94a3b8" fill-opacity="0.45" stroke="#475569" stroke-width="1.2"/>
+  <!-- Points -->
+  <circle cx="146" cy="78" r="3" fill="#0f172a"/>
+  <circle cx="105" cy="210" r="3" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="132" y="68" class="lbl">P</text>
+  <text x="108" y="232" class="lbl">Q</text>
+  <text x="106" y="152" class="lbl">t</text>
+  <text x="295" y="232" class="lbl">l</text>
+  <text x="295" y="114" class="lbl">l'</text>
+  <text x="295" y="68" class="lbl">l''</text>
+
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <rect width="280" height="280" fill="#ffffff"/>
+  <g stroke="#1a1a1a" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Triangle ABC: B=(140,28), A=(62,242), C=(218,242) -->
+    <!-- B = 40 deg => base = 2 * L * sin(20 deg). L = 228 => half-base = 228*0.342 = 78 => A=(62,242), C=(218,242), h=214 => B=(140,28) -->
+    <!-- AC = 156. BM = AC = 156, angle ABM = 10 deg => angle of BM from vertical = 20-10 = 10 deg to left -->
+    <!-- M = (140 - 156*sin(10 deg), 28 + 156*cos(10 deg)) = (140 - 27.1, 28 + 153.6) = (112.9, 181.6) -->
+    <polygon points="140,28 62,242 218,242"/>
+    <line x1="140" y1="28" x2="112.9" y2="181.6"/>
+    <line x1="62" y1="242" x2="112.9" y2="181.6"/>
+    <line x1="218" y1="242" x2="112.9" y2="181.6"/>
+    <!-- Angle arc for 40 deg at B -->
+    <path d="M 129.7,56.2 A 30,30 0 0 0 150.3,56.2" stroke-width="1.2"/>
+    <path d="M 127.7,61.8 A 36,36 0 0 0 152.3,61.8" stroke-width="1.2"/>
+    <!-- Angle arc for 10 deg ABM -->
+    <path d="M 124.3,71.2 A 46,46 0 0 0 132.0,73.3" stroke-width="1.2"/>
+    <!-- Equal double tick marks on BM and AC -->
+    <!-- Midpoint of BM: (126.45, 104.8), dir=(-0.174, 0.985), normal=(0.985, 0.174) -->
+    <line x1="120.5" y1="101.8" x2="132.4" y2="103.8" stroke-width="1.3"/>
+    <line x1="119.9" y1="105.8" x2="131.8" y2="107.8" stroke-width="1.3"/>
+    <!-- Midpoint of AC: (140, 242) -->
+    <line x1="138" y1="236" x2="138" y2="248" stroke-width="1.3"/>
+    <line x1="142" y1="236" x2="142" y2="248" stroke-width="1.3"/>
+  </g>
+  <!-- Points -->
+  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4">
+    <circle cx="140" cy="28" r="3"/>
+    <circle cx="62" cy="242" r="3"/>
+    <circle cx="218" cy="242" r="3"/>
+    <circle cx="112.9" cy="181.6" r="3"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="16" fill="#1a1a1a">
+    <text x="144" y="22">B</text>
+    <text x="44" y="256">A</text>
+    <text x="224" y="256">C</text>
+    <text x="118" y="176">M</text>
+  </g>
+  <g font-family="serif" font-size="13" fill="#1a1a1a">
+    <text x="142" y="84">40°</text>
+    <text x="117" y="92" font-size="12">10°</text>
+  </g>
+</svg>

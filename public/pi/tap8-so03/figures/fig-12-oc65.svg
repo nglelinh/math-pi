@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 68" width="320" height="68">
+  <rect width="320" height="68" fill="#ffffff"/>
+  <g stroke="#1a1a1a" stroke-width="1.5">
+    <!-- n white stones -->
+    <circle cx="34" cy="22" r="9" fill="#ffffff"/>
+    <circle cx="58" cy="22" r="9" fill="#ffffff"/>
+    <circle cx="130" cy="22" r="9" fill="#ffffff"/>
+    <!-- n black stones -->
+    <circle cx="174" cy="22" r="9" fill="#1a1a1a"/>
+    <circle cx="198" cy="22" r="9" fill="#1a1a1a"/>
+    <circle cx="270" cy="22" r="9" fill="#1a1a1a"/>
+  </g>
+  <!-- Dots -->
+  <g fill="#1a1a1a" font-family="serif" font-size="20" text-anchor="middle">
+    <text x="94" y="27">…</text>
+    <text x="234" y="27">…</text>
+  </g>
+  <!-- Braces under white and black groups -->
+  <g stroke="#1a1a1a" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <path d="M 24,36 Q 24,43 32,43 L 74,43 Q 82,43 82,49 Q 82,43 90,43 L 132,43 Q 140,43 140,36"/>
+    <path d="M 164,36 Q 164,43 172,43 L 214,43 Q 222,43 222,49 Q 222,43 230,43 L 272,43 Q 280,43 280,36"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#1a1a1a" text-anchor="middle">
+    <text x="82" y="63">n</text>
+    <text x="222" y="63">n</text>
+  </g>
+</svg>
