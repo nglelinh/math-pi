@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140">
+  <rect width="320" height="140" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.3" fill="none">
+    <line x1="25" y1="115" x2="25" y2="18"/>
+    <polyline points="22,24 25,18 28,24"/>
+    <line x1="25" y1="105" x2="305" y2="105"/>
+    <polyline points="299,102 305,105 299,108"/>
+    <!-- Sawtooth -->
+    <polyline points="45,80 65,105 65,45 125,105 125,45 185,105 185,45 245,105 245,45 290,90" stroke="#1e293b" stroke-width="1.5"/>
+    <!-- Q* horizontal dashed -->
+    <line x1="25" y1="45" x2="65" y2="45" stroke-dasharray="3 3"/>
+    <!-- Reorder point Ld dashed -->
+    <line x1="25" y1="80" x2="280" y2="80" stroke-dasharray="3 3"/>
+    <!-- Vertical dashed for L -->
+    <line x1="100" y1="80" x2="100" y2="118" stroke-dasharray="2 2"/>
+    <line x1="125" y1="105" x2="125" y2="118" stroke-dasharray="2 2"/>
+    <line x1="100" y1="112" x2="125" y2="112"/>
+    <line x1="160" y1="80" x2="160" y2="118" stroke-dasharray="2 2"/>
+    <line x1="185" y1="105" x2="185" y2="118" stroke-dasharray="2 2"/>
+    <line x1="160" y1="112" x2="185" y2="112"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="14" y="49">Q*</text>
+    <text x="112" y="128">L</text>
+    <text x="172" y="128">L</text>
+  </g>
+</svg>

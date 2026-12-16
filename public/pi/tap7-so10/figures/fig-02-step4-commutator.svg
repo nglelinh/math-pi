@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+  <rect width="460" height="120" fill="#ffffff"/>
+  <!-- 1 -->
+  <polygon points="32,20 72,20 88,58 72,96 32,96 16,58" fill="#f8fafc" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="16" y1="58" x2="88" y2="58" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="50" y="14" font-family="serif" font-style="italic" font-size="11" fill="#0f172a">d</text>
+  <text x="50" y="109" font-family="serif" font-style="italic" font-size="11" fill="#0f172a">d⁻¹</text>
+  <text x="14" y="40" font-family="serif" font-style="italic" font-size="11" fill="#dc2626">c</text>
+  <text x="84" y="40" font-family="serif" font-style="italic" font-size="11" fill="#dc2626">c⁻¹</text>
+  <text x="50" y="53" font-family="serif" font-style="italic" font-size="11" fill="#2563eb">e</text>
+  <text x="104" y="63" font-family="serif" font-size="16" fill="#0f172a">≈</text>
+  <!-- 2 -->
+  <polygon points="145,20 185,20 201,58 185,96 145,96 129,58" fill="#f8fafc" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="129" y1="58" x2="201" y2="58" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="163" y="14" font-family="serif" font-style="italic" font-size="11" fill="#2563eb">e</text>
+  <text x="163" y="109" font-family="serif" font-style="italic" font-size="11" fill="#2563eb">e⁻¹</text>
+  <text x="163" y="53" font-family="serif" font-style="italic" font-size="11" fill="#dc2626">d</text>
+  <text x="217" y="63" font-family="serif" font-size="16" fill="#0f172a">≈</text>
+  <!-- 3 -->
+  <polygon points="258,20 298,20 314,58 298,96 258,96 242,58" fill="#f8fafc" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="278" y1="20" x2="278" y2="96" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="276" y="14" font-family="serif" font-style="italic" font-size="11" fill="#2563eb">e</text>
+  <text x="282" y="62" font-family="serif" font-style="italic" font-size="11" fill="#16a34a">f</text>
+  <text x="330" y="63" font-family="serif" font-size="16" fill="#0f172a">≈</text>
+  <!-- 4 -->
+  <polygon points="372,20 412,20 428,58 412,96 372,96 356,58" fill="#f8fafc" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="372" y1="20" x2="428" y2="58" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="390" y="14" font-family="serif" font-style="italic" font-size="11" fill="#16a34a">f</text>
+  <text x="356" y="40" font-family="serif" font-style="italic" font-size="11" fill="#2563eb">e</text>
+  <text x="422" y="40" font-family="serif" font-style="italic" font-size="11" fill="#2563eb">e⁻¹</text>
+  <text x="390" y="109" font-family="serif" font-style="italic" font-size="11" fill="#16a34a">f⁻¹</text>
+</svg>

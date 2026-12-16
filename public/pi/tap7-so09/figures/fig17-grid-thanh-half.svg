@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 212" width="220" height="212">
+  <rect width="220" height="212" fill="#ffffff"/>
+  <text x="182.0" y="40.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">H</text>
+  <text x="146.0" y="76.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">H</text>
+  <text x="182.0" y="76.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">N</text>
+  <text x="110.0" y="112.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">H</text>
+  <text x="146.0" y="112.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">N</text>
+  <text x="182.0" y="112.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">A</text>
+  <text x="74.0" y="148.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">H</text>
+  <text x="110.0" y="148.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">N</text>
+  <rect x="128" y="124" width="36" height="36" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/>
+  <text x="146.0" y="148.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">A</text>
+  <text x="182.0" y="148.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">H</text>
+  <text x="38.0" y="184.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">H</text>
+  <text x="74.0" y="184.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">N</text>
+  <rect x="92" y="160" width="36" height="36" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/>
+  <text x="110.0" y="184.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">A</text>
+  <rect x="128" y="160" width="36" height="36" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="146.0" y="184.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">H</text>
+  <rect x="164" y="160" width="36" height="36" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="182.0" y="184.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">T</text>
+</svg>

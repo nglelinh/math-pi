@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" width="320" height="130">
+  <rect width="320" height="130" fill="#ffffff"/>
+  <!-- S: both arcs left-to-right -->
+  <g transform="translate(80,58)">
+    <circle cx="0" cy="0" r="38" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="-38" cy="0" r="2.8" fill="#0f172a"/>
+    <circle cx="38" cy="0" r="2.8" fill="#0f172a"/>
+    <polygon points="-4,-42 5,-38 -4,-34" fill="#dc2626"/>
+    <polygon points="-4,34 5,38 -4,42" fill="#dc2626"/>
+    <text x="0" y="-46" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">a</text>
+    <text x="0" y="30" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">a</text>
+    <text x="0" y="60" font-family="serif" font-weight="bold" font-size="13" text-anchor="middle">𝕊</text>
+  </g>
+  <!-- P: top left-to-right, bottom right-to-left -->
+  <g transform="translate(240,58)">
+    <circle cx="0" cy="0" r="38" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="-38" cy="0" r="2.8" fill="#0f172a"/>
+    <circle cx="38" cy="0" r="2.8" fill="#0f172a"/>
+    <polygon points="-4,-42 5,-38 -4,-34" fill="#dc2626"/>
+    <polygon points="4,34 -5,38 4,42" fill="#dc2626"/>
+    <text x="0" y="-46" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">a</text>
+    <text x="0" y="30" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">a</text>
+    <text x="0" y="60" font-family="serif" font-weight="bold" font-size="13" text-anchor="middle">ℙ</text>
+  </g>
+</svg>

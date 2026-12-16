@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" width="380" height="120">
+  <rect width="380" height="120" fill="#ffffff"/>
+  <!-- Left: interval on R -->
+  <line x1="20" y1="65" x2="180" y2="65" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="65" y1="65" x2="135" y2="65" stroke="#dc2626" stroke-width="3.5"/>
+  <circle cx="65" cy="65" r="3" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="135" cy="65" r="3" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="100" cy="65" r="3" fill="#0f172a"/>
+  <g font-family="serif" font-style="italic" font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="65" y="86">x - ε</text>
+    <text x="100" y="86">x</text>
+    <text x="135" y="86">x + ε</text>
+    <text x="172" y="55" font-style="normal">ℝ</text>
+  </g>
+  <!-- Right: Disk D with interior and boundary neighborhoods -->
+  <circle cx="290" cy="60" r="44" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="280" cy="58" r="14" fill="#fca5a5" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="280" cy="58" r="2.5" fill="#0f172a"/>
+  <path d="M 326,35 A 14,14 0 0 0 332,57 A 44,44 0 0 0 326,35 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="1.2"/>
+  <circle cx="330" cy="45" r="2.5" fill="#0f172a"/>
+  <text x="290" y="116" font-family="serif" font-size="12" fill="#0f172a" text-anchor="middle">Lân cận điểm trong và điểm biên trong D̄</text>
+</svg>

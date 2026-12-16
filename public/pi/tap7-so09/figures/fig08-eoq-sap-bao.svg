@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 165" width="280" height="165">
+  <rect width="280" height="165" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.3" fill="none">
+    <line x1="35" y1="142" x2="35" y2="18"/>
+    <polyline points="32,24 35,18 38,24"/>
+    <line x1="35" y1="138" x2="265" y2="138"/>
+    <polyline points="259,135 265,138 259,141"/>
+    <!-- Curve C(S) -->
+    <path d="M 42,26 C 65,78 95,105 130,105 C 175,105 215,88 252,70" stroke="#1e293b" stroke-width="1.6"/>
+    <!-- s* at x=75, y=75; S* at x=130, y=105 -->
+    <line x1="75" y1="75" x2="75" y2="138"/>
+    <line x1="130" y1="105" x2="130" y2="138" stroke-dasharray="3 3"/>
+    <line x1="75" y1="75" x2="135" y2="75"/>
+    <line x1="130" y1="75" x2="130" y2="105"/>
+    <polyline points="127,81 130,75 133,81"/>
+    <polyline points="127,99 130,105 133,99"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="18" y="34">C(S)</text>
+    <text x="75" y="154">s*</text>
+    <text x="130" y="154">S*</text>
+    <text x="142" y="94">K</text>
+    <text x="262" y="153">S</text>
+  </g>
+</svg>

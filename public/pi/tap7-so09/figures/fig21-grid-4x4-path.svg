@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 232" width="232" height="232">
+  <rect width="232" height="232" fill="#ffffff"/>
+  <rect x="20" y="20" width="192" height="192" fill="none" stroke="#9f1239" stroke-width="2"/>
+  <line x1="20" y1="68" x2="212" y2="68" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="68" y1="20" x2="68" y2="212" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="20" y1="116" x2="212" y2="116" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="116" y1="20" x2="116" y2="212" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="20" y1="164" x2="212" y2="164" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="164" y1="20" x2="164" y2="212" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <rect x="68" y="164" width="48" height="48" fill="#ffe4e6"/>
+  <line x1="68" y1="164" x2="68" y2="212" stroke="#9f1239" stroke-width="2"/>
+  <line x1="68" y1="164" x2="116" y2="164" stroke="#9f1239" stroke-width="2"/>
+  <line x1="116" y1="164" x2="116" y2="212" stroke="#9f1239" stroke-width="2"/>
+  <line x1="20" y1="116" x2="164" y2="116" stroke="#9f1239" stroke-width="2"/>
+  <line x1="164" y1="116" x2="164" y2="164" stroke="#9f1239" stroke-width="2"/>
+  <line x1="68" y1="68" x2="212" y2="68" stroke="#9f1239" stroke-width="2"/>
+  <text x="44.0" y="51.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">4</text>
+  <text x="92.0" y="51.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">8</text>
+  <text x="140.0" y="51.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">12</text>
+  <text x="188.0" y="51.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">16</text>
+  <text x="44.0" y="99.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">3</text>
+  <text x="92.0" y="99.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">6</text>
+  <text x="140.0" y="99.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">9</text>
+  <text x="188.0" y="99.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">12</text>
+  <text x="44.0" y="147.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">2</text>
+  <text x="92.0" y="147.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">4</text>
+  <text x="140.0" y="147.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">6</text>
+  <text x="188.0" y="147.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">8</text>
+  <text x="44.0" y="195.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">1</text>
+  <text x="92.0" y="195.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">2</text>
+  <text x="140.0" y="195.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">3</text>
+  <text x="188.0" y="195.0" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#1e293b">4</text>
+</svg>

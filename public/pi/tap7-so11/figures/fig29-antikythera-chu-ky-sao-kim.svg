@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" width="380" height="250">
+  <rect width="380" height="250" fill="#ffffff"/>
+  <style>
+    .hdr { font-family: sans-serif; font-style: italic; font-size: 15px; font-weight: 600; fill: #0f172a; }
+    .val { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .red { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #b91c1c; }
+    .blue { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d4ed8; }
+  </style>
+  <!-- Row 1: p, q, r, s -->
+  <text x="55" y="28" text-anchor="middle" class="hdr">p</text>
+  <text x="140" y="28" text-anchor="middle" class="hdr">q</text>
+  <text x="225" y="28" text-anchor="middle" class="hdr">r</text>
+  <text x="310" y="28" text-anchor="middle" class="hdr">s</text>
+  <rect x="15" y="36" width="170" height="32" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <rect x="185" y="36" width="170" height="32" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="55" y="58" text-anchor="middle" class="val">5</text>
+  <text x="140" y="58" text-anchor="middle" class="red">8</text>
+  <text x="225" y="58" text-anchor="middle" class="val">720</text>
+  <text x="310" y="58" text-anchor="middle" class="val">1151</text>
+
+  <!-- Row 2: p+r, q+s -->
+  <text x="55" y="92" text-anchor="middle" class="hdr">p+r</text>
+  <text x="140" y="92" text-anchor="middle" class="hdr">q+s</text>
+  <rect x="15" y="100" width="170" height="32" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="55" y="122" text-anchor="middle" class="val">725</text>
+  <text x="140" y="122" text-anchor="middle" class="val">1159</text>
+
+  <!-- Row 3: 2p+r, 2q+s, p+2r, q+2s -->
+  <text x="55" y="156" text-anchor="middle" class="hdr">2p+r</text>
+  <text x="140" y="156" text-anchor="middle" class="hdr">2q+s</text>
+  <text x="225" y="156" text-anchor="middle" class="hdr">p+2r</text>
+  <text x="310" y="156" text-anchor="middle" class="hdr">q+2s</text>
+  <rect x="15" y="164" width="170" height="32" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="185" y="164" width="170" height="32" fill="#f8fafc" stroke="#0f172a" stroke-width="2.4"/>
+  <text x="55" y="186" text-anchor="middle" class="val">730</text>
+  <text x="140" y="186" text-anchor="middle" class="val">1167</text>
+  <text x="225" y="186" text-anchor="middle" class="blue">1445</text>
+  <text x="310" y="186" text-anchor="middle" class="red">2310</text>
+
+  <!-- Row 4: 3p+r, 3q+s, p+3r, q+3s -->
+  <text x="55" y="218" text-anchor="middle" class="hdr">3p+r</text>
+  <text x="140" y="218" text-anchor="middle" class="hdr">3q+s</text>
+  <text x="225" y="218" text-anchor="middle" class="hdr">p+3r</text>
+  <text x="310" y="218" text-anchor="middle" class="hdr">q+3s</text>
+  <rect x="15" y="224" width="170" height="24" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="185" y="224" width="170" height="24" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="55" y="241" text-anchor="middle" class="val">735</text>
+  <text x="140" y="241" text-anchor="middle" class="red">1175</text>
+  <text x="225" y="241" text-anchor="middle" class="val">2165</text>
+  <text x="310" y="241" text-anchor="middle" class="val">3461</text>
+</svg>
