@@ -11,21 +11,21 @@
   var pageLang = String(window.COURSE_SEARCH_LANG || document.documentElement.lang || 'vi').toLowerCase().slice(0, 2);
   var VI = pageLang !== 'en';
   var T = VI ? {
-    open: 'Tìm kiếm', openTitle: 'Tìm kiếm bài học (phím / hoặc Ctrl+K)', btnLabel: 'Tìm kiếm',
-    sidebar: 'Tìm kiếm bài học...', placeholder: 'Tìm bài học, khái niệm, từ khoá...',
+    open: 'Tìm kiếm', openTitle: 'Tìm kiếm bài viết (phím / hoặc Ctrl+K)', btnLabel: 'Tìm kiếm',
+    sidebar: 'Tìm kiếm bài viết...', placeholder: 'Tìm bài viết, khái niệm, từ khoá...',
     clear: 'Xóa', close: 'Đóng', all: 'Tất cả', filterLabel: 'Lọc theo chương', chapter: 'Chương',
     hint: 'Gõ không dấu đều được', nav: 'chọn', openKey: 'mở', closeKey: 'đóng',
-    found: function (n) { return 'Tìm thấy ' + n + ' bài học'; },
-    quick: function (n) { return 'Danh sách nhanh (' + n + ' bài học)'; },
-    empty: function (q) { return 'Không tìm thấy bài học nào khớp với <strong>"' + q + '"</strong>.<br>Thử từ khoá ngắn hơn hoặc gõ không dấu.'; }
+    found: function (n) { return 'Tìm thấy ' + n + ' bài viết'; },
+    quick: function (n) { return 'Danh sách nhanh (' + n + ' bài viết)'; },
+    empty: function (q) { return 'Không tìm thấy bài viết nào khớp với <strong>"' + q + '"</strong>.<br>Thử từ khoá ngắn hơn hoặc gõ không dấu.'; }
   } : {
-    open: 'Search', openTitle: 'Search lessons (press / or Ctrl+K)', btnLabel: 'Search',
-    sidebar: 'Search lessons...', placeholder: 'Search lessons, concepts, keywords...',
+    open: 'Search', openTitle: 'Search articles (press / or Ctrl+K)', btnLabel: 'Search',
+    sidebar: 'Search articles...', placeholder: 'Search articles, concepts, keywords...',
     clear: 'Clear', close: 'Close', all: 'All', filterLabel: 'Filter by chapter', chapter: 'Chapter',
     hint: 'Accents are ignored', nav: 'select', openKey: 'open', closeKey: 'close',
-    found: function (n) { return n + ' lesson' + (n === 1 ? '' : 's') + ' found'; },
-    quick: function (n) { return 'Quick list (' + n + ' lessons)'; },
-    empty: function (q) { return 'No lesson matches <strong>"' + q + '"</strong>.<br>Try a shorter keyword.'; }
+    found: function (n) { return n + ' article' + (n === 1 ? '' : 's') + ' found'; },
+    quick: function (n) { return 'Quick list (' + n + ' articles)'; },
+    empty: function (q) { return 'No article matches <strong>"' + q + '"</strong>.<br>Try a shorter keyword.'; }
   };
 
   var ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>';
