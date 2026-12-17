@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260">
+  <rect width="380" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Saddle surface -->
+  <path d="M 55,95 Q 190,155 325,95 Q 290,175 325,215 Q 190,155 55,215 Q 90,175 55,95 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Grid lines -->
+  <path d="M 95,112 Q 190,152 285,112" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M 95,198 Q 190,158 285,198" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Principal curve 1 (curving upward) -->
+  <path d="M 85,108 Q 190,185 295,108" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <!-- Principal curve 2 (curving downward) -->
+  <path d="M 135,204 Q 190,108 245,204" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <!-- Normal vector N at P(190, 147) -->
+  <line x1="190" y1="147" x2="190" y2="45" stroke="#1e293b" stroke-width="2" marker-end="url(#arrN)"/>
+  <!-- Point P -->
+  <circle cx="190" cy="147" r="4" fill="#0f172a"/>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="198" y="52" font-weight="bold">N</text>
+    <text x="199" y="146" font-weight="bold">P</text>
+  </g>
+  <g font-family="sans-serif" font-size="12">
+    <text x="298" y="102" fill="#dc2626">k₁ &gt; 0</text>
+    <text x="250" y="210" fill="#2563eb">k₂ &lt; 0</text>
+    <text x="190" y="244" text-anchor="middle" fill="#475569">Hai đường cong chính vuông góc tại P (K = k₁·k₂ &lt; 0)</text>
+  </g>
+</svg>

@@ -3249,6 +3249,91 @@ issues:
     title: Đố vui
     pages: '65'
     url: /pi/tap4-so06/do-vui/
+- slug: tap4-so07-08
+  volume: 4
+  issue: 7-8
+  year: 2020
+  label: Tập 4 · Số 7–8
+  title: Tạp chí Pi — Tập 4 · Số 7–8 (Tháng 8/2020)
+  pages: '68'
+  cover: /public/pi/tap4-so07-08/photos/cover.webp
+  url: /pi/tap4-so07-08/
+  articles:
+  - slug: 01-lieu-mot-chiec-xe-hoi-dat-tien-se-re-hon-neu-tinh-lau-dai
+    section: Toán học và Cuộc sống
+    title: Liệu một chiếc xe hơi đắt tiền sẽ rẻ hơn nếu tính lâu dài?
+    pages: 2–6
+    url: /pi/tap4-so07-08/lieu-mot-chiec-xe-hoi-dat-tien-se-re-hon-neu-tinh-lau-dai/
+  - slug: 02-tinh-sang-tao-trong-nghe-thuat-va-toan-hoc
+    section: Quán Toán
+    title: Tính sáng tạo trong nghệ thuật và toán học
+    pages: 8–11
+    url: /pi/tap4-so07-08/tinh-sang-tao-trong-nghe-thuat-va-toan-hoc/
+  - slug: 03-mot-buc-tranh-ve-bat-dang-thuc
+    section: Quán Toán
+    title: Một “bức tranh” về bất đẳng thức
+    pages: 12–13
+    url: /pi/tap4-so07-08/mot-buc-tranh-ve-bat-dang-thuc/
+  - slug: 04-tai-sao-can-xac-dinh-lai-van-de-giao-duc-toan-hoc
+    section: Diễn đàn dạy và học toán
+    title: Tại sao cần xác định lại vấn đề giáo dục toán học
+    pages: 14–19
+    url: /pi/tap4-so07-08/tai-sao-can-xac-dinh-lai-van-de-giao-duc-toan-hoc/
+  - slug: 05-mot-tuan-tuoi-dep
+    section: Toán của Bi
+    title: Một tuần tươi đẹp
+    pages: '20'
+    url: /pi/tap4-so07-08/mot-tuan-tuoi-dep/
+  - slug: 06-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 21–22
+    url: /pi/tap4-so07-08/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-loi-giai-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 4 năm 2020)
+    pages: 23–25
+    url: /pi/tap4-so07-08/loi-giai-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 08-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 26–38
+    url: /pi/tap4-so07-08/thach-thuc-toan-hoc/
+  - slug: 09-loi-giai-cua-euler-cho-phuong-trinh-nghiem-nguyen
+    section: Học cùng Pi
+    title: Lời giải của Euler cho phương trình nghiệm nguyên y² = x³ + 1
+    pages: 40–43
+    url: /pi/tap4-so07-08/loi-giai-cua-euler-cho-phuong-trinh-nghiem-nguyen/
+  - slug: 10-chia-ba-mot-doan-thang-bang-thuoc-ke-va-compa
+    section: Học cùng Pi
+    title: Chia ba một đoạn thẳng bằng thước kẻ và compa
+    pages: '44'
+    url: /pi/tap4-so07-08/chia-ba-mot-doan-thang-bang-thuoc-ke-va-compa/
+  - slug: 11-phuong-trinh-mordell-va-mot-so-cach-tiep-can
+    section: Đường vào Toán học
+    title: Phương trình Mordell và một số cách tiếp cận
+    pages: 45–51
+    url: /pi/tap4-so07-08/phuong-trinh-mordell-va-mot-so-cach-tiep-can/
+  - slug: 12-lich-su-so-phuc-phan-3
+    section: Lịch sử Toán học
+    title: 'Lịch sử số phức: Khảo sát lịch sử và một vài quan điểm sư phạm (Phần III)'
+    pages: 52–56
+    url: /pi/tap4-so07-08/lich-su-so-phuc-phan-3/
+  - slug: 13-toan-hoc-cua-cau-vong-phan-1
+    section: Tìm hiểu Khoa học
+    title: 'Toán học của cầu vồng — Phần I: Hình dạng và màu sắc của cầu vồng'
+    pages: 57–61
+    url: /pi/tap4-so07-08/toan-hoc-cua-cau-vong-phan-1/
+  - slug: 14-xu-ly-uu-the-hon-quan-trong-co-vua
+    section: Góc Cờ
+    title: Xử lý ưu thế hơn quân trong cờ vua
+    pages: 62–64
+    url: /pi/tap4-so07-08/xu-ly-uu-the-hon-quan-trong-co-vua/
+  - slug: 15-do-vui
+    section: Đố vui
+    title: 'Đố vui: Xác định tốc độ đoàn tàu'
+    pages: '65'
+    url: /pi/tap4-so07-08/do-vui/
 - slug: tap4-so09
   volume: 4
   issue: '9'
@@ -3399,6 +3484,226 @@ issues:
     title: Ưu thế hai tượng
     pages: 60-64
     url: /pi/tap4-so10/uu-the-hai-tuong/
+- slug: tap4-so11
+  volume: 4
+  issue: '11'
+  year: 2020
+  label: Tập 4 · Số 11
+  title: Tạp chí Pi — Tập 4 · Số 11 (Tháng 11/2020)
+  pages: '68'
+  cover: /public/pi/tap4-so11/photos/cover.webp
+  url: /pi/tap4-so11/
+  articles:
+  - slug: 01-toan-hoc-va-ao-thuat
+    section: Toán học và Cuộc sống
+    title: Toán học và ảo thuật
+    pages: 2-5
+    url: /pi/tap4-so11/toan-hoc-va-ao-thuat/
+  - slug: 02-long-hieu-khach-o-khach-san-grand-hilbert-vo-han-lon-nhu-the-nao
+    section: Quán Toán
+    title: Lòng hiếu khách ở khách sạn Grand Hilbert. Vô hạn lớn như thế nào?
+    pages: 6-9
+    url: /pi/tap4-so11/long-hieu-khach-o-khach-san-grand-hilbert-vo-han-lon-nhu-the-nao/
+  - slug: 03-chiec-taxi-va-tong-hai-so-lap-phuong
+    section: Đường vào Toán học
+    title: Chiếc taxi và tổng hai số lập phương
+    pages: 10-18
+    url: /pi/tap4-so11/chiec-taxi-va-tong-hai-so-lap-phuong/
+  - slug: 04-meo-dem-hinh-dem-tam-giac-phan-ii
+    section: Toán của Bi
+    title: '“Mẹo” đếm hình: Đếm tam giác (Phần II)'
+    pages: 20-23
+    url: /pi/tap4-so11/meo-dem-hinh-dem-tam-giac-phan-ii/
+  - slug: 05-ba-chiec-hop-va-co-thu-ky
+    section: Toán của Bi
+    title: Ba chiếc hộp và cô thư ký
+    pages: '23'
+    url: /pi/tap4-so11/ba-chiec-hop-va-co-thu-ky/
+  - slug: 06-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: '24'
+    url: /pi/tap4-so11/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-loi-giai-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 7-8 năm 2020)
+    pages: 25-27
+    url: /pi/tap4-so11/loi-giai-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 08-thach-thuc-toan-hoc-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P451–P460)
+    pages: 28-30
+    url: /pi/tap4-so11/thach-thuc-toan-hoc-de-ra-ky-nay/
+  - slug: 09-thach-thuc-toan-hoc-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P421–P430)
+    pages: 30-38
+    url: /pi/tap4-so11/thach-thuc-toan-hoc-giai-bai-ky-truoc/
+  - slug: 10-day-de-bruijn
+    section: Học cùng Pi
+    title: Dãy De Bruijn
+    pages: 39-41
+    url: /pi/tap4-so11/day-de-bruijn/
+  - slug: 11-loi-giai-mot-so-bai-toan-trong-ky-thi-abitur-cua-bang-bayern-duc-nam-2019
+    section: Các kỳ thi toán
+    title: Lời giải một số bài toán trong kỳ thi Abitur của bang Bayern (Đức) năm 2019
+    pages: 42-48
+    url: /pi/tap4-so11/loi-giai-mot-so-bai-toan-trong-ky-thi-abitur-cua-bang-bayern-duc-nam-2019/
+  - slug: 12-cac-bai-toan-ung-dung-cua-torricelli-tu-duong-cycloid-toi-thi-nghiem-ap-suat-va-nhung-kho-khan-mang-tinh-thoi-dai
+    section: Lịch sử Toán học
+    title: 'Các bài toán ứng dụng của Torricelli: Từ đường cycloid tới thí nghiệm áp suất và những khó khăn mang tính thời đại'
+    pages: 49-53
+    url: /pi/tap4-so11/cac-bai-toan-ung-dung-cua-torricelli-tu-duong-cycloid-toi-thi-nghiem-ap-suat-va-nhung-kho-khan-mang-tinh-thoi-dai/
+  - slug: 13-mang-toan-va-sach-toan-toi-truong-pho-thong
+    section: Đời sống Toán học
+    title: Mang Toán và sách toán tới trường phổ thông
+    pages: 54-55
+    url: /pi/tap4-so11/mang-toan-va-sach-toan-toi-truong-pho-thong/
+  - slug: 14-lich-su-an-giau-trong-bang-tuan-hoan
+    section: Tìm hiểu Khoa học
+    title: Lịch sử ẩn giấu trong bảng tuần hoàn
+    pages: 56-59
+    url: /pi/tap4-so11/lich-su-an-giau-trong-bang-tuan-hoan/
+  - slug: 15-tam-quan-trong-cua-quan-chot
+    section: Góc Cờ
+    title: Tầm quan trọng của quân Chốt
+    pages: 60-62
+    url: /pi/tap4-so11/tam-quan-trong-cua-quan-chot/
+- slug: tap4-so12
+  volume: 4
+  issue: '12'
+  year: 2020
+  label: Tập 4 · Số 12
+  title: Tạp chí Pi — Tập 4 · Số 12 (Tháng 12/2020)
+  pages: '68'
+  cover: /public/pi/tap4-so12/photos/cover.webp
+  url: /pi/tap4-so12/
+  articles:
+  - slug: 01-bai-toan-3x-1-phai-chang-moi-con-so-deu-dan-ve-1
+    section: Đường vào Toán học
+    title: 'Bài toán 3X+1: phải chăng mọi con số đều dẫn về 1?'
+    pages: 2-7
+    url: /pi/tap4-so12/bai-toan-3x-1-phai-chang-moi-con-so-deu-dan-ve-1/
+  - slug: 02-logarithm-va-su-xuat-hien-cua-chu-so-1
+    section: Quán Toán
+    title: Logarithm và sự xuất hiện của chữ số 1
+    pages: 8-10
+    url: /pi/tap4-so12/logarithm-va-su-xuat-hien-cua-chu-so-1/
+  - slug: 03-meo-dem-hinh-dem-hinh-chu-nhat-va-hinh-vuong-phan-i
+    section: Toán của Bi
+    title: '“Mẹo” đếm hình: Đếm hình chữ nhật và hình vuông (Phần I)'
+    pages: 12-16
+    url: /pi/tap4-so12/meo-dem-hinh-dem-hinh-chu-nhat-va-hinh-vuong-phan-i/
+  - slug: 04-ke-hoach-sup-do
+    section: Toán của Bi
+    title: Kế hoạch sụp đổ
+    pages: '17'
+    url: /pi/tap4-so12/ke-hoach-sup-do/
+  - slug: 05-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: '18'
+    url: /pi/tap4-so12/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 06-loi-giai-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Lời giải bài toán cho học sinh nhỏ tuổi (số 9/2020)
+    pages: 19-21
+    url: /pi/tap4-so12/loi-giai-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 07-thach-thuc-toan-hoc-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Thách thức kỳ này
+    pages: 22-24
+    url: /pi/tap4-so12/thach-thuc-toan-hoc-de-ra-ky-nay/
+  - slug: 08-thach-thuc-toan-hoc-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước
+    pages: 24-35
+    url: /pi/tap4-so12/thach-thuc-toan-hoc-giai-bai-ky-truoc/
+  - slug: 09-mon-toan-trong-ky-thi-tu-tai-cua-nuoc-phap
+    section: Các kỳ thi toán
+    title: Môn Toán trong kỳ thi Tú tài của nước Pháp
+    pages: 36-45
+    url: /pi/tap4-so12/mon-toan-trong-ky-thi-tu-tai-cua-nuoc-phap/
+  - slug: 10-michel-rolle-va-mot-dinh-ly-co-so-cua-giai-tich
+    section: Lịch sử Toán học
+    title: Michel Rolle và một định lý cơ sở của Giải tích
+    pages: 46-48
+    url: /pi/tap4-so12/michel-rolle-va-mot-dinh-ly-co-so-cua-giai-tich/
+  - slug: 11-cac-vien-toan-hoc-tren-the-gioi
+    section: Đời sống Toán học
+    title: Các viện toán học trên thế giới
+    pages: 49-55
+    url: /pi/tap4-so12/cac-vien-toan-hoc-tren-the-gioi/
+  - slug: 12-lich-su-an-giau-trong-bang-tuan-hoan-phan-ii
+    section: Tìm hiểu Khoa học
+    title: Lịch sử ẩn giấu trong bảng tuần hoàn (Phần II)
+    pages: 56-60
+    url: /pi/tap4-so12/lich-su-an-giau-trong-bang-tuan-hoan-phan-ii/
+  - slug: 13-chieu-het-bang-tuong-va-ma
+    section: Góc Cờ
+    title: Chiếu hết bằng tượng và mã
+    pages: 61-64
+    url: /pi/tap4-so12/chieu-het-bang-tuong-va-ma/
+- slug: tap5-so01-02
+  volume: 5
+  issue: 1-2
+  year: 2021
+  label: Tập 5 · Số 1–2
+  title: Tạp chí Pi — Tập 5 · Số 1–2 (Tháng 1/2021)
+  pages: '68'
+  cover: /public/pi/tap5-so01-02/photos/cover.webp
+  url: /pi/tap5-so01-02/
+  articles:
+  - slug: 01-kiem-toan-vien-su-dung-cac-vu-khi-toan-hoc
+    section: Đường vào Toán học
+    title: Kiểm toán viên sử dụng các vũ khí toán học để phát hiện gian lận trong kế toán
+    pages: 3–6
+    url: /pi/tap5-so01-02/01-kiem-toan-vien-su-dung-cac-vu-khi-toan-hoc/
+  - slug: 02-hoc-cach-gian-lan-hay-hoc-cach-phat-hien-gian-lan
+    section: Đường vào Toán học
+    title: Học cách gian lận hay học cách phát hiện gian lận?
+    pages: 6–11
+    url: /pi/tap5-so01-02/02-hoc-cach-gian-lan-hay-hoc-cach-phat-hien-gian-lan/
+  - slug: 03-daniel-bernoulli-va-bai-toan-chung-ngua-benh-dich
+    section: Toán học và Cuộc sống
+    title: Daniel Bernoulli và bài toán về hiệu quả của việc chủng ngừa bệnh dịch
+    pages: 12–19
+    url: /pi/tap5-so01-02/03-daniel-bernoulli-va-bai-toan-chung-ngua-benh-dich/
+  - slug: 04-quan-toan
+    section: Quán Toán
+    title: Quán Toán — Một ngày vui chơi trong các hệ cơ số, Giải đáp Đố vui mùa dịch và Hàn Tín điểm binh mùa dịch
+    pages: 20–24
+    url: /pi/tap5-so01-02/04-quan-toan/
+  - slug: 05-toan-cua-bi
+    section: Toán của Bi
+    title: Toán của Bi — “Mẹo” đếm hình (Phần II), Vụ trộm ngân hàng và Các bài toán cho học sinh nhỏ tuổi
+    pages: 26–34
+    url: /pi/tap5-so01-02/05-toan-cua-bi/
+  - slug: 06-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học — Thách thức kỳ này (P471–P480) và Giải bài kỳ trước (P441–P450)
+    pages: 36–49
+    url: /pi/tap5-so01-02/06-thach-thuc-toan-hoc/
+  - slug: 07-bai-toan-hinh-vuong-don-vi
+    section: Học cùng Pi
+    title: Bài toán hình vuông đơn vị
+    pages: 50–53
+    url: /pi/tap5-so01-02/07-bai-toan-hinh-vuong-don-vi/
+  - slug: 08-loi-giai-mon-toan-tu-tai-phap-2019-phan-1
+    section: Các kỳ thi Toán
+    title: Lời giải bài thi môn Toán dành cho học sinh phân ban Khoa học trong kỳ thi Tú tài nước Pháp năm 2019 (Phần I)
+    pages: 54–60
+    url: /pi/tap5-so01-02/08-loi-giai-mon-toan-tu-tai-phap-2019-phan-1/
+  - slug: 09-si-co-don-gian-chi-de-phong-thu
+    section: Góc cờ
+    title: Sĩ có đơn giản chỉ để phòng thủ?
+    pages: 61–63
+    url: /pi/tap5-so01-02/09-si-co-don-gian-chi-de-phong-thu/
+  - slug: 10-do-vui-va-ban-bien-tap
+    section: Tòa soạn
+    title: Đố vui, Lời giải – Đáp án, Tìm đọc trong số này và Ban biên tập
+    pages: 63–64
+    url: /pi/tap5-so01-02/10-do-vui-va-ban-bien-tap/
 - slug: tap5-so03
   volume: 5
   issue: '3'
@@ -6079,3 +6384,463 @@ issues:
     title: Đố vui & Lời giải, đáp án
     pages: 23, 45 & Bìa 4
     url: /pi/tap8-so04/do-vui-va-loi-giai-dap-an/
+- slug: tap8-so05
+  volume: 8
+  issue: '5'
+  year: 2024
+  label: Tập 8 · Số 5
+  title: Tạp chí Pi — Tập 8 · Số 5 (Tháng 5/2024)
+  pages: '68'
+  cover: /public/pi/tap8-so05/photos/cover.webp
+  url: /pi/tap8-so05/
+  articles:
+  - slug: 01-dieu-gi-tao-nen-toan-hoc-tot-phan-2
+    section: Đối thoại Toán học
+    title: Điều gì tạo nên toán học tốt (Phần II)
+    pages: 2–8
+    url: /pi/tap8-so05/dieu-gi-tao-nen-toan-hoc-tot-phan-2/
+  - slug: 02-phep-doi-hinh-va-cong-thuc-tinh-dien-tich-phan-3
+    section: Toán của Bi
+    title: 'Phép dời hình và công thức tính diện tích — Phần III: Phép dời hình (tiếp theo)'
+    pages: 10–13
+    url: /pi/tap8-so05/phep-doi-hinh-va-cong-thuc-tinh-dien-tich-phan-3/
+  - slug: 03-ai-la-fan-cua-doi-nao
+    section: Toán của Bi
+    title: Ai là fan của đội nào?
+    pages: '14'
+    url: /pi/tap8-so05/ai-la-fan-cua-doi-nao/
+  - slug: 04-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 14–15
+    url: /pi/tap8-so05/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 05-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-1-2-2024
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 1–2 năm 2024)
+    pages: 16–17
+    url: /pi/tap8-so05/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-1-2-2024/
+  - slug: 06-perfect-squares-are-everywhere-part-2
+    section: Maths & English
+    title: Perfect squares are everywhere (Part II)
+    pages: 18–19
+    url: /pi/tap8-so05/perfect-squares-are-everywhere-part-2/
+  - slug: 07-ai-la-nha-toan-hoc-dau-tien-lam-bao-cao-bang-tieng-anh-o-viet-nam
+    section: Quán Toán
+    title: Ai là nhà toán học đầu tiên làm báo cáo bằng tiếng Anh ở Việt Nam?
+    pages: 20–21
+    url: /pi/tap8-so05/ai-la-nha-toan-hoc-dau-tien-lam-bao-cao-bang-tieng-anh-o-viet-nam/
+  - slug: 08-de-ra-ky-nay-p801-p810
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P801–P810)
+    pages: 22–23
+    url: /pi/tap8-so05/de-ra-ky-nay-p801-p810/
+  - slug: 09-giai-bai-ky-truoc-p727-p771-p780
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P727 & P771–P780)
+    pages: 23–36
+    url: /pi/tap8-so05/giai-bai-ky-truoc-p727-p771-p780/
+  - slug: 10-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc toán Olympic
+    pages: 38–39
+    url: /pi/tap8-so05/goc-toan-olympic/
+  - slug: 11-michel-talagrand-chu-nhan-giai-abel-2024
+    section: Đời sống Toán học
+    title: Michel Talagrand, chủ nhân giải Abel 2024
+    pages: 40–43
+    url: /pi/tap8-so05/michel-talagrand-chu-nhan-giai-abel-2024/
+  - slug: 12-hinh-hoc-phi-euclid-phan-2-nhung-nha-tien-phong
+    section: Lịch sử Toán học
+    title: 'Hình học Phi Euclid — Phần II: Những nhà tiên phong'
+    pages: 44–49
+    url: /pi/tap8-so05/hinh-hoc-phi-euclid-phan-2-nhung-nha-tien-phong/
+  - slug: 13-thau-kinh-fresnel-va-ngon-hai-dang
+    section: Tìm hiểu Khoa học
+    title: Thấu kính Fresnel và ngọn hải đăng
+    pages: 50–57
+    url: /pi/tap8-so05/thau-kinh-fresnel-va-ngon-hai-dang/
+  - slug: 14-lam-quat-do-choi-tu-que-kem-va-chai-nhua-tai-che
+    section: Vui cùng Pi
+    title: 'Trò chơi về hình có tâm đối xứng — Phần II: Làm quạt đồ chơi từ que kem và chai nhựa tái chế'
+    pages: 58–60
+    url: /pi/tap8-so05/lam-quat-do-choi-tu-que-kem-va-chai-nhua-tai-che/
+  - slug: 15-lai-suat
+    section: Vui cùng Pi
+    title: Lãi suất
+    pages: '61'
+    url: /pi/tap8-so05/lai-suat/
+  - slug: 16-su-kham-pha-ra-so-vo-ty
+    section: Vui cùng Pi
+    title: Sự khám phá ra số vô tỷ
+    pages: '62'
+    url: /pi/tap8-so05/su-kham-pha-ra-so-vo-ty/
+  - slug: 17-cho-pi-len-hinh
+    section: Vui cùng Pi
+    title: Cho Pi lên hình
+    pages: '63'
+    url: /pi/tap8-so05/cho-pi-len-hinh/
+  - slug: 18-cau-chuyen-ve-nghich-ly-lac-da
+    section: Vui cùng Pi
+    title: Câu chuyện về nghịch lý lạc đà
+    pages: '64'
+    url: /pi/tap8-so05/cau-chuyen-ve-nghich-ly-lac-da/
+  - slug: 19-do-vui-va-loi-giai-dap-an
+    section: Đố vui & Đáp án
+    title: Đố vui & Lời giải, đáp án
+    pages: 60 & Bìa 4
+    url: /pi/tap8-so05/do-vui-va-loi-giai-dap-an/
+- slug: tap8-so06
+  volume: 8
+  issue: '6'
+  year: 2024
+  label: Tập 8 · Số 6
+  title: Tạp chí Pi — Tập 8 · Số 6 (Tháng 6/2024)
+  pages: '68'
+  cover: /public/pi/tap8-so06/photos/cover.webp
+  url: /pi/tap8-so06/
+  articles:
+  - slug: 01-charles-steinmetz-so-phuc-va-mach-dien-xoay-chieu
+    section: Toán học và Cuộc sống
+    title: 'Charles Steinmetz: Số phức và mạch điện xoay chiều'
+    pages: 2–9
+    url: /pi/tap8-so06/charles-steinmetz-so-phuc-va-mach-dien-xoay-chieu/
+  - slug: 02-phep-doi-hinh-va-cong-thuc-tinh-dien-tich-phan-iv
+    section: Toán của Bi
+    title: 'Phép dời hình và công thức tính diện tích — Phần IV: Phép dời hình (tiếp theo)'
+    pages: 10–14
+    url: /pi/tap8-so06/phep-doi-hinh-va-cong-thuc-tinh-dien-tich-phan-iv/
+  - slug: 03-cac-dieu-tra-vien-chuyen-can
+    section: Toán của Bi
+    title: Các điều tra viên chuyên cần
+    pages: '15'
+    url: /pi/tap8-so06/cac-dieu-tra-vien-chuyen-can/
+  - slug: 04-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 15–16
+    url: /pi/tap8-so06/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 05-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-3-nam-2024
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (số 3 năm 2024)
+    pages: 17–19
+    url: /pi/tap8-so06/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-3-nam-2024/
+  - slug: 06-perfect-squares-are-everywhere-part-iii
+    section: Toán của Bi
+    title: Perfect squares are everywhere (Part III)
+    pages: 20–21
+    url: /pi/tap8-so06/perfect-squares-are-everywhere-part-iii/
+  - slug: 07-muc-trang-giay-den
+    section: Quán Toán
+    title: Mực trắng giấy đen
+    pages: 22–25
+    url: /pi/tap8-so06/muc-trang-giay-den/
+  - slug: 08-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Thách thức Toán học — Đề ra kỳ này (P811–P820)
+    pages: 26–27
+    url: /pi/tap8-so06/de-ra-ky-nay/
+  - slug: 09-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học — Giải bài kỳ trước (P781–P789)
+    pages: 27–36
+    url: /pi/tap8-so06/giai-bai-ky-truoc/
+  - slug: 10-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc toán Olympic
+    pages: 37–39
+    url: /pi/tap8-so06/goc-toan-olympic/
+  - slug: 11-jim-simons-thien-tai-toan-hoc-ty-phu-va-nha-hao-tam
+    section: Đời sống Toán học
+    title: 'Jim Simons: Thiên tài toán học, tỷ phú và nhà hảo tâm'
+    pages: 40–44
+    url: /pi/tap8-so06/jim-simons-thien-tai-toan-hoc-ty-phu-va-nha-hao-tam/
+  - slug: 12-hanh-trinh-den-truong-voi-cac-ban-hoc-sinh-cua-pi-trong-nam-2023
+    section: Đời sống Toán học
+    title: Hành trình đến trường với các bạn học sinh của Pi trong năm 2023
+    pages: 45–46
+    url: /pi/tap8-so06/hanh-trinh-den-truong-voi-cac-ban-hoc-sinh-cua-pi-trong-nam-2023/
+  - slug: 13-hinh-hoc-phi-euclid-phan-iii-kiem-chung-su-ton-tai
+    section: Lịch sử Toán học
+    title: 'Hình học Phi Euclid — Phần III: Kiểm chứng sự tồn tại'
+    pages: 47–52
+    url: /pi/tap8-so06/hinh-hoc-phi-euclid-phan-iii-kiem-chung-su-ton-tai/
+  - slug: 14-hieu-ung-doppler
+    section: Tìm hiểu Khoa học
+    title: Hiệu ứng Doppler
+    pages: 53–59
+    url: /pi/tap8-so06/hieu-ung-doppler/
+  - slug: 15-tro-choi-ve-hinh-co-tam-doi-xung-phan-iii-gap-hoa-sen-bang-giay
+    section: Vui cùng Pi
+    title: 'Trò chơi về hình có tâm đối xứng — Phần III: Gấp hoa sen bằng giấy'
+    pages: 60–63
+    url: /pi/tap8-so06/tro-choi-ve-hinh-co-tam-doi-xung-phan-iii-gap-hoa-sen-bang-giay/
+  - slug: 16-thuc-hanh-an-kieng
+    section: Vui cùng Pi
+    title: Thực hành ăn kiêng
+    pages: '64'
+    url: /pi/tap8-so06/thuc-hanh-an-kieng/
+- slug: tap8-so07-08
+  volume: 8
+  issue: 7-8
+  year: 2024
+  label: Tập 8 · Số 7–8
+  title: Tạp chí Pi — Tập 8 · Số 7–8 (Tháng 7–8/2024)
+  pages: '68'
+  cover: /public/pi/tap8-so07-08/photos/cover.webp
+  url: /pi/tap8-so07-08/
+  articles:
+  - slug: 01-tu-bai-toan-dang-chu-dido-den-toi-uu-mien
+    section: Đường vào Toán học
+    title: Từ bài toán đẳng chu Dido đến tối ưu miền
+    pages: 2–10
+    url: /pi/tap8-so07-08/01-tu-bai-toan-dang-chu-dido-den-toi-uu-mien/
+  - slug: 02-phep-doi-hinh-va-cong-thuc-tinh-dien-tich-phan-5
+    section: Toán của Bi
+    title: 'Phép dời hình và công thức tính diện tích — Phần V: Công thức tính diện tích'
+    pages: 12–18
+    url: /pi/tap8-so07-08/02-phep-doi-hinh-va-cong-thuc-tinh-dien-tich-phan-5/
+  - slug: 03-cuoc-dieu-tra-thu-vi
+    section: Toán của Bi
+    title: Cuộc điều tra thú vị
+    pages: '18'
+    url: /pi/tap8-so07-08/03-cuoc-dieu-tra-thu-vi/
+  - slug: 04-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 19–20
+    url: /pi/tap8-so07-08/04-cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 05-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-4-2024
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (số 4 năm 2024)
+    pages: 20–22
+    url: /pi/tap8-so07-08/05-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-4-2024/
+  - slug: 06-perfect-squares-are-everywhere-part-4
+    section: Maths & English
+    title: Perfect squares are everywhere (Part IV)
+    pages: 23–24
+    url: /pi/tap8-so07-08/06-perfect-squares-are-everywhere-part-4/
+  - slug: 07-trong-toan-co-tho-trong-tho-co-toan
+    section: Quán Toán
+    title: Trong toán có thơ, trong thơ có toán
+    pages: 26–29
+    url: /pi/tap8-so07-08/07-trong-toan-co-tho-trong-tho-co-toan/
+  - slug: 08-de-ra-ky-nay
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P821–P830)
+    pages: 30–31
+    url: /pi/tap8-so07-08/08-de-ra-ky-nay/
+  - slug: 09-giai-bai-ky-truoc
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P791–P800)
+    pages: 31–40
+    url: /pi/tap8-so07-08/09-giai-bai-ky-truoc/
+  - slug: 10-the-nao-la-trong-tam
+    section: Học cùng Pi
+    title: Thế nào là trọng tâm
+    pages: 41–49
+    url: /pi/tap8-so07-08/10-the-nao-la-trong-tam/
+  - slug: 11-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc toán Olympic
+    pages: 50–51
+    url: /pi/tap8-so07-08/11-goc-toan-olympic/
+  - slug: 12-phuong-phap-uoc-luong-mot-so-so-dac-trung-cua-mau-so-lieu-ghep-nhom
+    section: Diễn đàn Dạy và Học Toán
+    title: Phương pháp ước lượng một số số đặc trưng của mẫu số liệu ghép nhóm
+    pages: 52–55
+    url: /pi/tap8-so07-08/12-phuong-phap-uoc-luong-mot-so-so-dac-trung-cua-mau-so-lieu-ghep-nhom/
+  - slug: 13-hinh-hoc-phi-euclid-phan-4
+    section: Lịch sử Toán học
+    title: 'Hình học Phi Euclid — Phần IV: Hình học trên đĩa Poincaré'
+    pages: 56–62
+    url: /pi/tap8-so07-08/13-hinh-hoc-phi-euclid-phan-4/
+  - slug: 14-tro-choi-ve-hinh-co-tam-doi-xung-phan-4
+    section: Vui cùng Pi
+    title: 'Trò chơi về hình có tâm đối xứng — Phần IV: Làm lồng đèn Trung thu từ chai nhựa'
+    pages: 63–64
+    url: /pi/tap8-so07-08/14-tro-choi-ve-hinh-co-tam-doi-xung-phan-4/
+  - slug: 15-do-vui-va-loi-giai-dap-an
+    section: Đố vui & Đáp án
+    title: Đố vui & Lời giải, đáp án
+    pages: 10, 62, Bìa 4
+    url: /pi/tap8-so07-08/15-do-vui-va-loi-giai-dap-an/
+- slug: tap8-so09
+  volume: 8
+  issue: '9'
+  year: 2024
+  label: Tập 8 · Số 9
+  title: Tạp chí Pi — Tập 8 · Số 9 (Tháng 9/2024)
+  pages: '68'
+  cover: /public/pi/tap8-so09/photos/cover.webp
+  url: /pi/tap8-so09/
+  articles:
+  - slug: 01-chuong-trinh-langlands-hinh-hoc
+    section: Đường vào Toán học
+    title: Chương trình Langlands hình học
+    pages: 2–8
+    url: /pi/tap8-so09/chuong-trinh-langlands-hinh-hoc/
+  - slug: 02-triet-hoc-trong-ly-thuyet-so-so-cap
+    section: Quán Toán
+    title: Triết học trong “Lý thuyết số sơ cấp”
+    pages: 9–13
+    url: /pi/tap8-so09/triet-hoc-trong-ly-thuyet-so-so-cap/
+  - slug: 03-cac-tham-tu-nhi-va-nhung-dong-xu
+    section: Toán của Bi
+    title: Các thám tử nhí và những đồng xu
+    pages: '14'
+    url: /pi/tap8-so09/cac-tham-tu-nhi-va-nhung-dong-xu/
+  - slug: 04-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 15–16
+    url: /pi/tap8-so09/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 05-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-5-2024
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (Số 5 năm 2024)
+    pages: 16–18
+    url: /pi/tap8-so09/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-5-2024/
+  - slug: 06-eight-ways-to-prove-part-1
+    section: Maths & English
+    title: Eight ways to prove (Part I)
+    pages: 19–20
+    url: /pi/tap8-so09/eight-ways-to-prove-part-1/
+  - slug: 07-de-ra-ky-nay-p831-p840
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P831–P840)
+    pages: 22–23
+    url: /pi/tap8-so09/de-ra-ky-nay-p831-p840/
+  - slug: 08-giai-bai-ky-truoc-p801-p810
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P801–P810)
+    pages: 23–32
+    url: /pi/tap8-so09/giai-bai-ky-truoc-p801-p810/
+  - slug: 09-ve-bai-toan-phuong-trinh-ham-imo-2004
+    section: Học cùng Pi
+    title: Về bài toán phương trình hàm trong đề thi chọn học sinh giỏi dự thi Olympic Toán Quốc tế 2004
+    pages: 33–39
+    url: /pi/tap8-so09/ve-bai-toan-phuong-trinh-ham-imo-2004/
+  - slug: 10-ve-ky-thi-toan-harvard-mit
+    section: Các kỳ thi Toán
+    title: Về kỳ thi toán Harvard - MIT
+    pages: 40–42
+    url: /pi/tap8-so09/ve-ky-thi-toan-harvard-mit/
+  - slug: 11-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc toán Olympic
+    pages: 43–44
+    url: /pi/tap8-so09/goc-toan-olympic/
+  - slug: 12-hinh-hoc-phi-euclid-phan-5
+    section: Lịch sử Toán học
+    title: 'Hình học Phi Euclid — Phần V: Những hành trình tương lai'
+    pages: 46–49
+    url: /pi/tap8-so09/hinh-hoc-phi-euclid-phan-5/
+  - slug: 13-huong-dan-lam-mot-so-do-dung-day-hoc-xac-suat
+    section: Diễn đàn Dạy và Học Toán
+    title: Hướng dẫn làm một số đồ dùng dạy học xác suất
+    pages: 50–54
+    url: /pi/tap8-so09/huong-dan-lam-mot-so-do-dung-day-hoc-xac-suat/
+  - slug: 14-hai-nguyen-ly-cua-nhiet-dong-luc-hoc
+    section: Tìm hiểu Khoa học
+    title: Hai nguyên lý của nhiệt động lực học
+    pages: 55–62
+    url: /pi/tap8-so09/hai-nguyen-ly-cua-nhiet-dong-luc-hoc/
+  - slug: 15-lam-du-nhay-tu-tui-nilon
+    section: Vui cùng Pi
+    title: 'Trò chơi về hình có tâm đối xứng — Phần V: Làm dù nhảy từ túi nilon'
+    pages: 63–64
+    url: /pi/tap8-so09/lam-du-nhay-tu-tui-nilon/
+  - slug: 16-do-vui-va-loi-giai-dap-an
+    section: Đố vui & Đáp án
+    title: Đố vui (Bìa 4) và Lời giải, đáp án
+    pages: 49, Bìa 4
+    url: /pi/tap8-so09/do-vui-va-loi-giai-dap-an/
+- slug: tap8-so10
+  volume: 8
+  issue: '10'
+  year: 2024
+  label: Tập 8 · Số 10
+  title: Tạp chí Pi — Tập 8 · Số 10 (Tháng 10/2024)
+  pages: '64'
+  cover: /public/pi/tap8-so10/photos/cover.webp
+  url: /pi/tap8-so10/
+  articles:
+  - slug: 01-toan-hoc-va-dia-chi-ip
+    section: Toán học và Cuộc sống
+    title: Toán học và địa chỉ IP
+    pages: 2–7
+    url: /pi/tap8-so10/toan-hoc-va-dia-chi-ip/
+  - slug: 02-kham-pha-the-gioi-bi-an-cua-me-cung
+    section: Quán Toán
+    title: Khám phá thế giới bí ẩn của mê cung
+    pages: 8–13
+    url: /pi/tap8-so10/kham-pha-the-gioi-bi-an-cua-me-cung/
+  - slug: 03-bai-toan-36-si-quan-cua-euler
+    section: Toán của Bi
+    title: “Bài toán 36 sĩ quan” của Euler
+    pages: 14–16
+    url: /pi/tap8-so10/bai-toan-36-si-quan-cua-euler/
+  - slug: 04-di-tim-chiec-vong-quy
+    section: Toán của Bi
+    title: Đi tìm chiếc vòng quý
+    pages: '17'
+    url: /pi/tap8-so10/di-tim-chiec-vong-quy/
+  - slug: 05-cac-bai-toan-cho-hoc-sinh-nho-tuoi
+    section: Toán của Bi
+    title: Các bài toán cho học sinh nhỏ tuổi
+    pages: 18–19
+    url: /pi/tap8-so10/cac-bai-toan-cho-hoc-sinh-nho-tuoi/
+  - slug: 06-loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-6-2024
+    section: Toán của Bi
+    title: Lời giải các bài toán cho học sinh nhỏ tuổi (số 6 năm 2024)
+    pages: 19–21
+    url: /pi/tap8-so10/loi-giai-cac-bai-toan-cho-hoc-sinh-nho-tuoi-so-6-2024/
+  - slug: 07-eight-ways-to-prove-part-2
+    section: Toán của Bi
+    title: Eight ways to prove (Part II)
+    pages: 22–24
+    url: /pi/tap8-so10/eight-ways-to-prove-part-2/
+  - slug: 08-de-ra-ky-nay-p841-p850
+    section: Thách thức Toán học
+    title: Đề ra kỳ này (P841–P850)
+    pages: 26–27
+    url: /pi/tap8-so10/de-ra-ky-nay-p841-p850/
+  - slug: 09-giai-bai-ky-truoc-p811-p819
+    section: Thách thức Toán học
+    title: Giải bài kỳ trước (P811–P819)
+    pages: 27–36
+    url: /pi/tap8-so10/giai-bai-ky-truoc-p811-p819/
+  - slug: 10-ve-mot-bai-toan-thi-chon-doi-tuyen-olympic-toan-trung-quoc-nam-2014
+    section: Học cùng Pi
+    title: Về một bài toán thi chọn đội tuyển Olympic Toán Trung Quốc năm 2014
+    pages: 38–42
+    url: /pi/tap8-so10/ve-mot-bai-toan-thi-chon-doi-tuyen-olympic-toan-trung-quoc-nam-2014/
+  - slug: 11-nhung-tai-nang-khong-duoc-nhin-thay
+    section: Các kỳ thi Toán
+    title: 'Những tài năng không được nhìn thấy: Liệu biên giới tri thức có thể mở rộng nhanh hơn?'
+    pages: 43–52
+    url: /pi/tap8-so10/nhung-tai-nang-khong-duoc-nhin-thay/
+  - slug: 12-goc-toan-olympic
+    section: Các kỳ thi Toán
+    title: Góc toán Olympic
+    pages: 53–54
+    url: /pi/tap8-so10/goc-toan-olympic/
+  - slug: 13-giai-tri-voi-me-cung-phan-1-ve-me-cung
+    section: Vui cùng Pi
+    title: 'Giải trí với mê cung — Phần I: Vẽ mê cung'
+    pages: 55–57
+    url: /pi/tap8-so10/giai-tri-voi-me-cung-phan-1-ve-me-cung/
+  - slug: 14-nghe-thuat-tranh-dinh-chi-va-toan-phan-1
+    section: Vui cùng Pi
+    title: 'Nghệ thuật tranh đinh chỉ và Toán — Phần I: Tranh đinh chỉ với các phép toán đơn giản'
+    pages: 58–61
+    url: /pi/tap8-so10/nghe-thuat-tranh-dinh-chi-va-toan-phan-1/
+  - slug: 15-tan-cong-vua-tieu-diet-quan-phong-thu
+    section: Góc cờ
+    title: 'Tấn công Vua — Chủ đề: Tiêu diệt quân phòng thủ'
+    pages: 62–64
+    url: /pi/tap8-so10/tan-cong-vua-tieu-diet-quan-phong-thu/
+  - slug: 16-do-vui-va-loi-giai-dap-an
+    section: Đố vui & Đáp án
+    title: Đố vui & Lời giải, đáp án
+    pages: 13 & Bìa 4
+    url: /pi/tap8-so10/do-vui-va-loi-giai-dap-an/

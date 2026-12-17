@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; fill: #1a1a1a; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+  </style>
+  <rect width="460" height="175" fill="#ffffff"/>
+  <line x1="11.2" y1="70.2" x2="84.8" y2="143.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="11.2" y1="79.8" x2="84.8" y2="6.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="27.2" y1="54.2" x2="100.8" y2="127.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="27.2" y1="95.8" x2="100.8" y2="22.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="43.2" y1="38.2" x2="116.8" y2="111.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="43.2" y1="111.8" x2="116.8" y2="38.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="59.2" y1="22.2" x2="132.8" y2="95.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="59.2" y1="127.8" x2="132.8" y2="54.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="75.2" y1="6.2" x2="148.8" y2="79.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="75.2" y1="143.8" x2="148.8" y2="70.2" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="80" y="160" text-anchor="middle" font-size="13" class="italic">Hình 13b.1</text>
+  <polygon points="198.0,107.0 214.0,91.0 230.0,107.0 214.0,123.0" fill="#f59e0b"/>
+  <polygon points="214.0,123.0 230.0,107.0 246.0,123.0 230.0,139.0" fill="#f59e0b"/>
+  <polygon points="214.0,27.0 230.0,11.0 246.0,27.0 230.0,43.0" fill="#f59e0b"/>
+  <polygon points="230.0,43.0 246.0,27.0 262.0,43.0 246.0,59.0" fill="#f59e0b"/>
+  <polygon points="182.0,59.0 198.0,43.0 214.0,59.0 198.0,75.0" fill="#f59e0b"/>
+  <polygon points="198.0,43.0 214.0,27.0 230.0,43.0 214.0,59.0" fill="#f59e0b"/>
+  <polygon points="230.0,107.0 246.0,91.0 262.0,107.0 246.0,123.0" fill="#f59e0b"/>
+  <polygon points="246.0,91.0 262.0,75.0 278.0,91.0 262.0,107.0" fill="#f59e0b"/>
+  <line x1="161.2" y1="70.2" x2="234.8" y2="143.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="161.2" y1="79.8" x2="234.8" y2="6.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="177.2" y1="54.2" x2="250.8" y2="127.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="177.2" y1="95.8" x2="250.8" y2="22.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="193.2" y1="38.2" x2="266.8" y2="111.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="193.2" y1="111.8" x2="266.8" y2="38.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="209.2" y1="22.2" x2="282.8" y2="95.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="209.2" y1="127.8" x2="282.8" y2="54.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="225.2" y1="6.2" x2="298.8" y2="79.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="225.2" y1="143.8" x2="298.8" y2="70.2" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="230" y="160" text-anchor="middle" font-size="13" class="italic">Hình 13b.2</text>
+  <polygon points="316.0,75.0 332.0,59.0 348.0,75.0 332.0,91.0" fill="#0284c7"/>
+  <polygon points="332.0,91.0 348.0,75.0 364.0,91.0 348.0,107.0" fill="#0284c7"/>
+  <polygon points="348.0,107.0 364.0,91.0 380.0,107.0 364.0,123.0" fill="#0284c7"/>
+  <polygon points="364.0,123.0 380.0,107.0 396.0,123.0 380.0,139.0" fill="#0284c7"/>
+  <polygon points="332.0,59.0 348.0,43.0 364.0,59.0 348.0,75.0" fill="#0284c7"/>
+  <polygon points="380.0,107.0 396.0,91.0 412.0,107.0 396.0,123.0" fill="#0284c7"/>
+  <polygon points="348.0,43.0 364.0,27.0 380.0,43.0 364.0,59.0" fill="#0284c7"/>
+  <polygon points="396.0,91.0 412.0,75.0 428.0,91.0 412.0,107.0" fill="#0284c7"/>
+  <polygon points="364.0,27.0 380.0,11.0 396.0,27.0 380.0,43.0" fill="#0284c7"/>
+  <polygon points="380.0,43.0 396.0,27.0 412.0,43.0 396.0,59.0" fill="#0284c7"/>
+  <polygon points="396.0,59.0 412.0,43.0 428.0,59.0 412.0,75.0" fill="#0284c7"/>
+  <polygon points="412.0,75.0 428.0,59.0 444.0,75.0 428.0,91.0" fill="#0284c7"/>
+  <line x1="311.2" y1="70.2" x2="384.8" y2="143.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="311.2" y1="79.8" x2="384.8" y2="6.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="327.2" y1="54.2" x2="400.8" y2="127.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="327.2" y1="95.8" x2="400.8" y2="22.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="343.2" y1="38.2" x2="416.8" y2="111.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="343.2" y1="111.8" x2="416.8" y2="38.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="359.2" y1="22.2" x2="432.8" y2="95.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="359.2" y1="127.8" x2="432.8" y2="54.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="375.2" y1="6.2" x2="448.8" y2="79.8" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="375.2" y1="143.8" x2="448.8" y2="70.2" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="380" y="160" text-anchor="middle" font-size="13" class="italic">Hình 13b.3</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 155" width="460" height="155">
+  <rect width="460" height="155" fill="#ffffff"/>
+  <!-- Left: Rectangle a x b -->
+  <rect x="24" y="28" width="96" height="68" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="72" y="66" font-family="serif" font-style="italic" font-size="13" text-anchor="middle">S = a × b</text>
+  <text x="14" y="66" font-family="serif" font-style="italic" font-size="12">b</text>
+  <text x="72" y="110" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">a</text>
+  <text x="72" y="138" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">Hình 10</text>
+
+  <!-- Middle: Parallelogram ABCD with altitude AH -->
+  <polygon points="150,96 186,28 282,28 246,96" fill="#fce7f3" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="150,96 186,28 186,96" fill="#bbf7d0" stroke="#1e293b" stroke-width="1.3"/>
+  <polyline points="186,88 194,88 194,96" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <text x="180" y="22" font-family="serif" font-style="italic" font-size="12">A</text>
+  <text x="285" y="24" font-family="serif" font-style="italic" font-size="12">B</text>
+  <text x="249" y="109" font-family="serif" font-style="italic" font-size="12">C</text>
+  <text x="142" y="109" font-family="serif" font-style="italic" font-size="12">D</text>
+  <text x="183" y="109" font-family="serif" font-style="italic" font-size="12">H</text>
+  <text x="216" y="138" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">Hình 11–13</text>
+
+  <!-- Arrow -->
+  <line x1="296" y1="62" x2="322" y2="62" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="322,62 315,58 315,66" fill="#1e293b"/>
+
+  <!-- Right: Slid into rectangle -->
+  <rect x="334" y="28" width="96" height="68" fill="#fce7f3" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="394,96 430,28 430,96" fill="#bbf7d0" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="382" y="138" font-family="serif" font-style="italic" font-size="12" text-anchor="middle">Hình 14 (7 × 5 = 35)</text>
+</svg>

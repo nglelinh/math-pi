@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111827; }
+    .lbl-sm { font-family: "Times New Roman", serif; font-size: 11px; fill: #374151; }
+    .lbl-it { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #111827; }
+    .lbl-b { font-family: "Times New Roman", serif; font-weight: bold; font-size: 13px; fill: #111827; }
+    .axis { stroke: #374151; stroke-width: 1.2; fill: none; }
+    .grid { stroke: #e5e7eb; stroke-width: 0.8; stroke-dasharray: 2,2; }
+    .curve { fill: none; stroke: #2563eb; stroke-width: 2; }
+    .curve2 { fill: none; stroke: #dc2626; stroke-width: 2; }
+    .geom { fill: none; stroke: #111827; stroke-width: 1.4; }
+    .geom-thin { fill: none; stroke: #4b5563; stroke-width: 1.0; }
+    .geom-red { fill: none; stroke: #dc2626; stroke-width: 1.5; }
+    .geom-blue { fill: none; stroke: #2563eb; stroke-width: 1.5; }
+    .dot { fill: #111827; }
+  </style>
+<polygon points="150.0,30.0 110.0,175.0 290.0,175.0" class="geom"/>
+<line x1="110.0" y1="175.0" x2="232.3" y2="250.4" class="geom-thin"/>
+<line x1="290.0" y1="175.0" x2="232.3" y2="250.4" class="geom-thin"/>
+<line x1="167.7" y1="99.6" x2="232.3" y2="250.4" class="geom-blue"/>
+<line x1="167.7" y1="99.6" x2="110.0" y2="175.0" class="geom-thin"/>
+<line x1="167.7" y1="99.6" x2="290.0" y2="175.0" class="geom-thin"/>
+<line x1="150.0" y1="30.0" x2="282.1" y2="131.2" class="geom-thin"/>
+<line x1="150.0" y1="30.0" x2="17.9" y2="244.3" class="geom-thin"/>
+<line x1="167.7" y1="99.6" x2="282.1" y2="131.2" class="geom-thin"/>
+<line x1="167.7" y1="99.6" x2="17.9" y2="244.3" class="geom-thin"/>
+<line x1="282.1" y1="131.2" x2="17.9" y2="244.3" class="geom-red"/>
+<text x="150.0" y="23.0" text-anchor="middle" class="lbl-it">A</text>
+<text x="100.0" y="187.0" class="lbl-it">B</text>
+<text x="296.0" y="187.0" class="lbl-it">C</text>
+<text x="200.0" y="190.0" text-anchor="middle" class="lbl-it">M</text>
+<text x="155.7" y="97.6" class="lbl-it">P</text>
+<text x="236.3" y="264.4" class="lbl-it">P'</text>
+<text x="120.4" y="90.1" class="lbl-it">G</text>
+<text x="199.3" y="70.9" class="lbl-it">K</text>
+<text x="287.1" y="143.2" class="lbl-it">H₁</text>
+<text x="3.9" y="256.3" class="lbl-it">H₂</text>
+</svg>

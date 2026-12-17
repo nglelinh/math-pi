@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; fill: #1a1a1a; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+  </style>
+  <rect width="340" height="190" fill="#ffffff"/>
+  <line x1="30" y1="155" x2="315" y2="155" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="315,151 323,155 315,159" fill="#1e293b"/>
+  <line x1="30" y1="168" x2="30" y2="22" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="26,22 30,14 34,22" fill="#1e293b"/>
+  <polyline points="49.0,155.0 51.8,155.0 54.7,155.0 57.5,155.0 60.4,155.0 63.2,155.0 66.1,155.0 68.9,155.0 71.8,155.0 74.7,155.0 77.5,155.0 80.3,154.9 83.2,154.9 86.1,154.9 88.9,154.8 91.8,154.8 94.6,154.7 97.5,154.5 100.3,154.3 103.2,154.1 106.0,153.8 108.9,153.4 111.7,152.8 114.5,152.2 117.4,151.3 120.2,150.2 123.1,148.9 126.0,147.3 128.8,145.3 131.6,143.0 134.5,140.2 137.4,137.1 140.2,133.4 143.1,129.3 145.9,124.7 148.8,119.6 151.6,114.1 154.4,108.2 157.3,101.9 160.2,95.5 163.0,88.9 165.8,82.3 168.7,75.8 171.6,69.7 174.4,63.9 177.2,58.8 180.1,54.3 183.0,50.8 185.8,48.1 188.7,46.5 191.5,46.0 194.3,46.5 197.2,48.1 200.0,50.8 202.9,54.3 205.8,58.8 208.6,63.9 211.5,69.7 214.3,75.8 217.2,82.3 220.0,88.9 222.8,95.5 225.7,101.9 228.5,108.2 231.4,114.1 234.2,119.6 237.1,124.7 240.0,129.3 242.8,133.4 245.7,137.1 248.5,140.2 251.3,143.0 254.2,145.3 257.0,147.3 259.9,148.9 262.8,150.2 265.6,151.3 268.5,152.2 271.3,152.8 274.1,153.4 277.0,153.8 279.9,154.1 282.7,154.3 285.5,154.5 288.4,154.7 291.2,154.8 294.1,154.8 296.9,154.9 299.8,154.9 302.6,154.9" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <line x1="191.5" y1="155" x2="191.5" y2="46.0" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.2"/>
+  <text x="24" y="118.0" text-anchor="end" font-size="9" class="sans">0.05</text>
+  <text x="24" y="77.0" text-anchor="end" font-size="9" class="sans">0.1</text>
+  <text x="24" y="36.0" text-anchor="end" font-size="9" class="sans">0.15</text>
+  <line x1="77.5" y1="152" x2="77.5" y2="158" stroke="#1e293b" stroke-width="1"/>
+  <text x="77.5" y="170" text-anchor="middle" font-size="10" class="sans">5</text>
+  <line x1="125.0" y1="152" x2="125.0" y2="158" stroke="#1e293b" stroke-width="1"/>
+  <text x="125.0" y="170" text-anchor="middle" font-size="10" class="sans">10</text>
+  <line x1="172.5" y1="152" x2="172.5" y2="158" stroke="#1e293b" stroke-width="1"/>
+  <text x="172.5" y="170" text-anchor="middle" font-size="10" class="sans">15</text>
+  <line x1="191.5" y1="152" x2="191.5" y2="158" stroke="#1e293b" stroke-width="1"/>
+  <text x="191.5" y="170" text-anchor="middle" font-size="10" class="sans">17</text>
+  <line x1="220.0" y1="152" x2="220.0" y2="158" stroke="#1e293b" stroke-width="1"/>
+  <text x="220.0" y="170" text-anchor="middle" font-size="10" class="sans">20</text>
+  <line x1="267.5" y1="152" x2="267.5" y2="158" stroke="#1e293b" stroke-width="1"/>
+  <text x="267.5" y="170" text-anchor="middle" font-size="10" class="sans">25</text>
+  <text x="322" y="169" font-size="12" class="italic">x</text>
+  <text x="38" y="20" font-size="12" class="italic">y</text>
+</svg>

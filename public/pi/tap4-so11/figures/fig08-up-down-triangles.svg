@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 235" width="380" height="235">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="90.0,34.0 112.5,73.0 67.5,73.0" fill="#93c5fd" stroke="#0f172a" stroke-width="1.4"/>
+<text x="90" y="102" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">Tam giác hướng lên – Kích thước 1.</text>
+<polygon points="270,9.3 228.0,82 312.0,82" fill="#93c5fd" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="270.0,9.3 228.0,82.0 312.0,82.0" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="249.0" y1="45.6" x2="291.0" y2="45.6" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="249.0" y1="45.6" x2="270.0" y2="82.0" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="291.0" y1="45.6" x2="270.0" y2="82.0" stroke="#0f172a" stroke-width="1.1"/>
+<text x="270" y="102" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">Tam giác hướng lên – Kích thước 2.</text>
+<polygon points="90.0,181.0 67.5,142.0 112.5,142.0" fill="#f59e0b" stroke="#0f172a" stroke-width="1.4"/>
+<text x="90" y="205" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">Tam giác hướng xuống – Kích thước 1.</text>
+<polygon points="228.0,130.0 312.0,130.0 270.0,202.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="270.0,130.0 249.0,166.4 291.0,166.4" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+<text x="270" y="220" text-anchor="middle" font-family="serif" font-style="italic" font-size="12">Tam giác hướng xuống – Kích thước 2.</text>
+</svg>

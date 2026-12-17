@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #1e293b; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .lbl { font-size: 15px; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .txt { font-size: 13px; }
+  </style>
+  <rect width="360" height="260" fill="#ffffff" rx="8"/>
+
+  <circle cx="175" cy="130" r="96" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <line x1="259.8" y1="175.1" x2="93.6" y2="180.9" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="259.8" y1="175.1" x2="110.8" y2="58.7" stroke="#dc2626" stroke-width="2"/>
+  <line x1="93.6" y1="180.9" x2="211.0" y2="41.0" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="175" cy="130" r="3" fill="#64748b"/>
+  <circle cx="162.3" cy="98.9" r="4" fill="#dc2626"/>
+  <circle cx="259.8" cy="175.1" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="93.6" cy="180.9" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="110.8" cy="58.7" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="211.0" cy="41.0" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="181" y="134" class="lbl-sm" fill="#64748b">O</text>
+  <text x="158.3" y="88.9" class="lbl" fill="#dc2626">P</text>
+  <text x="267.8" y="183.1" class="lbl">A</text>
+  <text x="75.6" y="188.9" class="lbl">B</text>
+  <text x="94.8" y="52.7" class="lbl">E</text>
+  <text x="219.0" y="35.0" class="lbl">F</text>
+  <text x="175" y="248" text-anchor="middle" class="sans txt" fill="#334155">Mô hình Beltrami–Klein: dây mở AE, BF song song giới hạn với AB</text>
+
+</svg>

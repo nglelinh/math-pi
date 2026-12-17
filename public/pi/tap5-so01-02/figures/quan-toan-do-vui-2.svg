@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="320" height="160">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; fill: #1a1a1a; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .bold { font-weight: bold; }
+    .italic { font-style: italic; }
+  </style>
+  <rect width="320" height="160" fill="#ffffff"/>
+  <polygon points="45,125 65,35 275,115 260,45" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="32" y="132" font-size="14" class="italic">X</text>
+  <text x="55" y="26" font-size="14" class="italic">Y</text>
+  <text x="265" y="42" font-size="14" class="italic">X′</text>
+  <text x="282" y="122" font-size="14" class="italic">Y′</text>
+</svg>

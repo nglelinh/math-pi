@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="320" height="260" fill="#ffffff"/>
+  <!-- Square ABCD: A(65,100), B(205,100), C(205,240), D(65,240), side=140 -->
+  <rect x="65" y="100" width="140" height="140" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Line l' through B(205,100) with angle ~35 deg downward right: dir = (cos 35, sin 35) = (0.819, 0.574) -->
+  <!-- Line l' from (95, 23) through (205, 100) to (295, 163) -->
+  <line x1="95" y1="23" x2="295" y2="163" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Line l parallel to l' through M(135,100) (midpoint of AB): passes through (135,100), dir (0.819, 0.574) -->
+  <!-- From (65, 51) through (135, 100) to (245, 177) -->
+  <line x1="65" y1="51" x2="245" y2="177" stroke="#dc2626" stroke-width="1.6"/>
+  <!-- Foot P of A(65,100) on l' (passing (205,100) with unit dir u=(0.819,0.574)):
+       BA = (-140, 0). proj = -140*0.819 = -114.66. P = (205 - 93.9, 100 - 65.8) = (111.1, 34.2) -->
+  <line x1="65" y1="100" x2="111.1" y2="34.2" stroke="#2563eb" stroke-width="1.4"/>
+  <!-- Foot Q of C(205,240) on l':
+       BC = (0, 140). proj = 140*0.574 = 80.36. Q = (205 + 65.8, 100 + 46.1) = (270.8, 146.1) -->
+  <line x1="205" y1="240" x2="270.8" y2="146.1" stroke="#2563eb" stroke-width="1.4"/>
+  <!-- Points -->
+  <g fill="#1e293b">
+    <circle cx="65" cy="100" r="2.8"/><circle cx="205" cy="100" r="2.8"/>
+    <circle cx="205" cy="240" r="2.8"/><circle cx="65" cy="240" r="2.8"/>
+    <circle cx="135" cy="100" r="2.6"/>
+    <circle cx="111.1" cy="34.2" r="2.6"/><circle cx="270.8" cy="146.1" r="2.6"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="48" y="105">A</text><text x="212" y="96">B</text>
+    <text x="212" y="246">C</text><text x="48" y="246">D</text>
+    <text x="112" y="26">P</text><text x="276" y="146">Q</text>
+    <text x="190" y="76">ℓ'</text>
+    <text x="155" y="132" fill="#dc2626">ℓ</text>
+  </g>
+</svg>

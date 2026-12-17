@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <!-- Square PQRS axis-aligned: S(65,65), P(235,65), Q(235,235), R(65,235) -->
+  <!-- Square XYZT rotated by 32 deg around center (150,150), same side 170 -->
+  <!-- Corners of XYZT: (-85,-85) rotated by 32 deg: cos=0.848, sin=0.530 -->
+  <!-- X: top corner (0,-120.2) approx -> let's rotate (65,65) around (150,150) by +32 deg:
+       dx=-85, dy=-85 -> x' = -85*0.848 + 85*0.530 = -27.0 -> 123.0; y' = -85*0.530 - 85*0.848 = -117.1 -> 32.9 (X)
+       Y: dx=85, dy=-85 -> x'=85*0.848+85*0.530=117.1 -> 267.1; y'=85*0.530-85*0.848=-27.0 -> 123.0 (Y)
+       Z: dx=85, dy=85 -> x'=27.0 -> 177.0; y'=117.1 -> 267.1 (Z)
+       T: dx=-85, dy=85 -> x'=-117.1 -> 32.9; y'=27.0 -> 177.0 (T) -->
+  <polygon points="65,65 235,65 235,235 65,235" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="123,32.9 267.1,123 177,267.1 32.9,177" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <!-- Octagon intersection vertices:
+       A: TX (32.9,177)-(123,32.9) with SP (y=65): t=(65-177)/(32.9-177)=0.777 -> x=102.9, y=65
+       B: XY (123,32.9)-(267.1,123) with SP (y=65): t=(65-32.9)/(123-32.9)=0.356 -> x=174.3, y=65
+       C: XY with PQ (x=235): t=(235-123)/(267.1-123)=0.777 -> y=102.9
+       D: YZ with PQ (x=235): t=(235-267.1)/(177-267.1)=0.356 -> y=174.3
+       E: YZ with QR (y=235): x=197.1, y=235
+       F: ZT with QR (y=235): x=125.7, y=235
+       G: ZT with RS (x=65): x=65, y=197.1
+       H: TX with RS (x=65): x=65, y=125.7 -->
+  <polygon points="102.9,65 174.3,65 235,102.9 235,174.3 197.1,235 125.7,235 65,197.1 65,125.7" fill="#eff6ff" fill-opacity="0.55" stroke="none"/>
+  <g fill="#1e293b">
+    <circle cx="65" cy="65" r="2.5"/><circle cx="235" cy="65" r="2.5"/>
+    <circle cx="235" cy="235" r="2.5"/><circle cx="65" cy="235" r="2.5"/>
+    <circle cx="123" cy="32.9" r="2.5"/><circle cx="267.1" cy="123" r="2.5"/>
+    <circle cx="177" cy="267.1" r="2.5"/><circle cx="32.9" cy="177" r="2.5"/>
+    <circle cx="102.9" cy="65" r="2.5"/><circle cx="174.3" cy="65" r="2.5"/>
+    <circle cx="235" cy="102.9" r="2.5"/><circle cx="235" cy="174.3" r="2.5"/>
+    <circle cx="197.1" cy="235" r="2.5"/><circle cx="125.7" cy="235" r="2.5"/>
+    <circle cx="65" cy="197.1" r="2.5"/><circle cx="65" cy="125.7" r="2.5"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="50" y="60">S</text><text x="240" y="60">P</text>
+    <text x="242" y="248">Q</text><text x="48" y="248">R</text>
+    <text x="118" y="23">X</text><text x="273" y="127">Y</text>
+    <text x="174" y="286">Z</text><text x="16" y="182">T</text>
+    <text x="95" y="55">A</text><text x="175" y="55">B</text>
+    <text x="243" y="102">C</text><text x="243" y="180">D</text>
+    <text x="202" y="253">E</text><text x="116" y="253">F</text>
+    <text x="48" y="205">G</text><text x="47" y="128">H</text>
+  </g>
+</svg>

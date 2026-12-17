@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <!-- Left panel: Rotation 90 deg around O -->
+  <g transform="translate(30,25)">
+    <text x="130" y="14" text-anchor="middle" font-family="serif" font-size="14" font-weight="bold" fill="#2c3e50">Phép quay tâm O góc 90°</text>
+    <!-- Grid -->
+    <g stroke="#e5e9f0" stroke-width="1">
+      <path d="M20,30 H240 M20,60 H240 M20,90 H240 M20,120 H240 M20,150 H240 M20,180 H240 M20,210 H240 M20,240 H240"/>
+      <path d="M20,30 V240 M50,30 V240 M80,30 V240 M110,30 V240 M140,30 V240 M170,30 V240 M200,30 V240 M230,30 V240"/>
+    </g>
+    <!-- Center O at (140, 150) -->
+    <!-- Original L-shape: (170,150)-(230,150)-(230,120)-(200,120)-(200,90)-(170,90) -->
+    <polygon points="170,150 230,150 230,120 200,120 200,90 170,90" fill="#3498db" fill-opacity="0.25" stroke="#2980b9" stroke-width="2"/>
+    <text x="195" y="138" font-family="serif" font-size="13" fill="#2980b9" font-style="italic">H</text>
+    <!-- Rotated 90 deg CCW around (140,150): (x,y)->(140+(y-150), 150-(x-140)) -->
+    <!-- Wait: CCW in screen coords (y down): dx=x-140, dy=y-150; CCW: (140+dy, 150-dx) -->
+    <polygon points="140,120 140,60 110,60 110,90 80,90 80,120" fill="#27ae60" fill-opacity="0.25" stroke="#1e8449" stroke-width="2"/>
+    <text x="108" y="110" font-family="serif" font-size="13" fill="#1e8449" font-style="italic">H'</text>
+    <!-- Rotation arc -->
+    <path d="M 185,150 A 45,45 0 0,0 140,105" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+    <text x="172" y="112" font-family="serif" font-size="12" fill="#c0392b">90°</text>
+    <circle cx="140" cy="150" r="3.5" fill="#c0392b"/>
+    <text x="125" y="166" font-family="serif" font-size="13" font-style="italic" fill="#c0392b">O</text>
+  </g>
+  <!-- Right panel: Rotation 180 deg = Central symmetry -->
+  <g transform="translate(340,25)">
+    <text x="135" y="14" text-anchor="middle" font-family="serif" font-size="14" font-weight="bold" fill="#2c3e50">Phép quay 180° (Đối xứng tâm O)</text>
+    <g stroke="#e5e9f0" stroke-width="1">
+      <path d="M20,30 H250 M20,60 H250 M20,90 H250 M20,120 H250 M20,150 H250 M20,180 H250 M20,210 H250 M20,240 H250"/>
+      <path d="M20,30 V240 M50,30 V240 M80,30 V240 M110,30 V240 M140,30 V240 M170,30 V240 M200,30 V240 M230,30 V240"/>
+    </g>
+    <!-- Triangle ABC -->
+    <polygon points="170,60 230,90 170,120" fill="#3498db" fill-opacity="0.25" stroke="#2980b9" stroke-width="2"/>
+    <text x="174" y="55" font-family="serif" font-size="13" font-style="italic" fill="#2980b9">A</text>
+    <text x="234" y="94" font-family="serif" font-size="13" font-style="italic" fill="#2980b9">B</text>
+    <text x="174" y="132" font-family="serif" font-size="13" font-style="italic" fill="#2980b9">C</text>
+    <!-- Symmetric A'B'C' around O=(140,135) -->
+    <!-- A'(110,210), B'(50,180), C'(110,150) -->
+    <polygon points="110,210 50,180 110,150" fill="#e67e22" fill-opacity="0.25" stroke="#d35400" stroke-width="2"/>
+    <text x="108" y="226" font-family="serif" font-size="13" font-style="italic" fill="#d35400">A'</text>
+    <text x="34" y="184" font-family="serif" font-size="13" font-style="italic" fill="#d35400">B'</text>
+    <text x="93" y="148" font-family="serif" font-size="13" font-style="italic" fill="#d35400">C'</text>
+    <!-- Dashed lines through O -->
+    <g stroke="#7f8c8d" stroke-width="1.2" stroke-dasharray="4,3">
+      <line x1="170" y1="60" x2="110" y2="210"/>
+      <line x1="230" y1="90" x2="50" y2="180"/>
+    </g>
+    <circle cx="140" cy="135" r="3.5" fill="#c0392b"/>
+    <text x="146" y="132" font-family="serif" font-size="13" font-style="italic" fill="#c0392b">O</text>
+  </g>
+</svg>

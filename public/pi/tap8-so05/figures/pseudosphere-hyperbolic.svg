@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <!-- Left: Poincaré disk / Hyperbolic parallels -->
+  <text x="165" y="24" text-anchor="middle" font-family="serif" font-size="14" font-weight="bold" fill="#2c3e50">Phủ định tiên đề 5 (Hình học Hyperbolic)</text>
+  <circle cx="165" cy="160" r="105" fill="#f8fafc" stroke="#2c3e50" stroke-width="1.8"/>
+  <!-- Geodesic d (bottom arc) -->
+  <path d="M 75,215 Q 165,175 255,215" fill="none" stroke="#2c3e50" stroke-width="2.2"/>
+  <text x="235" y="228" font-family="serif" font-size="13" font-style="italic" fill="#2c3e50">d</text>
+  <!-- Point M -->
+  <circle cx="165" cy="120" r="4" fill="#c0392b"/>
+  <text x="160" y="108" font-family="serif" font-size="13" font-style="italic" fill="#c0392b">M</text>
+  <!-- Multiple hyperbolic parallels through M not intersecting d -->
+  <path d="M 62,140 Q 165,120 268,140" fill="none" stroke="#2980b9" stroke-width="1.6"/>
+  <path d="M 65,168 Q 165,120 258,112" fill="none" stroke="#27ae60" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <path d="M 72,112 Q 165,120 265,168" fill="none" stroke="#8e44ad" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="165" y="286" text-anchor="middle" font-family="serif" font-size="12" fill="#555">Qua M có vô số đường không cắt d</text>
+
+  <line x1="330" y1="20" x2="330" y2="285" stroke="#dfe6e9" stroke-width="1.2"/>
+
+  <!-- Right: Beltrami Pseudosphere -->
+  <text x="480" y="24" text-anchor="middle" font-family="serif" font-size="14" font-weight="bold" fill="#2c3e50">Mặt giả cầu (Pseudosphere — Beltrami 1868)</text>
+  <!-- Axis -->
+  <line x1="475" y1="40" x2="475" y2="285" stroke="#bdc3c7" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Equator ellipse -->
+  <ellipse cx="475" cy="165" rx="60.5" ry="15" fill="#3498db" fill-opacity="0.14" stroke="#2980b9" stroke-width="1.8"/>
+  <!-- Upper & lower meridian curves -->
+  <path d="M 534.2,164.6 L 532.6,164.2 L 530.6,163.5 L 528.4,162.7 L 526.0,161.6 L 523.5,160.2 L 520.9,158.6 L 518.3,156.8 L 515.6,154.7 L 513.1,152.5 L 510.5,150.0 L 508.1,147.4 L 505.8,144.6 L 503.6,141.7 L 501.5,138.6 L 499.5,135.5 L 497.6,132.2 L 495.9,128.9 L 494.3,125.5 L 492.8,122.1 L 491.4,118.5 L 490.1,115.0 L 488.9,111.4 L 487.8,107.8 L 486.8,104.1 L 485.8,100.5 L 485.0,96.8 L 484.2,93.1 L 483.4,89.4 L 482.7,85.6 L 482.1,81.9 L 481.5,78.1 L 481.0,74.4 L 480.5,70.6" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M 534.2,165.4 L 532.6,165.8 L 530.6,166.5 L 528.4,167.3 L 526.0,168.4 L 523.5,169.8 L 520.9,171.4 L 518.3,173.2 L 515.6,175.3 L 513.1,177.5 L 510.5,180.0 L 508.1,182.6 L 505.8,185.4 L 503.6,188.3 L 501.5,191.4 L 499.5,194.5 L 497.6,197.8 L 495.9,201.1 L 494.3,204.5 L 492.8,207.9 L 491.4,211.5 L 490.1,215.0 L 488.9,218.6 L 487.8,222.2 L 486.8,225.9 L 485.8,229.5 L 485.0,233.2 L 484.2,236.9 L 483.4,240.6 L 482.7,244.4 L 482.1,248.1 L 481.5,251.9 L 481.0,255.6 L 480.5,259.4" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M 415.8,164.6 L 417.4,164.2 L 419.4,163.5 L 421.6,162.7 L 424.0,161.6 L 426.5,160.2 L 429.1,158.6 L 431.7,156.8 L 434.4,154.7 L 436.9,152.5 L 439.5,150.0 L 441.9,147.4 L 444.2,144.6 L 446.4,141.7 L 448.5,138.6 L 450.5,135.5 L 452.4,132.2 L 454.1,128.9 L 455.7,125.5 L 457.2,122.1 L 458.6,118.5 L 459.9,115.0 L 461.1,111.4 L 462.2,107.8 L 463.2,104.1 L 464.2,100.5 L 465.0,96.8 L 465.8,93.1 L 466.6,89.4 L 467.3,85.6 L 467.9,81.9 L 468.5,78.1 L 469.0,74.4 L 469.5,70.6" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M 415.8,165.4 L 417.4,165.8 L 419.4,166.5 L 421.6,167.3 L 424.0,168.4 L 426.5,169.8 L 429.1,171.4 L 431.7,173.2 L 434.4,175.3 L 436.9,177.5 L 439.5,180.0 L 441.9,182.6 L 444.2,185.4 L 446.4,188.3 L 448.5,191.4 L 450.5,194.5 L 452.4,197.8 L 454.1,201.1 L 455.7,204.5 L 457.2,207.9 L 458.6,211.5 L 459.9,215.0 L 461.1,218.6 L 462.2,222.2 L 463.2,225.9 L 464.2,229.5 L 465.0,233.2 L 465.8,236.9 L 466.6,240.6 L 467.3,244.4 L 467.9,248.1 L 468.5,251.9 L 469.0,255.6 L 469.5,259.4" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <!-- Latitude ellipses -->
+  <ellipse cx="475" cy="128" rx="28" ry="7" fill="none" stroke="#2980b9" stroke-width="1" stroke-dasharray="3,2"/>
+  <ellipse cx="475" cy="202" rx="28" ry="7" fill="none" stroke="#2980b9" stroke-width="1" stroke-dasharray="3,2"/>
+  <ellipse cx="475" cy="90" rx="11" ry="3.5" fill="none" stroke="#2980b9" stroke-width="1"/>
+  <ellipse cx="475" cy="240" rx="11" ry="3.5" fill="none" stroke="#2980b9" stroke-width="1"/>
+  <text x="480" y="286" text-anchor="middle" font-family="serif" font-size="12" fill="#555">Mặt tròn xoay của đường tractrix (độ cong âm không đổi)</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" width="680" height="240">
+  <rect width="680" height="240" fill="#ffffff"/>
+  <!-- Panel 1: Lever Law -->
+  <g transform="translate(15, 25)">
+    <line x1="25" y1="120" x2="205" y2="120" stroke="#1e293b" stroke-width="2.5"/>
+    <polygon points="90,120 80,138 100,138" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="38" cy="96" r="24" fill="#dbeafe" stroke="#1e293b" stroke-width="1.8"/>
+    <text x="38" y="102" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#0f172a">M</text>
+    <circle cx="195" cy="107" r="13" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8"/>
+    <text x="195" y="112" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">m</text>
+    <line x1="38" y1="150" x2="90" y2="150" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="90" y1="150" x2="195" y2="150" stroke="#64748b" stroke-width="1.2"/>
+    <text x="64" y="166" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">D</text>
+    <text x="142" y="166" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">d</text>
+    <text x="110" y="198" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">Hình 3. Định luật đòn bẩy</text>
+  </g>
+  <!-- Panel 2: Square minus 1/4 -->
+  <g transform="translate(245, 25)">
+    <rect x="25" y="25" width="140" height="140" fill="#dcfce7" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="95" y="95" width="70" height="70" fill="#fed7aa" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="72" y1="72" x2="130" y2="130" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <circle cx="95" cy="95" r="3.2" fill="#0f172a"/>
+    <circle cx="130" cy="130" r="3.2" fill="#dc2626"/>
+    <circle cx="83.3" cy="83.3" r="3.2" fill="#16a34a"/>
+    <text x="99" y="89" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">G</text>
+    <text x="136" y="135" font-family="serif" font-style="italic" font-size="14" fill="#dc2626">K</text>
+    <text x="65" y="79" font-family="serif" font-style="italic" font-size="14" fill="#16a34a">K'</text>
+    <text x="95" y="198" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">Hình 4. Hình vuông cắt 1/4</text>
+  </g>
+  <!-- Panel 3: Archimedes triangle centroid -->
+  <g transform="translate(445, 20)">
+    <polygon points="95,20 20,165 200,165" fill="#fef9c3" fill-opacity="0.35" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- Median AD: D=(110,165) -->
+    <line x1="95" y1="20" x2="110" y2="165" stroke="#dc2626" stroke-width="1.5"/>
+    <!-- Horizontal strips -->
+    <line x1="76.2" y1="56.2" x2="121.2" y2="56.2" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="57.5" y1="92.5" x2="147.5" y2="92.5" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="38.8" y1="128.8" x2="173.8" y2="128.8" stroke="#1e293b" stroke-width="1.2"/>
+    <!-- Parallelograms & points -->
+    <line x1="104" y1="108" x2="145" y2="108" stroke="#2563eb" stroke-width="1.4"/>
+    <circle cx="104" cy="108" r="2.8" fill="#1e293b"/>
+    <circle cx="145" cy="108" r="2.8" fill="#2563eb"/>
+    <circle cx="106" cy="126" r="2.8" fill="#dc2626"/>
+    <line x1="106" y1="126" x2="210" y2="80" stroke="#2563eb" stroke-width="1.3"/>
+    <line x1="200" y1="165" x2="188" y2="55" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <g font-family="serif" font-style="italic" font-size="13" fill="#0f172a">
+      <text x="90" y="14">A</text><text x="8" y="175">B</text><text x="204" y="175">C</text>
+      <text x="106" y="180">D</text><text x="92" y="106">I</text>
+      <text x="148" y="119">H</text><text x="92" y="131">O</text>
+      <text x="180" y="84">V</text><text x="212" y="78">X</text>
+    </g>
+    <text x="110" y="203" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">Hình 5. Chứng minh Archimedes</text>
+  </g>
+</svg>

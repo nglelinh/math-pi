@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 232" width="410" height="232">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; fill: #1e293b; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .lbl { font-size: 15px; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .txt { font-size: 13px; }
+  </style>
+  <rect width="410" height="232" fill="#ffffff" rx="8"/>
+
+  <line x1="25" y1="22" x2="25" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="49" y1="22" x2="49" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="73" y1="22" x2="73" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="97" y1="22" x2="97" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="121" y1="22" x2="121" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="145" y1="22" x2="145" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="169" y1="22" x2="169" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="193" y1="22" x2="193" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="217" y1="22" x2="217" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="241" y1="22" x2="241" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="265" y1="22" x2="265" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="289" y1="22" x2="289" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="313" y1="22" x2="313" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="337" y1="22" x2="337" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="361" y1="22" x2="361" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="22" x2="361" y2="22" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="46" x2="361" y2="46" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="70" x2="361" y2="70" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="94" x2="361" y2="94" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="118" x2="361" y2="118" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="142" x2="361" y2="142" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="166" x2="361" y2="166" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="190" x2="361" y2="190" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="25" y1="214" x2="361" y2="214" stroke="#e2e8f0" stroke-width="1"/>
+  <polygon points="49,190 121,190 145,142 73,142" fill="#93c5fd" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="217,190 289,190 313,142 241,142" fill="#fde68a" fill-opacity="0.35" stroke="#d97706" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="217,94 289,94 313,46 241,46" fill="#86efac" fill-opacity="0.35" stroke="#16a34a" stroke-width="2"/>
+  <line x1="121" y1="190" x2="289" y2="190" stroke="#d97706" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="313" y1="142" x2="313" y2="46" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="63" y="174" class="sans txt" font-weight="700" fill="#1d4ed8">ABCD</text>
+  <text x="229" y="174" class="sans txt" font-weight="700" fill="#b45309">MNPQ</text>
+  <text x="225" y="78" class="sans txt" font-weight="700" fill="#15803d">A'B'C'D'</text>
+  <text x="205" y="206" text-anchor="middle" class="sans txt" fill="#b45309">+7 sang phải</text>
+  <text x="335" y="94" class="sans txt" fill="#15803d">+4 lên</text>
+
+</svg>

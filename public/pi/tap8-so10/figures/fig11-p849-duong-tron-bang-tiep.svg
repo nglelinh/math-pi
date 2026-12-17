@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" width="320" height="340">
+  <rect width="320" height="340" fill="#ffffff"/>
+  <circle cx="165.5" cy="105.2" r="67.4" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="177.3" cy="189.0" r="54.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <g stroke="#334155" stroke-width="1.4">
+    <line x1="143.5" y1="41.5" x2="105.0" y2="135.0"/>
+    <line x1="105.0" y1="135.0" x2="226.0" y2="135.0"/>
+    <line x1="226.0" y1="135.0" x2="143.5" y2="41.5"/>
+    <line x1="130.2" y1="162.7" x2="164.8" y2="100.6" stroke="#dc2626"/>
+    <line x1="215.3" y1="150.7" x2="164.8" y2="100.6" stroke="#dc2626"/>
+    <line x1="143.5" y1="41.5" x2="177.3" y2="135.0" stroke="#64748b" stroke-dasharray="4,3"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="143.5" cy="41.5" r="2.8"/><circle cx="105.0" cy="135.0" r="2.8"/><circle cx="226.0" cy="135.0" r="2.8"/><circle cx="177.3" cy="242.9" r="2.8"/><circle cx="177.3" cy="135.0" r="2.8"/><circle cx="130.2" cy="162.7" r="2.8"/><circle cx="215.3" cy="150.7" r="2.8"/><circle cx="164.8" cy="100.6" r="2.8"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="139.5" y="33.5">A</text>
+    <text x="91.0" y="139.0">B</text>
+    <text x="232.0" y="139.0">C</text>
+    <text x="182.3" y="149.0">D</text>
+    <text x="182.3" y="256.9">J</text>
+    <text x="116.2" y="172.7">M</text>
+    <text x="221.3" y="160.7">N</text>
+    <text x="150.8" y="96.6" fill="#dc2626">P</text>
+    <text x="131.3" y="203.0" fill="#2563eb">ω</text>
+  </g>
+</svg>
